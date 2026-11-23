@@ -253,7 +253,7 @@ $htmlcontent5 = '';
 <h2>Moving Services for Residences,<span class='text-danger'> Offices and Vehicles in Borabanda</span></h2>
 
 <p><a href='https://en.wikipedia.org/wiki/Borabanda'>Borabanda</a>, is a residential area in Hyderabad, Telangana. It is part of the Greater Hyderabad Municipal Corporation. It is surrounded by <em>Erragadda, Kukatpally, Jubilee Hills and Madhapur</em>. There is a MMTS train station and TSRTC buses in the area.</p>
-<p>When moving within the area of Borabanda, you should consider the road width, parking space and road conditions. When moving within Moti Nagar, to Kalyan Nagar, near Rana Pratap Nagar or near <a href='erragadda-packers-movers-telangana'>Erragadda</a>, <a href='yousufguda-packers-movers-hyderabad'>Yousufguda</a>, <a href='kukatpally-packers-movers-hyderabad'>Kukatpally</a> and <a href='madhapur-packers-movers-hyderabad'>Madhapur</a> we will plan your vehicle and loading around these specific locations. We can also move further distances to <a href='warangal-packers-movers-telangana'>Warangal</a>, Vijayawada, Bengaluru, Chennai, Mumbai, Pune and Delhi. We will ensure the route is accessible and the delivery can be made. As we move to IT and business areas in Hyderabad we will ensure this is possible./p>
+<p>When moving within the area of Borabanda, you should consider the road width, parking space and road conditions. When moving within Moti Nagar, to Kalyan Nagar, near Rana Pratap Nagar or near <a href='erragadda-packers-movers-telangana'>Erragadda</a>, <a href='yousufguda-packers-movers-hyderabad'>Yousufguda</a>, <a href='kukatpally-packers-movers-hyderabad'>Kukatpally</a> and <a href='madhapur-packers-movers-hyderabad'>Madhapur</a> we will plan your vehicle and loading around these specific locations. We can also move further distances to <a href='warangal-packers-movers-telangana'>Warangal</a>, Vijayawada, Bengaluru, Chennai, Mumbai, Pune and Delhi. We will ensure the route is accessible and the delivery can be made. As we move to IT and business areas in Hyderabad we will ensure this is possible.</p>
 <p>We at <strong>Elite Logistics and Packers</strong> can help you move your home, office, car and bike. We can pack, load and move your home. We offer our services to over 250+ cities. Contact us on <a href='$phonehtml'>96668 97070.</a></p>
 
   ";
@@ -318,6 +318,83 @@ $htmlcontent5 = '';
 <h2 class='fw-bold text-danger'>Plan Your Move With Us</h2>
 
 <p>Tell us your collection and delivery address, what you have to move and when you would like to move. We can then give you a quote. We will talk through what size of vehicle, packing materials, transit insurance and delivery times you would like. Contact us on <a href='$phonehtml'>$phone</a>, to plan your home, office or vehicle move with Elite Logistics and Packers.</p>
+
+  ";
+
+} else if (strtolower($city) == "miyapur") {
+    $htmlcontent = "
+<h2>Moving Support for Homes<span class='text-danger'>, Offices and Vehicles</span></h2>
+
+<p><a href='https://en.wikipedia.org/wiki/Miyapur'>Miyapur</a>, Hyderabad (Telangana), is part of the Greater Hyderabad Municipal Corporation. It is an important transport hub in the north west of Hyderabad. There is transport via metro rail, and good road links.</p>
+<p>Care must be taken when moving within Miyapur. Consideration should be given to any busy roads and housing areas. If you are moving within Miyapur or to<em> <a href='madinaguda-packers-movers-telangana'>Madinaguda</a>, <a href='hafeezpet-packers-movers-hyderabad'>Hafeezpet</a>, <a href='chandanagar-packers-movers-hyderabad'>Chandanagar</a> and <a href='bachupally-packers-movers-hyderabad'>Bachupally</a> to <a href='nizampe-packers-movers-telangana'>Nizampe</a> </em>, vehicles and loading must be appropriately chosen for the exact location. Longer distances mean we can provide transport services to Warangal, Vijayawada, Bengaluru, Chennai, Pune, Mumbai and Delhi, and other cities in India. It is important to confirm the route, vehicle access and delivery conditions.</p>
+<p>We can provide house, office, car and bicycle relocation services in over 250 cities. Contact us on <a href='$phonehtml'>$phone</a>.</p>";
+
+  $htmlcontent1 = "
+<div class='why-choose-content'>
+<h2>Why Choose Us for a Miyapur Move?</h2>
+<div class='why-choose-list'>
+<p>Over 40 years of experience</p>
+<p>We have provided moving services for over 40 years.</p>
+<p>Over 65,000 Moves Completed</p>
+<p>We have completed over 65,000 moves for families.</p>
+<p>4.8 Stars from Customers</p>
+<p>The company has a rating of 4.8 stars (398+ reviews).</p>
+<p>Move in 250+ Cities</p>
+<p>We provide relocation services in local and inter-city locations.</p>
+<p>Variety of Vehicle Sizes</p>
+<p>We offer 14ft, 17ft and 20ft enclosed vehicles, as well as mini load vehicles.</p>
+<p>Packed and Transported with Care: We use appropriate packing materials. For appropriate items, we offer wooden boxes. We also offer GPS tracked vehicles and transport insurance.</p>
+</div>
+
+<h3>Plan Your Shift Today</h3>
+
+<p>Looking for the best packers and movers in $city for your relocation? Tell us your requirements and ask for a written quotation. Contact Us: <a href='$phonehtml'>$phone</a>.</p>
+<h3>House and Office Relocation</h3>
+<p>When moving out of an apartment in Miyapur, items such as furniture, kitchen equipment, electrical appliances and personal items may be included. Ensure you know which floor you are on, if there are lifts in place, what restrictions are in place in the housing society and how far it is from the entrance to the parking space.</p>
+<p>Appropriate packaging materials can be used to protect items in your home (corrugated boxes, bubble wrap, foam and plastic wrap). If appropriate, sensitive or valuable items can be put in wooden boxes. Items of furniture and appliances should be packed depending on their size and handling requirements.</p>
+<p>For offices, please consider which items you wish to move. If you are moving to <em>Hafeezpet, Madhapur or HITEC City</em>, please make a note of computers, work stations, files and any other equipment. By making a note of these items before loading, they can be unloaded systematically. This will help to reduce confusion when setting up the office.</p>
+</div>
+  ";
+
+  $htmlcontent2 = "
+<h3>Our Relocation Process</h3>
+
+<p><strong>Step 1</strong> We start the process by gathering information like date of moving, pickup and delivery location, inventory, floor access and special handling requirements. Based on this information, we prepare a written quotation.</p>
+
+<p><strong>Step 2</strong> Our team visits on the scheduled date along with the required packing material. The furniture is protected, extra cushioning is provided to the fragile items and packing boxes are arranged in an orderly manner to ease the process of unloading.</p>
+
+<p><strong>Step 3</strong> Loading of the items is done carefully into the right vehicle. The transport team travels via the planned route.</p>
+
+<p><strong>Step 4</strong> Our staff delivers the consignment at the designated place, where the items are unloaded by our staff.</p>
+
+
+  ";
+
+  $htmlcontent3 = "
+<h3 class='fw-bold text-navy fs-3 mb-3 border-start border-danger border-3 ps-3'>Transport Conditions in Miyapur Local Area</h3>
+
+<p>Depending on the road conditions, moving times and vehicle types can change. On 14 th August 2026, roadworks in the area were announced. A 6 lane bridge, underpass to Hafeezpet, and route between Bachupally and Miyapur X Road are being built. As a result, traffic congestion is expected at peak times for 180 days from this date. These peak times extend until February 2027, meaning we suggest checking the route prior to departure.</p>
+<p>Within the area of Vaishali Nagar, there were roadworks to widen the road and install storm water drainage. As a result, traffic restrictions were put in place in August and early September 2026. Later in October, it was reported that the roadworks had finished, but short term restrictions were still in place to allow the new road surface to settle. Please ensure the most up to date information is known.</p>
+
+<p>A survey is to be conducted on the JNTU-Miyapur-Raidurg corridor to identify areas of congestion, pedestrian crossings, and last mile movement. This shows that this corridor is heavily congested, particularly near the IT corridor.</p>
+<p>If you are moving near Miyapur X Road, Alwyn X Road, or underpass, please consider the pickup address. Please consider if there is access to lifts within the building, what parking is available, and what size truck is required. If a large truck cannot be used due to the building, it may be better to use a smaller vehicle. If possible, extra time should be given to accommodate for peak times.</p>
+
+
+  ";
+
+  $htmlcontent4 = "
+
+<h3>Our Customer Feedback</h3>
+<p><span class='fw-bold'>Rahul Mehta</span> has left positive feedback on a 2BHK home move. He highlights that items were well packaged and delivered quickly with no damage. If a family is moving from Miyapur, it is important to ensure that furniture, appliances and fragile items within the home are appropriately packaged.</p>
+<p><span class='fw-bold'>Amit Verma</span> has left positive feedback on an office move. He was pleased that work stations and files were ready before the next working day. If you are moving from Miyapur to Madhapur, or another office location, it is important to reduce disruption in your business.</p>
+  ";
+
+  $htmlcontent5 = "
+<h2 class='fw-bold text-danger'>Arrange a Relocation in Miyapur</h2>
+
+<p>Arrange a Relocation in Miyapur</h2>
+To help arrange your move, please let us know the collection/delivery locations, the date of the move, and a general list of items. This allows us to know what packing will be required, what size vehicle will be required, and what access issues may arise. You may also want to ask about GPS tracking and transport insurance before confirming.
+ Contact us on <a href='$phonehtml'>$phone</a>, to arrange house, office, car or bicycle relocation with <strong>Elite Logistics and Packers</strong>.</p>
 
   ";
 
