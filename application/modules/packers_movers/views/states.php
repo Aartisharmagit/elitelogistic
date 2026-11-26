@@ -11,7 +11,7 @@
 // Sirf wahi states rakhein jo dikhane hain
 $display_states = [
     ['name' => 'Hyderabad', 'slug' => 'hyderabad', 'img' => 'hyderabad.webp', 'alt' => 'Packers and Movers in Hyderabad'],
-    ['name' => 'Tamil Nadu', 'slug' => 'tamil-nadu', 'img' => 'hyderabad.webp', 'alt' => 'Packers and Movers in Tamil Nadu'],
+    ['name' => 'Tamil Nadu', 'slug' => 'tamil-nadu', 'img' => 'tamil-nadu.webp', 'alt' => 'Packers and Movers in Tamil Nadu'],
 ];
 ?>
 
