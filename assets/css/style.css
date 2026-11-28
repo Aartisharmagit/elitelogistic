@@ -9808,6 +9808,11 @@ body.modal-open {
   line-height: 1.6;
 }
 
+.blog-content-wrapper,
+.blog-content-wrapper * {
+  color: #000000 !important;
+}
+
 .blog-grid-placeholder-icon {
   font-size: 36px;
   margin-bottom: 6px;
