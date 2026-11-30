@@ -299,7 +299,7 @@ $htmlcontent5 = '';
 <h3 class='fw-bold text-navy fs-3 mb-3 border-start border-danger border-3 ps-3'> Latest Local Updates & Road Conditions in Borabanda</h3>
 
 <p>There are concerns about the road conditions in the area. A report was published on 11 February 2026 stating there are potholes, bumpy roads and narrow roads between Janapriya Apartments, Hemavathi Nagar and Don Bosco School. There are regular traffic jams near the junction of Moti Nagar and Karmika Nagar and the bus stop. This can cause issues when moving larger items.</p>
-<p>There have also been issues with the roads in the area due to civic issues. In October 2025 Peddamma Nagar, Sairam Nagar, Raj Nagar and Ambedkar Nagar reported the roads were in poor condition and muddy due to underground sewage pipes being replaced. GHMC officials have stated they are repairing the roads. As this is from 2025 it doesn’t mean they are still in a poor condition now, however this shows you should check the exact road you will be collecting from.</p>
+<p>There have also been issues with the roads in the area due to civic issues. In October 2025 Peddamma Nagar, Sairam Nagar, Raj Nagar and Ambedkar Nagar reported the roads were in poor condition and muddy due to underground sewage pipes being replaced. GHMC officials have stated they are repairing the roads. As this is from 2025 it doesn't mean they are still in a poor condition now, however this shows you should check the exact road you will be collecting from.</p>
 
 <p>There has also been a look into improving the connections. On 1 October 2026 Cyberabad Municipal Corporation officials looked into improving connections across the Lingampally-Borabanda MMTS railway line. This could include using an underpass, flyovers and widening some of the over bridges.</p>
 <p>If you are moving near the bus stop or in Moti Nagar we will talk through the entrance to the building, parking space and how far away the loading vehicle will be. If the road is too narrow for a large truck we may use a smaller vehicle.</p>
@@ -392,9 +392,80 @@ $htmlcontent5 = '';
   $htmlcontent5 = "
 <h2 class='fw-bold text-danger'>Arrange a Relocation in Miyapur</h2>
 
-<p>Arrange a Relocation in Miyapur</h2>
-To help arrange your move, please let us know the collection/delivery locations, the date of the move, and a general list of items. This allows us to know what packing will be required, what size vehicle will be required, and what access issues may arise. You may also want to ask about GPS tracking and transport insurance before confirming.
- Contact us on <a href='$phonehtml'>$phone</a>, to arrange house, office, car or bicycle relocation with <strong>Elite Logistics and Packers</strong>.</p>
+<p>To help arrange your move, please let us know the collection/delivery locations, the date of the move, and a general list of items. This allows us to know what packing will be required, what size vehicle will be required, and what access issues may arise. You may also want to ask about GPS tracking and transport insurance before confirming. Contact us on <a href='$phonehtml'>$phone</a>, to arrange house, office, car or bicycle relocation with <strong>Elite Logistics and Packers</strong>.</p>
+
+  ";
+
+} else if (strtolower($city) == "chennai") {
+    $htmlcontent = "
+<h2>Household and Office Relocation<span class='text-danger'> Across Chennai</span></h2>
+
+<p><a href='https://en.wikipedia.org/wiki/Chennai'>Chennai</a> is the capital of Tamil Nadu and one of India's major coastal cities. It is an important centre for automobile manufacturing, information technology, healthcare and education. The city also has a large residential spread, from older neighbourhoods to new apartment developments along its expanding corridors.</p>
+<p>Moving within Chennai requires attention to the pickup location, traffic and building access. <b>A shift near T. Nagar may need a different vehicle arrangement</b> from a move around <rm>Velachery or Anna Nagar</em>. If you are relocating near Adyar, moving towards Porur, shifting around OMR, or planning a nearby move to <em>Tambaram, Avadi, Sriperumbudur or Chengalpattu</em>, we can plan the transport according to your goods and access conditions. For longer relocations, we also handle moves from <a href='chennai-packers-movers-tamil-nadu'>Chennai</a> to <a href='bengaluru-packers-movers-karnataka'>Bengaluru</a>, <a href='hyderabad-packers-movers-telangana'>Hyderabad</a>, <a href='coimbatore-packers-movers-tamil-nadu'>Coimbatore</a>, <a href='madurai-packers-movers-tamil-nadu'>Madurai</a>, <a href='pune-packers-movers-maharashtra'>Pune</a>, <a href='mumbai-packers-movers-maharashtra'>Mumbai</a>, <a href='delhi-packers-movers-delhi'>Delhi</a> and other destinations across India.</p>
+<p>At <strong>Elite Logistics and Packers</strong>, we provide household shifting, office relocation, car and bike transportation, packing, loading, unloading and storage services. We also arrange long-distance transportation using suitable covered vehicles. Call <a href='$phonethml'> $phone</a> to discuss your move and request a written quotation.</p>
+<p><em>Up to Rs. 500 Off as per terms.</em></p>";
+
+  $htmlcontent1 = "
+<div class='why-choose-content'>
+<h2>Why Choose Elite Logistics and Packers?</h2>
+<p>We focus on written commitments, careful packing and regular shipment updates.</p>
+<div class='why-choose-list'>
+<p><span class='fw-bold'>IBA approval</span>: Our approval reference is EL-8709. Customers should confirm the required documents for their particular relocation or reimbursement.</p>
+<p><span class='fw-bold'>ISO 9001:2015 certification</span>: We state this certification as part of our company credentials.</p>
+<p><span class='fw-bold'>65,000+ families moved</span>: Our company reports this relocation figure.</p>
+<p><span class='fw-bold'>250+ cities covered</span>: We provide relocation support across multiple Indian destinations.</p>
+<p><span class='fw-bold'>Written price lock</span>: We provide a written quotation showing the agreed services and charges.</p>
+<p><span class='fw-bold'>Live GPS tracking</span>: Tracking is available for eligible shipments.</p>
+<p><span class='fw-bold'>Five-layer bubble packing</span>: Extra protection is used for suitable fragile goods, glassware, furniture and electronics.</p>
+<p><span class='fw-bold'>24x7 assistance</span>: Customers can contact our support team at +91 96668 97070.</p>
+</div>
+<p>Our Chennai page displays a 4.8/5 customer rating in its main section and a 4.9 rating with 520+ verified moves in the review section. We recommend checking the latest rating and review details before booking.</p>
+
+<h3>Plan Your Shift Today</h3>
+
+<p>Looking for the best packers and movers in $city for your relocation? Tell us your requirements and ask for a written quotation. Contact Us: <a href='$phonehtml'>$phone</a>.</p>
+<h3>Relocation Help for Different Property Types</h3>
+<p>Every move has its own requirements. <em>A 1 BHK apartment in Perungudi may have fewer goods than a family home in Mylapore</em>, but parking and lift access can still affect the work. We first discuss the inventory, floor level, building rules and distance between the entrance and the vehicle parking point. A home survey can also help us prepare a more suitable estimate.</p>
+<p>We use cartons for general household goods, bubble wrapping for glassware and fragile items, and extra cushioning for electronics and furniture. Our five-layer bubble packing is used where additional protection is needed. For restricted streets, we can discuss smaller vehicles, while covered container trucks are suitable for many longer-distance moves.</p>
+<p>Office relocation needs a separate packing plan. Workstations, computers, files and conference equipment should be labelled and packed in an organised way. We can discuss weekend or night schedules to reduce disruption to business operations. Car and bike transportation is also available, with vehicle handling and delivery arrangements confirmed before collection.</p>
+</div>
+  ";
+
+  $htmlcontent2 = "
+<h3>Our Relocation Process</h3>
+
+<p><strong>Step 1</strong> We start the process by gathering information like date of moving, pickup and delivery location, inventory, floor access and special handling requirements. Based on this information, we prepare a written quotation.</p>
+
+<p><strong>Step 2</strong> Our team visits on the scheduled date along with the required packing material. The furniture is protected, extra cushioning is provided to the fragile items and packing boxes are arranged in an orderly manner to ease the process of unloading.</p>
+
+<p><strong>Step 3</strong> Loading of the items is done carefully into the right vehicle. The transport team travels via the planned route.</p>
+
+<p><strong>Step 4</strong> Our staff delivers the consignment at the designated place, where the items are unloaded by our staff.</p>
+
+
+  ";
+
+  $htmlcontent3 = "
+<h3 class='fw-bold text-navy fs-3 mb-3 border-start border-danger border-3 ps-3'>Chennai Road and Infrastructure Updates</h3>
+
+<p>Chennai's road network is changing in several areas, and this can affect moving schedules. One recent example is the <span class='fw-bold'>>Chennai-Bengaluru Highway</span>. A report dated 16 November 2026 stated that the six-laning work on the Sriperumbudur-Karaipettai stretch was still progressing slowly. Only eight of the planned 17 flyovers, bridges and underpasses had been completed, with August 2027 set as the revised deadline. Vehicles were reportedly taking around 90 minutes to cover a 10 km stretch near Sriperumbudur and Sunguvarchatram. For customers moving between Chennai and Bengaluru, we recommend checking the highway situation and allowing additional travel time.</p>
+<p>Metro construction is another factor around <span class='fw-bold'>Koyambedu, Alandur and Mount Poonamallee Road</span>. On 22 November, Chennai Metro Rail Limited completed the installation of all 911 U-girders on the 14.5 km Koyambedu Market-Alandur section of Phase 2. The milestone shows progress, but construction activity and associated traffic management have affected work in congested areas. It does not mean passenger services have started. For moves near these corridors, we check the approach road and vehicle access before dispatch.</p>
+<p>Temporary traffic restrictions can also affect commercial vehicles. On 21 November, heavy and commercial vehicles faced restrictions on several Chennai routes during the Vice President's visit. That advisory has expired, but such event-based restrictions are worth checking before a scheduled move.</p>
+  ";
+
+  $htmlcontent4 = "
+
+<h3>Customer Experiences from Chennai</h3>
+<p>Customers have shared feedback about different types of moves. Rajesh Kulkarni reviewed a local 2 BHK relocation and mentioned the five-layer packing used for his LED TV and double bed. He also appreciated that the final amount matched the written quotation.</p>
+<p>Ananya Sengupta shared feedback about moving household goods along with her car. She mentioned receiving GPS updates and said the delivery was completed on the fourth day. Vikramaditya Rao, who shifted a 3 BHK home, appreciated the careful handling of crockery, a glass dining table and heavy appliances. He also found the room-wise carton labels useful during unpacking.</p>
+<p>These are customer reviews published on our Chennai page. You can read the <a href='https://elitelogisticsandpackers.com/chennai-packers-movers-tamil-nadu'>Chennai service page and customer feedback</a> for the original details.</p>
+  ";
+
+  $htmlcontent5 = "
+<h2 class='fw-bold text-danger'>Plan Your Chennai Relocation</h2>
+
+<p>Share your moving date, addresses and approximate goods list. We can then discuss the packing requirements, vehicle type, tracking availability and delivery schedule. Review the written quotation before confirming the booking.
+ Call <a href='$phonehtml'>$phone</a> or email <a href='$mailhtml'>$mail</a> to arrange your move with <strong>Elite Logistics and Packers</strong>.</p>
 
   ";
 
