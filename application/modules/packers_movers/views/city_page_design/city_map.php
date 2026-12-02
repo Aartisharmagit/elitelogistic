@@ -1,13 +1,35 @@
 <?php if (!defined('BASEPATH')) exit('No direct script access allowed');
 $normalize_city = static function ($value) {
-  return strtolower(preg_replace('/[^a-z0-9]/', '', (string) $value));
+  return preg_replace('/[^a-z0-9]/', '', strtolower((string) $value));
 };
-$is_kukatpally_listing = $normalize_city($city) === 'kukatpally';
+$city_addresses = array(
+  'chennai' => array(
+    'street_address' => 'H no: 56, Sakthi Garden, 2nd Main St, Thiverkadu Co-operative Nagar, Poonamallee, Senneerkuppam',
+    'locality' => 'Chennai',
+    'region' => 'Tamil Nadu',
+    'postal_code' => '600077',
+  ),
+  'bengaluru' => array(
+    'street_address' => 'First Floor, B-111 14 DUTTL, 5th Main Rd, Narasimha Layout, Yeswanthpur',
+    'locality' => 'Bengaluru',
+    'region' => 'Karnataka',
+    'postal_code' => '560022',
+  ),
+  'kukatpally' => array(
+    'street_address' => '3-4-16, opp. The Man Tea, near MALAYSIAN TOWNSHIP, Kukatpally Housing Board Colony, Malaysian Twp, KPHB 5th Phase, Kukatpally',
+    'locality' => 'Hyderabad',
+    'region' => 'Telangana',
+    'postal_code' => '500085',
+  ),
+);
+$city_address_key = $normalize_city($city);
+if ($city_address_key === 'bangalore') {
+  $city_address_key = 'bengaluru';
+}
+$office_address = isset($city_addresses[$city_address_key]) ? $city_addresses[$city_address_key] : null;
+$is_kukatpally_listing = $city_address_key === 'kukatpally';
 $map_lat = '';
 $map_lon = '';
-$map_address = $city;
-$map_locality = $city;
-$map_region = $state;
 $directions_url = 'https://www.google.com/maps/search/?api=1&query=' . rawurlencode($city . ', ' . $state);
 
 if ($is_kukatpally_listing) {
@@ -15,9 +37,6 @@ if ($is_kukatpally_listing) {
   $real_google_map_url = "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3805.6250375404!2d78.3922292!3d17.477651899999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb91db3c2f9717%3A0x974c3dab1a09c914!2sELITE%20LOGISTIC%20PACKERS%20AND%20MOVERS%20IN%20HYDERABAD!5e0!3m2!1sen!2sin!4v1793168191631!5m2!1sen!2sin";
   $map_lat = '17.4776519';
   $map_lon = '78.3922292';
-  $map_address = '3-4-16, opp. The Man Tea, near MALAYSIAN TOWNSHIP, Kukatpally Housing Board Colony, Malaysian Twp, KPHB 5th Phase, Kukatpally';
-  $map_locality = 'Hyderabad';
-  $map_region = 'Telangana';
   $directions_url = 'https://maps.google.com/?cid=10894080133441603860';
 } else {
   $map_title = 'Map of ' . $city . ', ' . $state;
@@ -31,7 +50,16 @@ if ($is_kukatpally_listing) {
       break;
     }
   }
-  if ($map_lat !== '' && $map_lon !== '') {
+  if ($office_address) {
+    $map_query = implode(', ', array(
+      $office_address['street_address'],
+      $office_address['locality'],
+      $office_address['region'],
+      $office_address['postal_code'],
+    ));
+    $real_google_map_url = 'https://www.google.com/maps?q=' . rawurlencode($map_query) . '&z=13&output=embed';
+    $directions_url = 'https://www.google.com/maps/search/?api=1&query=' . rawurlencode($map_query);
+  } elseif ($map_lat !== '' && $map_lon !== '') {
     $map_query = $map_lat . ',' . $map_lon;
     $real_google_map_url = 'https://www.google.com/maps?q=' . rawurlencode($map_query) . '&z=13&output=embed';
     $directions_url = 'https://www.google.com/maps/search/?api=1&query=' . rawurlencode($map_query);
@@ -75,10 +103,15 @@ if ($is_kukatpally_listing) {
         <i class="bi bi-pin-map-fill text-danger fs-6 mt-1 flex-shrink-0" aria-hidden="true"></i>
         <div>
           <?php if ($is_kukatpally_listing): ?>
-            <span itemprop="streetAddress" class="fw-medium text-dark"><?= htmlspecialchars($map_address, ENT_QUOTES, 'UTF-8') ?></span>,
-            <span itemprop="addressLocality"><?= htmlspecialchars($map_locality, ENT_QUOTES, 'UTF-8') ?></span>,
-            <span itemprop="addressRegion"><?= htmlspecialchars($map_region, ENT_QUOTES, 'UTF-8') ?></span>
-            <span itemprop="postalCode" class="fw-semibold text-dark">500085</span>
+            <span itemprop="streetAddress" class="fw-medium text-dark"><?= htmlspecialchars($office_address['street_address'], ENT_QUOTES, 'UTF-8') ?></span>,
+            <span itemprop="addressLocality"><?= htmlspecialchars($office_address['locality'], ENT_QUOTES, 'UTF-8') ?></span>,
+            <span itemprop="addressRegion"><?= htmlspecialchars($office_address['region'], ENT_QUOTES, 'UTF-8') ?></span>
+            <span itemprop="postalCode" class="fw-semibold text-dark"><?= htmlspecialchars($office_address['postal_code'], ENT_QUOTES, 'UTF-8') ?></span>
+          <?php elseif ($office_address): ?>
+            <span class="fw-medium text-dark"><?= htmlspecialchars($office_address['street_address'], ENT_QUOTES, 'UTF-8') ?></span>,
+            <?= htmlspecialchars($office_address['locality'], ENT_QUOTES, 'UTF-8') ?>,
+            <?= htmlspecialchars($office_address['region'], ENT_QUOTES, 'UTF-8') ?>
+            <span class="fw-semibold text-dark"><?= htmlspecialchars($office_address['postal_code'], ENT_QUOTES, 'UTF-8') ?></span>
           <?php else: ?>
             <span class="fw-medium text-dark"><?= htmlspecialchars($city . ', ' . $state, ENT_QUOTES, 'UTF-8') ?></span>
           <?php endif; ?>
