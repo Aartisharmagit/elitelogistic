@@ -124,29 +124,6 @@
         "image": "<?= base_url() ?>assets/img/logo/logo.png",
         "telephone": "<?= $phone ?>"
       },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "<?= $ratingValue ?>",
-        "ratingCount": "<?= $ratingCount ?>",
-        "reviewCount": "<?= $ratingCount ?>",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": {
-        "@type": "Review",
-        "datePublished": "<?= date('Y-m-d', strtotime($datePublished)) ?>",
-        "reviewBody": "<?= $reviewBody ?>",
-        "reviewRating": {
-          "@type": "Rating",
-          "ratingValue": "5",
-          "bestRating": "5",
-          "worstRating": "1"
-        },
-        "author": {
-          "@type": "Person",
-          "name": "<?= $reviewperson ?>"
-        }
-      },
       "offers": {
         "@type": "Offer",
         "price": "4999.00",
