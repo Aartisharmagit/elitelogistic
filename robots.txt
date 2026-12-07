@@ -1,4 +1,6 @@
-user-agent: *
-disallow: /error/
+User-agent: *
+Disallow: /error/
+Disallow: /admin/
+Disallow: /myadmin.php
 
-sitemap: https://elitelogisticsandpackers.com/sitemap.xml
+Sitemap: https://elitelogisticsandpackers.com/sitemap.xml

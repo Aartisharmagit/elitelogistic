@@ -9,11 +9,8 @@ class Services extends MX_Controller
 
     function index()
     {
-        $data['title'] = "Professional Relocation & Shifting Services | " . $this->comp['company3'];
-        $data['description'] = "Explore comprehensive relocation and shifting services by " . $this->comp['company3'] . ". From household shifting to vehicle transport, office relocation, and warehousing across India.";
-        $data['module'] = "services";
-        $data['view_file'] = "index";
-        echo Modules::run('template/layout2', $data);
+        // services/views/index.php does not exist (was returning HTTP 500); send to the main service page
+        redirect("home-relocation", "location", 301);
     }
 
     function home_shifting()

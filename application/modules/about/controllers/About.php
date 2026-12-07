@@ -3,8 +3,8 @@ class About extends MX_Controller
 {
     function index()
     {
-        $data['title'] = "About Us: Relocating India, Safely and Efficiently | " . $this->comp['company3'];
-        $data['description'] = "Each relocation opens up a new chapter in life. For Elite Logistics Packers and Movers, the responsibility to relocate safely and efficiently belongs in the hands of professionals. We take special care of every shipment, provide transparent prices and simplify relocating for our clients.";
+        $data['title'] = "About Us - Trusted Packers and Movers | " . $this->comp['company3'];
+        $data['description'] = "Learn about " . $this->comp['company3'] . ", IBA-approved packers and movers with 18+ years of experience. Safe packing, transparent pricing and stress-free relocation across India.";
         $data['module'] = "about";
         $data['view_file'] = "about";
         echo Modules::run('template/layout2', $data);
@@ -12,8 +12,8 @@ class About extends MX_Controller
 
     function choose()
     {
-        $data['title'] = "Reasons to choose Elite Logistics Packers and Movers | " . $this->comp['company3'];
-        $data['description'] = "Moving companies provide trucks to transport customers' belongings from one place to another. However, customers also want to know how their items will be packed, at what cost and who will be responsible for the whole process of moving. Elite Logistics Packers and Movers pays attention to these issues to make the relocation easier to manage.";
+        $data['title'] = "Why Choose Us - Best Packers and Movers | " . $this->comp['company3'];
+        $data['description'] = "See why customers choose " . $this->comp['company3'] . ": careful packing, transparent pricing, trained crew, GPS tracking and damage-free home and vehicle shifting across India.";
         $data['module'] = "about";
         $data['view_file'] = "choose";
         echo Modules::run('template/layout2', $data);

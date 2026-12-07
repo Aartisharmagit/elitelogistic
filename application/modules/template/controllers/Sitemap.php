@@ -74,7 +74,7 @@ class Sitemap extends MX_Controller {
             ['slug' => 'mumbai', 'state' => 'maharashtra'],
             ['slug' => 'pune', 'state' => 'maharashtra'],
             ['slug' => 'nagpur', 'state' => 'maharashtra'],
-            ['slug' => 'thne', 'state' => 'maharashtra'],
+            ['slug' => 'thane', 'state' => 'maharashtra'],
             ['slug' => 'nashik', 'state' => 'maharashtra'],
             ['slug' => 'hyderabad', 'state' => 'telangana'],
             ['slug' => 'gachibowli', 'state' => 'hyderabad'],
@@ -112,7 +112,7 @@ class Sitemap extends MX_Controller {
             ['loading-unloading', '0.8', 'monthly'],
             ['packing-and-moving', '0.8', 'monthly'],
             ['car-transportation', '0.8', 'monthly'],
-            ['loading-unloading', '0.8', 'monthly'],
+            ['video-gallery', '0.5', 'monthly'],
             ['blog', '0.8', 'monthly'],
             ['contact-us', '0.8', 'monthly'],
             // // ['international-shifting', '0.8', 'monthly'],
@@ -129,8 +129,8 @@ class Sitemap extends MX_Controller {
             ['reviews', '0.7', 'monthly'],
             // ['our-services', '0.7', 'monthly'],
             // ['blog/view', '0.7', 'monthly'],
-            // ['privacy-policy', '0.7', 'monthly'],
-            // ['terms-and-conditions', '0.7', 'monthly'],
+            ['privacy-policy', '0.4', 'yearly'],
+            ['terms-and-conditions', '0.4', 'yearly'],
             // ['faqs', '0.7', 'monthly'],
             // ['tracking', '0.7', 'monthly']
             
