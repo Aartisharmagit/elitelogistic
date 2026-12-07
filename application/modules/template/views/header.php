@@ -80,13 +80,19 @@
         "@type": "AggregateRating",
         "ratingValue": "<?= $ratingValue ?>",
         "ratingCount": "<?= $ratingCount ?>",
+        "reviewCount": "<?= $ratingCount ?>",
         "bestRating": "5",
         "worstRating": "1"
       },
       "review": [{
         "@type": "Review",
-        "datePublished": "<?= $datePublished ?>",
+        "datePublished": "<?= date('Y-m-d', strtotime($datePublished)) ?>",
         "reviewBody": "<?= $reviewBody ?>",
+        "reviewRating": {
+          "@type": "Rating",
+          "ratingValue": "5",
+          "bestRating": "5"
+        },
         "author": {
           "@type": "Person",
           "name": "<?= $reviewperson ?>"
@@ -101,42 +107,53 @@
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "Product",
-      "sku": "<?= $sku ?>",
-      "mpn": "<?= $mpn ?>",
+      "@type": "Service",
+      "serviceType": "Packers and Movers",
       "name": "Packers and Movers Services in <?= $city ?>",
       "image": "<?= $img ?>",
-      "description": "<?= @$description ?>",
+      "description": "<?= htmlspecialchars(strip_tags(@$description), ENT_QUOTES) ?>",
       "url": "<?= $url ?>",
+      "areaServed": {
+        "@type": "City",
+        "name": "<?= $city ?>"
+      },
+      "provider": {
+        "@type": "MovingCompany",
+        "name": "<?= $company3 ?>",
+        "url": "<?= site_url() ?>",
+        "image": "<?= base_url() ?>assets/img/logo/logo.png",
+        "telephone": "<?= $phone ?>"
+      },
       "aggregateRating": {
         "@type": "AggregateRating",
         "ratingValue": "<?= $ratingValue ?>",
-        "ratingCount": "<?= $ratingCount ?>"
+        "ratingCount": "<?= $ratingCount ?>",
+        "reviewCount": "<?= $ratingCount ?>",
+        "bestRating": "5",
+        "worstRating": "1"
       },
       "review": {
         "@type": "Review",
+        "datePublished": "<?= date('Y-m-d', strtotime($datePublished)) ?>",
+        "reviewBody": "<?= $reviewBody ?>",
         "reviewRating": {
           "@type": "Rating",
-          "ratingValue": "<?= $ratingValue ?>",
-          "bestRating": "5"
+          "ratingValue": "5",
+          "bestRating": "5",
+          "worstRating": "1"
         },
         "author": {
           "@type": "Person",
-          "name": "<?= $company3 ?>"
+          "name": "<?= $reviewperson ?>"
         }
       },
       "offers": {
         "@type": "Offer",
         "price": "4999.00",
         "priceCurrency": "INR",
-        "priceValidUntil": "<?= date("Y-m-") ?>30",
+        "priceValidUntil": "<?= date("Y-m-t") ?>",
         "availability": "https://schema.org/InStock",
         "url": "<?= $url ?>"
-      },
-      "brand": {
-        "@type": "Brand",
-        "name": "<?= $company3 ?>",
-        "image": "<?= $img ?>"
       }
     }
   </script>
@@ -150,6 +167,5 @@
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
 
-  <!-- CSS and Java Script -->
   <link rel="stylesheet" href="<?= base_url("assets/css/style.css") ?>">
 </head>
