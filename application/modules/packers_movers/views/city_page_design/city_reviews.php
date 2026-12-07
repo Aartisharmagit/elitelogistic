@@ -37,16 +37,16 @@
 
     <!-- Rating Summary Box -->
     <div class="d-inline-flex align-items-center gap-3 bg-light-subtle border border-light-subtle rounded-3 p-2 px-3 flex-shrink-0">
-      <span class="fw-bold fs-3 text-dark lh-1">4.9</span>
+      <span class="fw-bold fs-3 text-dark lh-1"><?= $ratingValue ?></span>
       <div class="lh-sm">
-        <div class="text-warning small mb-1" aria-label="4.9 out of 5 stars">
+        <div class="text-warning small mb-1" aria-label="<?= $ratingValue ?> out of 5 stars">
           <i class="bi bi-star-fill"></i>
           <i class="bi bi-star-fill"></i>
           <i class="bi bi-star-fill"></i>
           <i class="bi bi-star-fill"></i>
           <i class="bi bi-star-fill"></i>
         </div>
-        <span class="text-secondary small d-block">520+ Verified Moves</span>
+        <span class="text-secondary small d-block"><?= $ratingCount ?> Verified Reviews</span>
       </div>
     </div>
   </div>

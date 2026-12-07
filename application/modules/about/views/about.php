@@ -135,7 +135,7 @@
             <!-- Present -->
             <div class="timeline-node">
                 <div class="timeline-dot">Now</div>
-                <p class="timeline-desc mb-0"><strong>Present: Growing nationwide.</strong> Our network covers 250+ Indian cities and we have already made more than 65,000 moves.</p>
+                <p class="timeline-desc mb-0"><strong>Present: Growing nationwide.</strong> Our network covers cities across India and we have already made more than <?= $happyClients ?> moves.</p>
             </div>
         </div>
     </div>
@@ -266,7 +266,7 @@
                         <?= $company3 ?> identifies itself as an <?= $isoCode ?> certified relocation carrier and IBA approved logistics partner under reference <?= $ibaCode ?>. Such certifications are an integral part of our company which strives for documented processes and professional services.
                     </p>
                     <p class="text-secondary mb-3">
-                        Achievements of our company include over <?= $happyClients ?> moves registered, relocation services provided in 250+ Indian cities and GPS monitoring of our transportation. The company has a <?= $ratingValue ?> star rating and a zero damage rate.
+                        Achievements of our company include over <?= $happyClients ?> moves registered, relocation services provided across India and GPS monitoring of our transportation. The company has a <?= $ratingValue ?> star rating and a zero damage rate.
                     </p>
                     <p class="text-dark fw-bold mb-0">
                         For us, growing means gaining the trust of customers with each move.
@@ -279,12 +279,12 @@
         <div class="stats-strip-box mb-5">
             <div class="row text-center g-4">
                 <div class="col-6 col-md-3">
-                    <div class="stat-strip-num">65,000+</div>
+                    <div class="stat-strip-num"><?= $happyClients ?></div>
                     <div class="stat-strip-label">Moves Registered</div>
                 </div>
                 <div class="col-6 col-md-3">
-                    <div class="stat-strip-num">250+</div>
-                    <div class="stat-strip-label">Indian Cities Covered</div>
+                    <div class="stat-strip-num"><?= $experience ?></div>
+                    <div class="stat-strip-label">Years of Experience</div>
                 </div>
                 <div class="col-6 col-md-3">
                     <div class="stat-strip-num">4.8 ★</div>

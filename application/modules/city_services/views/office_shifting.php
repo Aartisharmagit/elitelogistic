@@ -27,8 +27,8 @@
             <i class="bi bi-star-fill"></i>
           </div>
           <div class="city-trust-content">
-            <div class="city-trust-title">4.9 / 5 Rating</div>
-            <div class="city-trust-subtitle">850+ Moves in <?= $city_name ?></div>
+            <div class="city-trust-title"><?= $ratingValue ?> / 5 Rating</div>
+            <div class="city-trust-subtitle">Trusted Movers in <?= $city_name ?></div>
           </div>
         </div>
       </div>

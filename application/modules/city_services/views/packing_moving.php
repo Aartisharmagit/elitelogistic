@@ -27,8 +27,8 @@
             <i class="bi bi-star-fill"></i>
           </div>
           <div class="city-trust-content">
-            <div class="city-trust-title">4.9 / 5 Rating</div>
-            <div class="city-trust-subtitle">2,100+ Homes in <?= $city_name ?></div>
+            <div class="city-trust-title"><?= $ratingValue ?> / 5 Rating</div>
+            <div class="city-trust-subtitle">Trusted Packers in <?= $city_name ?></div>
           </div>
         </div>
       </div>

@@ -112,7 +112,7 @@ $display_subtitle = !empty($hero_subtitle) ? $hero_subtitle : $default_subtitle;
           <div class="hero-stats-bar hero-stagger-5 d-flex align-items-center justify-content-between">
             <div class="hero-stat-col text-center flex-fill">
               <div class="hero-stat-num d-inline-flex align-items-baseline justify-content-center">
-                <span class="stat-counter count-families"><span class="stat-fallback">65,000</span></span>
+                <span class="stat-counter count-families"><span class="stat-fallback"><?= rtrim($happyClients, "+") ?></span></span>
                 <span class="stat-unit text-orange">+</span>
               </div>
               <span class="hero-stat-label d-block">Families moved</span>

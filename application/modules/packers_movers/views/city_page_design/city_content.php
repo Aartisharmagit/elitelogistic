@@ -12,8 +12,8 @@ $htmlcontent5 = '';
 <h2>Elite Logistics and Packers for Relocation<span class='text-danger'> in Ramanthapur, Hyderabad
 </span></h2>
 
-<p><a href='https://en.wikipedia.org/wiki/Hyderabad?utm_source=chatgpt.com'>Ramanthapur</a>, in eastern Hyderabad, is a residential neighbourhood located between Uppal and Amberpet. Hyderabad, the capital of Telangana, is known for its technology industry, historic landmarks and expanding residential communities.</p>
-<p><strong>Elite Logistics and Packers</strong> provides household shifting, office relocation, car and bike transportation, packing and unpacking. We have 40+ years of experience, we are IBA approval under reference <b>EL-8709, ISO 9001:2015 certification, a 4.8/5 rating from 398 reviews</b>, GPS-monitored transit and written price-lock quotations.</p>
+<p><a href='https://en.wikipedia.org/wiki/Hyderabad'>Ramanthapur</a>, in eastern Hyderabad, is a residential neighbourhood located between Uppal and Amberpet. Hyderabad, the capital of Telangana, is known for its technology industry, historic landmarks and expanding residential communities.</p>
+<p><strong>Elite Logistics and Packers</strong> provides household shifting, office relocation, car and bike transportation, packing and unpacking. We have {$experience} years of experience, we are IBA approval under reference <b>EL-8709, ISO 9001:2015 certification, a 4.8/5 rating from 398 reviews</b>, GPS-monitored transit and written price-lock quotations.</p>
 <p>If you are shifting within Ramanthapur, moving towards <a  href='habsiguda-packers-movers-hyderabad'>Habsiguda</a>, relocating near <a href='uppal-packers-movers-hyderabad'>Uppal</a>, or planning a nearby move to <a href='amberpet-packers-movers-hyderabad'>Amberpet</a>, <a href='nagole-packers-movers-hyderabad'>Nagole</a> or <a href='dilsukhnagar-packers-movers-hyderabad'>Dilsukhnagar</a>, check parking and property access before booking. For longer moves, you may be heading towards <a href='warangal-packers-movers-hyderabad'>Warangal</a>, <a href='vijayawada-packers-movers-andhra-pradesh'>Vijayawada</a>, <a href='bengaluru-packers-movers-karnataka'>Bengaluru</a>, <a href='chennai-packers-movers-tamil-nadu'>Chennai</a>, <a href='mumbai-packers-movers-maharashtra'>Mumbai</a> or <a href='pune-packers-movers-maharashtra'>Pune</a>. Confirm route conditions and delivery arrangements before dispatch.</p>
 <p>Call <a href='$phonehtml'>$phone</a>, available 24x7, to discuss your move.</p>
   ";
@@ -23,7 +23,7 @@ $htmlcontent5 = '';
 <h2> Why Pick Elite Logistics and Packers in Ramanthapur?</h2>
 
 <div class='why-choose-list'>
-<p>40+ years of moving industry experience.</p>
+<p>{$experience} years of moving industry experience.</p>
 <p>IBA-approved documentation, reference EL-8709.</p>
 <p>ISO 9001:2015 certification listed by the company.</p>
 <p>5-layer bubble packing for suitable household goods.</p>
@@ -61,7 +61,7 @@ $htmlcontent5 = '';
   $htmlcontent3 = "
 <h3 class='fw-bold text-navy fs-3 mb-3 border-start border-danger border-3 ps-3'>Ramanthapur Local Experience: Uppal Junction Flyover Work</h3>
 
-<p>Road access around Ramanthapur matters during a move. A recent report on 25 October 2026 described a review of proposed road widening and approach roads around Uppal and Habsiguda junctions to address congestion. The plans are still under review, so customers should check current conditions rather than assume a closure. <a href='https://urbanacres.in/uppal-flyover-plan-advances-as-mmc-targets-habsiguda-traffic-gridlock/?utm_source=chatgpt.com'>Read the local project update.</a></p>
+<p>Road access around Ramanthapur matters during a move. A recent report on 25 October 2026 described a review of proposed road widening and approach roads around Uppal and Habsiguda junctions to address congestion. The plans are still under review, so customers should check current conditions rather than assume a closure. <a href='https://urbanacres.in/uppal-flyover-plan-advances-as-mmc-targets-habsiguda-traffic-gridlock/'>Read the local project update.</a></p>
 
 <p>A report in May 2026 also documented traffic diversions linked to Uppal flyover work, with congestion spilling into nearby residential lanes. For moves towards Uppal or the Warangal Highway, confirm truck access, loading space and the latest diversion before dispatch.</p>
 
@@ -93,8 +93,8 @@ $htmlcontent5 = '';
 <h2>Elite Logistics and Packers for Relocation<span class='text-danger'> in Gachibowli, Hyderabad
 </span></h2>
 
-<p><a href='https://en.wikipedia.org/wiki/Gachibowli?utm_source=chatgpt.com'>Gachibowli</a>, is a neighbourhood in Hyderabad, Telangana, within Serilingampally mandal of Rangareddy district. It is a major technology and residential hub near HITEC City.</p>
-<p><strong>Elite Logistics and Packers</strong> provides household shifting, office relocation, car and bike transportation, packing and unpacking. We have <b>40+ years of experience</b> and we are <b>IBA approval under reference EL-8709</b>, ISO 9001:2015 certification, <em>a 4.8/5 rating from 398 reviews</em>, GPS-monitored transit and written price-lock quotations.</p>
+<p><a href='https://en.wikipedia.org/wiki/Gachibowli'>Gachibowli</a>, is a neighbourhood in Hyderabad, Telangana, within Serilingampally mandal of Rangareddy district. It is a major technology and residential hub near HITEC City.</p>
+<p><strong>Elite Logistics and Packers</strong> provides household shifting, office relocation, car and bike transportation, packing and unpacking. We have <b>{$experience} years of experience</b> and we are <b>IBA approval under reference EL-8709</b>, ISO 9001:2015 certification, <em>a 4.8/5 rating from 398 reviews</em>, GPS-monitored transit and written price-lock quotations.</p>
 <p>If you are shifting in <a href='gachibowli-packers-movers-hyderabad'>Gachibowli</a>, moving towards <a href='nanakramguda-packers-movers-hyderabad'>Nanakramguda</a>, relocating near <a href='dlf-packers-movers-hyderabad'>DLF</a>, or planning a nearby move to <a href='kondapur-packers-movers-hyderabad'>Kondapur</a>, <a href='madhapur-packers-movers-hyderabad'>Madhapur</a> or <a href='tellapur-packers-movers-hyderabad'>Tellapur</a>, confirm building access and parking before moving day. For longer moves, you may be heading towards <a href='warangal-packers-movers-telangana'>Warangal</a>, <a href='vijayawada-packers-movers-andhra-pradesh'>Vijayawada</a>, <a href='bengaluru-packers-movers-karnataka'>Bengaluru</a>, <a href='chennai-packers-movers-tamil-nadu'>Chennai</a>, <a href='mumbai-packers-movers-maharashtra'>Mumbai</a> or <a href='pune-packers-movers-maharashtra'>Pune</a>. Check traffic and delivery access before dispatch.</p>
 <p>Call <a href='$phonehtml'>$phone</a>, available 24x7, to discuss your move.</p>
   ";
@@ -106,7 +106,7 @@ $htmlcontent5 = '';
 
 <div class='why-choose-list'>
 
-<p>40+ years of experience in packing, logistics and moving.</p>
+<p>{$experience} years of experience in packing, logistics and moving.</p>
 <p>IBA-approved documentation, reference EL-8709.</p>
 <p>ISO 9001:2015 certification listed by the company.</p>
 <p>5-layer bubble packing for household goods.</p>
@@ -147,7 +147,7 @@ $htmlcontent5 = '';
 <h3 class='fw-bold text-navy fs-3 mb-3 border-start border-danger border-3 ps-3'>Gachibowli Local Experience: IIIT Junction Road Closure</h3>
 
 <p>Road access needs special attention this week. From 27 October 2026, the stretch from DLF Gate No. 1 to Gachibowli Traffic Police Station was reported closed for another 90 days due to multi-level flyover and underpass construction at IIIT Junction. Reported diversions route some traffic through Gachibowli Junction, Indiranagar and Radisson Junction.</p>
-<p>Check the <a href='https://urbanacres.in/hyderabad-flyover-work-triggers-90-day-traffic-restrictions-at-iiit-junction/?utm_source=chatgpt.com'>traffic update </a>before dispatch.</p>
+<p>Check the <a href='https://urbanacres.in/hyderabad-flyover-work-triggers-90-day-traffic-restrictions-at-iiit-junction/'>traffic update </a>before dispatch.</p>
 
 <p>For a move near DLF, IIIT or Lingampally, confirm the approach road with the driver and allow extra travel time. Construction-related diversions may affect arrival schedules.</p>
 
@@ -178,7 +178,7 @@ $htmlcontent5 = '';
     $htmlcontent = "
 <h2>Elite Logistics and Packers for <span class='text-danger'> Household and Office Shifting </span></h2>
 
-<p><a href='https://en.wikipedia.org/wiki/Nacharam?utm_source=chatgpt.com'>Nacharam</a>, is a neighbourhood in Hyderabad, Telangana, falling under <b>Uppal Mandal in Medchal-Malkajgiri</b> district. It is part of the <b>Greater Hyderabad Municipal Corporation</b> and is known for its residential colonies and industrial area.</p>
+<p><a href='https://en.wikipedia.org/wiki/Nacharam'>Nacharam</a>, is a neighbourhood in Hyderabad, Telangana, falling under <b>Uppal Mandal in Medchal-Malkajgiri</b> district. It is part of the <b>Greater Hyderabad Municipal Corporation</b> and is known for its residential colonies and industrial area.</p>
 <p>The locality has road and public transport connections through Habsiguda, Moula Ali and nearby parts of eastern Hyderabad.</p>
 <p>If you are shifting within HMT Nagar, moving towards Snehapuri Colony, relocating near IICT, or planning a nearby move to <em>Mallapur, Habsiguda, Tarnaka or Uppal</em>, we plan the move after checking the building entrance and vehicle access. For longer journeys, we can arrange relocation towards <em>Warangal, Vijayawada, Bengaluru, Chennai, Mumbai, Pune</em> or Delhi. We also check traffic conditions before dispatch, particularly around Nacharam Main Road and Habsiguda junction.</p>
 
@@ -189,10 +189,10 @@ $htmlcontent5 = '';
 <div class='why-choose-content'>
 <h2> Why Choose Our Moving Support For Your Nacharam Shift?</h2>
 <div class='why-choose-list'>
-<p><span class='fw-bold'>40+ years of experience</span>: Our company brings long-standing experience in relocation and logistics.</p>
+<p><span class='fw-bold'>{$experience} years of experience</span>: Our company brings long-standing experience in relocation and logistics.</p>
 <p><span class='fw-bold'>IBA-approved documentation</span>: Our approval reference is EL-8709.</p>
 <p><span class='fw-bold'>ISO 9001:2015 certified</span>: We follow a documented quality management system.</p>
-<p><span class='fw-bold'>4.8/5 customer rating</span>: Our reviews page currently displays this rating from 39,850+ reviews.</p>
+<p><span class='fw-bold'>4.8/5 customer rating</span>: Our reviews page currently displays this rating from 398 reviews.</p>
 <p><span class='fw-bold'>5-layer bubble packing</span>: We use layered protection for suitable household belongings.</p>
 <p><span class='fw-bold'>Written price-lock quotation</span>: We provide written estimates based on the agreed moving requirements.</p>
 <p><span class='fw-bold'>GPS-monitored transit</span>: Shipment tracking is available for applicable services.</p>
@@ -254,7 +254,7 @@ $htmlcontent5 = '';
 
 <p><a href='https://en.wikipedia.org/wiki/Borabanda'>Borabanda</a>, is a residential area in Hyderabad, Telangana. It is part of the Greater Hyderabad Municipal Corporation. It is surrounded by <em>Erragadda, Kukatpally, Jubilee Hills and Madhapur</em>. There is a MMTS train station and TSRTC buses in the area.</p>
 <p>When moving within the area of Borabanda, you should consider the road width, parking space and road conditions. When moving within Moti Nagar, to Kalyan Nagar, near Rana Pratap Nagar or near <a href='erragadda-packers-movers-telangana'>Erragadda</a>, <a href='yousufguda-packers-movers-hyderabad'>Yousufguda</a>, <a href='kukatpally-packers-movers-hyderabad'>Kukatpally</a> and <a href='madhapur-packers-movers-hyderabad'>Madhapur</a> we will plan your vehicle and loading around these specific locations. We can also move further distances to <a href='warangal-packers-movers-telangana'>Warangal</a>, Vijayawada, Bengaluru, Chennai, Mumbai, Pune and Delhi. We will ensure the route is accessible and the delivery can be made. As we move to IT and business areas in Hyderabad we will ensure this is possible.</p>
-<p>We at <strong>Elite Logistics and Packers</strong> can help you move your home, office, car and bike. We can pack, load and move your home. We offer our services to over 250+ cities. Contact us on <a href='$phonehtml'>96668 97070.</a></p>
+<p>We at <strong>Elite Logistics and Packers</strong> can help you move your home, office, car and bike. We can pack, load and move your home. We offer our services to cities across India. Contact us on <a href='$phonehtml'>96668 97070.</a></p>
 
   ";
 
@@ -262,10 +262,10 @@ $htmlcontent5 = '';
 <div class='why-choose-content'>
 <h2>Why Choose Us For Your Borabanda Move?</h2>
 <div class='why-choose-list'>
-<p><span class='fw-bold'>40+ Years+ of Experience</span>: For 40+ years we have been providing moving services.</p>
-<p><span class='fw-bold'>65,000+ Moves Completed</span>: Over 65,000+ family moves have been completed.</p>
+<p><span class='fw-bold'>{$experience} Years of Experience</span>: For {$experience} years we have been providing moving services.</p>
+<p><span class='fw-bold'>{$happyClients} Moves Completed</span>: Over {$happyClients} family moves have been completed.</p>
 <p><span class='fw-bold'>4.8 Star Rating</span>: A 4.8 Star rating and 398+ review count.</p>
-<p><span class='fw-bold'>250+ Cities Coverage</span>:  We can help with your domestic moves.</p>
+<p><span class='fw-bold'>Pan-India Coverage</span>:  We can help with your domestic moves.</p>
 <p><span class='fw-bold'>Vehicles</span>: We offer 14ft, 17ft and 20ft enclosed trucks plus mini cargo vehicles.</p>
 <p><span class='fw-bold'>Written price-lock quotation</span>: We provide written estimates based on the agreed moving requirements.</p>
 <p><span class='fw-bold'>Packing</span>: We can help you pack your items using protective materials. We can also use wooden crates for suitable items. We can also offer GPS vehicles and transit insurance.</p>
@@ -327,19 +327,19 @@ $htmlcontent5 = '';
 
 <p><a href='https://en.wikipedia.org/wiki/Miyapur'>Miyapur</a>, Hyderabad (Telangana), is part of the Greater Hyderabad Municipal Corporation. It is an important transport hub in the north west of Hyderabad. There is transport via metro rail, and good road links.</p>
 <p>Care must be taken when moving within Miyapur. Consideration should be given to any busy roads and housing areas. If you are moving within Miyapur or to<em> <a href='madinaguda-packers-movers-telangana'>Madinaguda</a>, <a href='hafeezpet-packers-movers-hyderabad'>Hafeezpet</a>, <a href='chandanagar-packers-movers-hyderabad'>Chandanagar</a> and <a href='bachupally-packers-movers-hyderabad'>Bachupally</a> to <a href='nizampe-packers-movers-telangana'>Nizampe</a> </em>, vehicles and loading must be appropriately chosen for the exact location. Longer distances mean we can provide transport services to Warangal, Vijayawada, Bengaluru, Chennai, Pune, Mumbai and Delhi, and other cities in India. It is important to confirm the route, vehicle access and delivery conditions.</p>
-<p>We can provide house, office, car and bicycle relocation services in over 250 cities. Contact us on <a href='$phonehtml'>$phone</a>.</p>";
+<p>We can provide house, office, car and bicycle relocation services across India. Contact us on <a href='$phonehtml'>$phone</a>.</p>";
 
   $htmlcontent1 = "
 <div class='why-choose-content'>
 <h2>Why Choose Us for a Miyapur Move?</h2>
 <div class='why-choose-list'>
-<p>Over 40 years of experience</p>
-<p>We have provided moving services for over 40 years.</p>
-<p>Over 65,000 Moves Completed</p>
-<p>We have completed over 65,000 moves for families.</p>
+<p>{$experience} years of experience</p>
+<p>We have provided moving services for {$experience} years.</p>
+<p>{$happyClients} Moves Completed</p>
+<p>We have completed over {$happyClients} moves for families.</p>
 <p>4.8 Stars from Customers</p>
-<p>The company has a rating of 4.8 stars (398+ reviews).</p>
-<p>Move in 250+ Cities</p>
+<p>The company has a rating of 4.8 stars (398 reviews).</p>
+<p>Move Across India</p>
 <p>We provide relocation services in local and inter-city locations.</p>
 <p>Variety of Vehicle Sizes</p>
 <p>We offer 14ft, 17ft and 20ft enclosed vehicles, as well as mini load vehicles.</p>
@@ -411,8 +411,8 @@ $htmlcontent5 = '';
 <div class='why-choose-list'>
 <p><span class='fw-bold'>IBA approval:</span> Approval reference EL-8709 for relevant relocation billing.</p>
 <p><span class='fw-bold'>ISO 9001:2015 certification</span>: Our company has this quality certification.</p>
-<p><span class='fw-bold'>65,000+ families moved</span>: A relocation figure by us.</p>
-<p><span class='fw-bold'>250+ Indian cities covered</span>: Support for moves across multiple destinations.</p>
+<p><span class='fw-bold'>{$happyClients} families moved</span>: A relocation figure by us.</p>
+<p><span class='fw-bold'>Pan-India coverage</span>: Support for moves across multiple destinations.</p>
 <p><span class='fw-bold'>Written price-lock quotation</span>: We provide a written estimate based on the agreed inventory and moving requirements.</p>
 <p><span class='fw-bold'>Five-layer bubble packing</span>: Protective packing for suitable household goods and fragile items.</p>
 <p><span class='fw-bold'>GPS-monitored transit</span>: Tracking support for applicable shipments.</p>
@@ -477,7 +477,7 @@ $htmlcontent5 = '';
 
 <p><a href='https://en.wikipedia.org/wiki/Chennai'>Chennai</a> is the capital of Tamil Nadu and one of India's major coastal cities. It is an important centre for automobile manufacturing, information technology, healthcare and education. The city also has a large residential spread, from older neighbourhoods to new apartment developments along its expanding corridors.</p>
 <p>Moving within Chennai requires attention to the pickup location, traffic and building access. <b>A shift near T. Nagar may need a different vehicle arrangement</b> from a move around <rm>Velachery or Anna Nagar</em>. If you are relocating near Adyar, moving towards Porur, shifting around OMR, or planning a nearby move to <em>Tambaram, Avadi, Sriperumbudur or Chengalpattu</em>, we can plan the transport according to your goods and access conditions. For longer relocations, we also handle moves from <a href='chennai-packers-movers-tamil-nadu'>Chennai</a> to <a href='bengaluru-packers-movers-karnataka'>Bengaluru</a>, <a href='hyderabad-packers-movers-telangana'>Hyderabad</a>, <a href='coimbatore-packers-movers-tamil-nadu'>Coimbatore</a>, <a href='madurai-packers-movers-tamil-nadu'>Madurai</a>, <a href='pune-packers-movers-maharashtra'>Pune</a>, <a href='mumbai-packers-movers-maharashtra'>Mumbai</a>, <a href='delhi-packers-movers-delhi'>Delhi</a> and other destinations across India.</p>
-<p>At <strong>Elite Logistics and Packers</strong>, we provide household shifting, office relocation, car and bike transportation, packing, loading, unloading and storage services. We also arrange long-distance transportation using suitable covered vehicles. Call <a href='$phonethml'> $phone</a> to discuss your move and request a written quotation.</p>
+<p>At <strong>Elite Logistics and Packers</strong>, we provide household shifting, office relocation, car and bike transportation, packing, loading, unloading and storage services. We also arrange long-distance transportation using suitable covered vehicles. Call <a href='$phonehtml'> $phone</a> to discuss your move and request a written quotation.</p>
 <p><em>Up to Rs. 500 Off as per terms.</em></p>";
 
   $htmlcontent1 = "
@@ -487,14 +487,14 @@ $htmlcontent5 = '';
 <div class='why-choose-list'>
 <p><span class='fw-bold'>IBA approval</span>: Our approval reference is EL-8709. Customers should confirm the required documents for their particular relocation or reimbursement.</p>
 <p><span class='fw-bold'>ISO 9001:2015 certification</span>: We state this certification as part of our company credentials.</p>
-<p><span class='fw-bold'>65,000+ families moved</span>: Our company reports this relocation figure.</p>
-<p><span class='fw-bold'>250+ cities covered</span>: We provide relocation support across multiple Indian destinations.</p>
+<p><span class='fw-bold'>{$happyClients} families moved</span>: Our company reports this relocation figure.</p>
+<p><span class='fw-bold'>Pan-India coverage</span>: We provide relocation support across multiple Indian destinations.</p>
 <p><span class='fw-bold'>Written price lock</span>: We provide a written quotation showing the agreed services and charges.</p>
 <p><span class='fw-bold'>Live GPS tracking</span>: Tracking is available for eligible shipments.</p>
 <p><span class='fw-bold'>Five-layer bubble packing</span>: Extra protection is used for suitable fragile goods, glassware, furniture and electronics.</p>
 <p><span class='fw-bold'>24x7 assistance</span>: Customers can contact our support team at +91 96668 97070.</p>
 </div>
-<p>Our Chennai page displays a 4.8/5 customer rating in its main section and a 4.9 rating with 520+ verified moves in the review section. We recommend checking the latest rating and review details before booking.</p>
+<p>Our Chennai page displays a 4.8/5 customer rating in its main section and the same 4.8 rating from 398 reviews in the review section. We recommend checking the latest rating and review details before booking.</p>
 
 <h3>Plan Your Shift Today</h3>
 
@@ -548,7 +548,7 @@ $htmlcontent5 = '';
      $htmlcontent = "
 <h2>Packers and Movers Assistance in <span class='text-danger'> $city & Hyderabad</span></h2>
 
-<p><a href='https://en.wikipedia.org/wiki/Hyderabad?utm_source=chatgpt.com'>Hyderabad</a>, the capital of Telangana, is known for its technology industry, historic landmarks and growing residential communities. Learn more about the city. Finding <strong>reliable Packers and Movers in $city</strong> matters when you're moving your family, office or vehicle. Elite Logistics and Packers offers <strong>household shifting, office relocation, car and bike transportation, packing and unpacking</strong>, with written price-lock quotations and GPS-monitored transit. Our company lists over <em>40 years of experience, IBA approval under reference EL-8709, ISO 9001:2015 certification and a 4.9/5 rating from 39,850 reviews</em>. </p>
+<p><a href='https://en.wikipedia.org/wiki/Hyderabad'>Hyderabad</a>, the capital of Telangana, is known for its technology industry, historic landmarks and growing residential communities. Learn more about the city. Finding <strong>reliable Packers and Movers in $city</strong> matters when you're moving your family, office or vehicle. Elite Logistics and Packers offers <strong>household shifting, office relocation, car and bike transportation, packing and unpacking</strong>, with written price-lock quotations and GPS-monitored transit. Our company lists <em>{$experience} years of experience, IBA approval under reference EL-8709, ISO 9001:2015 certification and a 4.8/5 rating from 398 reviews</em>. </p>
 <p>Call <a href='$phonehtml'>$phone</a>, available 24x7, to discuss your move.</p>
   ";
 
@@ -560,7 +560,7 @@ $htmlcontent5 = '';
 <div class='why-choose-list'>
 <p><span class='fw-bold pb-0'>IBA-approved documentation:</span> Approval reference EL-8709 for relevant relocation billing requirements.</p>
 
-<p><span class='fw-bold mt-0'>40+ years of experience</span> Experience across household, office and vehicle relocation, as stated by the company.</p>
+<p><span class='fw-bold mt-0'>{$experience} years of experience</span> Experience across household, office and vehicle relocation, as stated by the company.</p>
 
 <p><span class='fw-bold'>Written price lock:</span>Receive a written quotation based on the agreed inventory and moving requirements.</p>
 
@@ -644,7 +644,7 @@ $htmlcontent5 = '';
 
 <p><strong>5-Layer Bubble Packing:</strong> Our process of packing involves protection of all the items through layers of bubble packing in order to protect your delicate items, glassware, electronic devices and furniture from rough handling and transportation movements.</p>
 
-<p>We are an India-based relocation company, stated to be ISO 9001:2015 certified and an IBA-approved logistics partner, offering services to people living in more than 250 cities of India. Please verify all the above credentials and claims of the company.</p>
+<p>We are an India-based relocation company, stated to be ISO 9001:2015 certified and an IBA-approved logistics partner, offering services to people living across India. Please verify all the above credentials and claims of the company.</p>
   ";
 
   $htmlcontent2 = "

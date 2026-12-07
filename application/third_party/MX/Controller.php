@@ -85,11 +85,11 @@ class MX_Controller
         $this->comp['companystate'] = "Telangana";
         $this->comp['themeColor'] = "#d31018";
 
-        $this->comp['experience'] = "40+";
-        $this->comp['startYear'] = "1986";
+        $this->comp['experience'] = "18+";
+        $this->comp['startYear'] = "2008";
 
         $this->comp['happyClients'] = "39,850+";
-        $this->comp['yearsExperience'] = "40+";
+        $this->comp['yearsExperience'] = "18+";
         $this->comp['secureShifting'] = "100%";
         $this->comp['statesCovered'] = "20+";
 

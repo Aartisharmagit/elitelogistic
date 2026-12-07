@@ -52,7 +52,7 @@ $faqsList = [
     ],
     [
         'q' => 'In which cities do you operate?',
-        'a' => 'The company claims its presence in more than 250 Indian cities.'
+        'a' => 'The company provides relocation services across India.'
     ],
     [
         'q' => 'How can I save on household shifting costs?',

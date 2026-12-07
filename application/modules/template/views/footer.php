@@ -23,7 +23,7 @@
           </div>
         </div>
         <p class="footer-desc small mb-4 leading-relaxed">
-          India's <?= $isoCode ?> certified relocation carrier and IBA-approved logistics partner (<?= $ibaCode ?>). Providing binding price lock quotes, multi-layer packing, and GPS-monitored container transit across 250+ Indian cities.
+          India's <?= $isoCode ?> certified relocation carrier and IBA-approved logistics partner (<?= $ibaCode ?>). Providing binding price lock quotes, multi-layer packing, and GPS-monitored container transit across India.
         </p>
         
         <!-- Social Icons: 36px Circular Outline -->

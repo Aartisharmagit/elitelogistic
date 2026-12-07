@@ -26,7 +26,7 @@
                             <div class="about-exp-label">Years of Trust</div>
                             <div class="d-flex align-items-center gap-1 text-white small">
                                 <i class="bi bi-star-fill text-warning"></i>
-                                <span>250+ Cities Covered</span>
+                                <span>Pan-India Service</span>
                             </div>
                         </div>
                     </div>
@@ -48,7 +48,7 @@
                 </p>
 
                 <p class="inner-lead-desc text-secondary mb-4">
-                    We provide the following services: household shifting, office relocation, bike transportation, car transportation, packing and moving, and loading and unloading in 250+ cities in India.
+                    We provide the following services: household shifting, office relocation, bike transportation, car transportation, packing and moving, and loading and unloading across India.
                 </p>
 
                 <!-- Service Badges Grid -->
@@ -186,7 +186,7 @@
                         <h3 class="inner-card-title fs-5 fw-bold text-dark mb-0 mb-md-2">GPS Monitored Container Transit</h3>
                     </div>
                     <p class="inner-card-text text-secondary mb-0">
-                        Knowing the location of the shipment during the transit may give customers extra comfort. GPS monitored container transit for applicable shipments is available. Our services operate in more than 250 Indian cities and support customers planning relocations from one city to another.
+                        Knowing the location of the shipment during the transit may give customers extra comfort. GPS monitored container transit for applicable shipments is available. Our services operate across India and support customers planning relocations from one city to another.
                     </p>
                 </div>
             </div>

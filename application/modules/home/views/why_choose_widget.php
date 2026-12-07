@@ -79,7 +79,7 @@
         </div>
       </div>
 
-      <!-- 5. 16+ Years of Experience -->
+      <!-- 5. 18+ Years of Experience -->
       <div class="col-12 col-md-6 col-lg-4">
         <div class="shared-card why-feature-card p-4 h-100 d-flex flex-column justify-content-between scroll-reveal stagger-2">
           <div>

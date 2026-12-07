@@ -20,7 +20,7 @@
             </div>
             <h2 class="inner-section-title">Get in Touch with Our Moving Experts</h2>
             <p class="inner-section-subtitle">
-                Available 24 hours a day across 250+ branch hubs in India for instant relocation support.
+                Available 24 hours a day across India for instant relocation support.
             </p>
         </div>
 
