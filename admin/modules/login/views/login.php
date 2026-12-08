@@ -8,7 +8,7 @@
     
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
-    <link rel="icon" type="image/png" href="<?=base_url()?>assets/img/logo/logo.png"/>
+    <link rel="icon" type="image/png" href="<?=base_url('assets/img/logo/favicon.png')?>">
     
     <style>
         * {
