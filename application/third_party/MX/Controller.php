@@ -88,7 +88,7 @@ class MX_Controller
         $this->comp['experience'] = "18+";
         $this->comp['startYear'] = "2008";
 
-        $this->comp['happyClients'] = "39,850+";
+        $this->comp['happyClients'] = "398";
         $this->comp['yearsExperience'] = "18+";
         $this->comp['secureShifting'] = "100%";
         $this->comp['statesCovered'] = "20+";

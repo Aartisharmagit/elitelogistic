@@ -263,8 +263,8 @@ $htmlcontent5 = '';
 <h2>Why Choose Us For Your Borabanda Move?</h2>
 <div class='why-choose-list'>
 <p><span class='fw-bold'>{$experience} Years of Experience</span>: For {$experience} years we have been providing moving services.</p>
-<p><span class='fw-bold'>{$happyClients} Moves Completed</span>: Over {$happyClients} family moves have been completed.</p>
-<p><span class='fw-bold'>4.8 Star Rating</span>: A 4.8 Star rating and 398+ review count.</p>
+<p><span class='fw-bold'>{$happyClients} Moves Completed</span>: {$happyClients} family moves have been completed.</p>
+<p><span class='fw-bold'>4.8 Star Rating</span>: A 4.8 Star rating and 398 review count.</p>
 <p><span class='fw-bold'>Pan-India Coverage</span>:  We can help with your domestic moves.</p>
 <p><span class='fw-bold'>Vehicles</span>: We offer 14ft, 17ft and 20ft enclosed trucks plus mini cargo vehicles.</p>
 <p><span class='fw-bold'>Written price-lock quotation</span>: We provide written estimates based on the agreed moving requirements.</p>
@@ -336,7 +336,7 @@ $htmlcontent5 = '';
 <p>{$experience} years of experience</p>
 <p>We have provided moving services for {$experience} years.</p>
 <p>{$happyClients} Moves Completed</p>
-<p>We have completed over {$happyClients} moves for families.</p>
+<p>We have completed {$happyClients} moves for families.</p>
 <p>4.8 Stars from Customers</p>
 <p>The company has a rating of 4.8 stars (398 reviews).</p>
 <p>Move Across India</p>
