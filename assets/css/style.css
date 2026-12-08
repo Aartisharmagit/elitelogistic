@@ -3809,13 +3809,20 @@ body:has(#navMenuToggle:checked) {
    -------------------------------------------------------------------------- */
 .reviews-scroll-wrap {
   scroll-behavior: smooth;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-padding: 0 16px;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+}
+
+.reviews-scroll-wrap>[class*="col-"] {
+  scroll-snap-align: start;
 }
 
 @media (max-width: 991.98px) {
   .reviews-scroll-wrap {
-    scroll-snap-type: x mandatory;
-    scroll-padding: 0 16px;
-    -webkit-overflow-scrolling: touch;
     scrollbar-width: none;
   }
 

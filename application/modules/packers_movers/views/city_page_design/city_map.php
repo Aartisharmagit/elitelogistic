@@ -30,14 +30,13 @@ $office_address = isset($city_addresses[$city_address_key]) ? $city_addresses[$c
 $is_kukatpally_listing = $city_address_key === 'kukatpally';
 $map_lat = '';
 $map_lon = '';
-$directions_url = 'https://www.google.com/maps/search/?api=1&query=' . rawurlencode($city . ', ' . $state);
 
 if ($is_kukatpally_listing) {
   $map_title = 'ELITE LOGISTIC PACKERS AND MOVERS IN HYDERABAD';
   $real_google_map_url = "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3805.6250375404!2d78.3922292!3d17.477651899999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb91db3c2f9717%3A0x974c3dab1a09c914!2sELITE%20LOGISTIC%20PACKERS%20AND%20MOVERS%20IN%20HYDERABAD!5e0!3m2!1sen!2sin!4v1793168191631!5m2!1sen!2sin";
   $map_lat = '17.4776519';
   $map_lon = '78.3922292';
-  $directions_url = 'https://maps.google.com/?cid=10894080133441603860';
+  $map_query = $map_lat . ',' . $map_lon;
 } else {
   $map_title = 'Map of ' . $city . ', ' . $state;
   foreach ($cities as $city_data) {
@@ -58,11 +57,9 @@ if ($is_kukatpally_listing) {
       $office_address['postal_code'],
     ));
     $real_google_map_url = 'https://www.google.com/maps?q=' . rawurlencode($map_query) . '&z=13&output=embed';
-    $directions_url = 'https://www.google.com/maps/search/?api=1&query=' . rawurlencode($map_query);
   } elseif ($map_lat !== '' && $map_lon !== '') {
     $map_query = $map_lat . ',' . $map_lon;
     $real_google_map_url = 'https://www.google.com/maps?q=' . rawurlencode($map_query) . '&z=13&output=embed';
-    $directions_url = 'https://www.google.com/maps/search/?api=1&query=' . rawurlencode($map_query);
   } else {
     $map_query = $city . ', ' . $state;
     $real_google_map_url = 'https://www.google.com/maps?q=' . rawurlencode($map_query) . '&z=12&output=embed';
@@ -122,10 +119,6 @@ if ($is_kukatpally_listing) {
       </div>
     </div>
     <div class="d-flex align-items-center gap-2 flex-shrink-0">
-      <a href="<?= htmlspecialchars($directions_url, ENT_QUOTES, 'UTF-8') ?>" target="_blank" rel="noopener noreferrer" class="btn btn-outline-danger rounded-pill px-3 py-2 fw-semibold d-inline-flex align-items-center gap-1.5 small shadow-sm">
-        <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>
-        <span>Get Directions</span>
-      </a>
       <?php if (!empty($phone)): ?>
         <a href="<?= !empty($phonehtml) ? $phonehtml : 'tel:' . $phone ?>" class="btn btn-danger rounded-pill px-3 py-2 fw-semibold d-inline-flex align-items-center gap-1.5 small shadow-sm">
           <i class="bi bi-telephone-fill" aria-hidden="true"></i>
