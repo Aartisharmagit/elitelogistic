@@ -2691,7 +2691,7 @@ body:has(#navMenuToggle:checked) {
   }
 
   to {
-    --num-families: 65000;
+    --num-families: 398;
   }
 }
 
