@@ -8,7 +8,7 @@ $defaultGallery = [
         'cat' => 'house',
         'cat_label' => 'Household',
         'desc' => 'Multi-layer bubble and foam wrapped household furniture prepared for interstate relocation.',
-        'img' => 'assets/img/household_shifting.jpg',
+        'img' => 'assets/img/household_shifting.webp',
         'icon' => 'bi-house-heart-fill'
     ],
     [
@@ -17,7 +17,7 @@ $defaultGallery = [
         'cat' => 'packing',
         'cat_label' => 'Packing',
         'desc' => '5-layer protective wrapping on fragile glass and electronic appliances.',
-        'img' => 'assets/img/packing_moving.jpg',
+        'img' => 'assets/img/packing_moving.webp',
         'icon' => 'bi-box-seam-fill'
     ],
     [
@@ -26,7 +26,7 @@ $defaultGallery = [
         'cat' => 'office',
         'cat_label' => 'Office',
         'desc' => 'Systematic workstation labeling and server rack packing for seamless business moves.',
-        'img' => 'assets/img/office_shifting.jpg',
+        'img' => 'assets/img/office_shifting.webp',
         'icon' => 'bi-building-fill'
     ],
     [
@@ -35,7 +35,7 @@ $defaultGallery = [
         'cat' => 'vehicles',
         'cat_label' => 'Vehicles',
         'desc' => 'Hydraulic car carrier trailers ensuring zero-scratch vehicle transit across India.',
-        'img' => 'assets/img/car_transportation.jpg',
+        'img' => 'assets/img/car_transportation.webp',
         'icon' => 'bi-car-front-fill'
     ],
     [
@@ -53,7 +53,7 @@ $defaultGallery = [
         'cat' => 'vehicles',
         'cat_label' => 'Vehicles',
         'desc' => 'Solid wooden frame crating for premium motorcycles and scooters.',
-        'img' => 'assets/img/bike_transportation.jpg',
+        'img' => 'assets/img/bike_transportation.webp',
         'icon' => 'bi-bicycle'
     ],
     [
@@ -62,7 +62,7 @@ $defaultGallery = [
         'cat' => 'house',
         'cat_label' => 'Household',
         'desc' => 'Dismantling and reassembly by trained in-house carpenter specialists.',
-        'img' => 'assets/img/loading_unloading.jpg',
+        'img' => 'assets/img/loading_unloading.webp',
         'icon' => 'bi-tools'
     ],
     [
@@ -142,6 +142,16 @@ if (!empty($photos)) {
 } else {
     $items = $defaultGallery;
 }
+
+// Serve the smaller .webp copy when one exists next to the original image
+foreach ($items as &$it) {
+    foreach (['img', 'thumb'] as $key) {
+        if (empty($it[$key])) continue;
+        $webp = preg_replace('/\.(jpe?g|png)$/i', '.webp', $it[$key]);
+        if (file_exists(FCPATH . $webp)) $it[$key] = $webp;
+    }
+}
+unset($it);
 ?>
 
 <!-- Breadcrumbs Banner -->
@@ -194,7 +204,7 @@ if (!empty($photos)) {
                         $cardSrc = !empty($item['thumb']) && file_exists(FCPATH . $item['thumb']) ? $item['thumb'] : $item['img'];
                         if (!empty($cardSrc) && file_exists(FCPATH . $cardSrc)): 
                         ?>
-                            <img src="<?= base_url($cardSrc) ?>" alt="<?= htmlspecialchars($item['title']) ?>" class="gal-card-img" loading="lazy">
+                            <img src="<?= base_url($cardSrc) ?>" alt="<?= htmlspecialchars($item['title']) ?>" class="gal-card-img" width="600" height="600" loading="lazy">
                         <?php else: ?>
                             <div class="gal-placeholder">
                                 <i class="bi <?= $item['icon'] ?> gal-placeholder-icon"></i>
@@ -224,7 +234,7 @@ if (!empty($photos)) {
                         </a>
                         
                         <?php if (!empty($item['img']) && file_exists(FCPATH . $item['img'])): ?>
-                            <img src="<?= base_url($item['img']) ?>" alt="<?= htmlspecialchars($item['title']) ?>" class="lightbox-img">
+                            <img src="<?= base_url($item['img']) ?>" alt="<?= htmlspecialchars($item['title']) ?>" class="lightbox-img" loading="lazy">
                         <?php else: ?>
                             <div class="gal-placeholder lightbox-placeholder">
                                 <i class="bi <?= $item['icon'] ?> lightbox-placeholder-icon"></i>

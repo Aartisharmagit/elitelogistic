@@ -85,7 +85,7 @@
 
           <!-- Featured Service Photo with Overlay -->
           <div class="position-relative mb-4 overflow-hidden rounded-3 border border-light-subtle">
-            <img src="<?= base_url('assets/img/car_transportation.jpg') ?>" alt="Car Transport in <?= $city_name ?> - <?= htmlspecialchars($company3) ?>" class="img-fluid w-100 city-featured-img" loading="lazy">
+            <img src="<?= base_url('assets/img/car_transportation.webp') ?>" alt="Car Transport in <?= $city_name ?> - <?= htmlspecialchars($company3) ?>" class="img-fluid w-100 city-featured-img" loading="lazy">
             <div class="position-absolute bottom-0 start-0 m-3 p-2.5 px-3 bg-white bg-opacity-95 rounded-pill shadow-sm border border-light-subtle d-inline-flex align-items-center gap-2">
               <i class="bi bi-geo-alt-fill text-danger small"></i>
               <span class="fw-semibold text-navy small">Doorstep car pickup &amp; delivery across <?= $city_name ?></span>

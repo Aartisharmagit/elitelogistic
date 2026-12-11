@@ -183,7 +183,7 @@
     <!-- Rated 4.9/5 line & Write a Review Button -->
     <div class="review-actions-bar text-center d-flex flex-wrap align-items-center justify-content-center gap-3 pt-2">
       <div class="d-inline-flex align-items-center gap-2 bg-light px-3 py-2 rounded-pill border">
-        <img class="home-google-review-image" src="<?= base_url('assets/img/review/google_rating.webp') ?>" alt="Google customer reviews for Elite Logistics and Packers">
+        <img class="home-google-review-image" src="<?= base_url('assets/img/review/google_rating.webp') ?>" alt="Google customer reviews for Elite Logistics and Packers" loading="lazy">
         <span class="small fw-bold text-dark">Rated <?= $ratingValue ?>/5 on <?= $happyClients ?> moves</span>
       </div>
 

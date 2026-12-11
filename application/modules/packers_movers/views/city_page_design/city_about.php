@@ -13,7 +13,7 @@ if (!isset($htmlcontent)) {
     </div>
     <div class="col-12 col-lg-5">
       <div class="city-intro-image">
-        <img src="<?= base_url('assets/img/service/packing-hero-bike.webp') ?>" alt="Professional packing and moving service" title="Professional packing and moving service" class="img-fluid" loading="lazy">
+        <img src="<?= base_url('assets/img/service/packing-hero-bike.webp') ?>" alt="Professional packing and moving service" title="Professional packing and moving service" class="img-fluid" width="1200" height="900" loading="lazy">
         <div class="city-intro-image-badge">
           <strong>Safe &amp; Reliable</strong>
           <span>Professional moving support</span>
@@ -31,7 +31,7 @@ if (!isset($htmlcontent)) {
       <div class="row g-4 g-lg-5 align-items-stretch">
         <div class="col-12 col-lg-5 d-flex">
           <div class="w-100 h-100 overflow-hidden rounded-4 shadow-sm">
-            <img src="<?= base_url('assets/img/service/truck-loaded.webp') ?>" alt="Loaded moving truck for relocation services" class="img-fluid w-100 h-100 object-fit-cover" loading="lazy">
+            <img src="<?= base_url('assets/img/service/truck-loaded.webp') ?>" alt="Loaded moving truck for relocation services" class="img-fluid w-100 h-100 object-fit-cover" width="1200" height="900" loading="lazy">
           </div>
         </div>
         <div class="col-12 col-lg-7">

@@ -21,7 +21,7 @@
       <!-- Left Column: Featured Photo -->
       <div class="col-12 col-lg-5">
         <div class="about-image-wrapper position-relative">
-          <img src="<?= base_url('assets/img/car_transportation.jpg') ?>" alt="Professional Car Transportation Services - <?= htmlspecialchars($company3) ?>" class="about-main-img" width="1080" height="720" loading="lazy">
+          <img src="<?= base_url('assets/img/car_transportation.webp') ?>" alt="Professional Car Transportation Services - <?= htmlspecialchars($company3) ?>" class="about-main-img" width="1080" height="720" loading="lazy">
         </div>
       </div>
 

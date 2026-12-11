@@ -19,7 +19,7 @@
       <div class="col-12 col-lg-4">
         <div class="footer-brand-wrap mb-3">
           <div class="footer-logo-badge d-inline-block">
-            <img src="<?= base_url('assets/img/logo/logo.png') ?>" alt="<?= $company3 ?> Relocation Logo" width="237" height="40" class="footer-logo img-fluid" loading="lazy">
+            <img src="<?= base_url('assets/img/logo/logo.webp') ?>" alt="<?= $company3 ?> Relocation Logo" width="237" height="40" class="footer-logo img-fluid" loading="lazy">
           </div>
         </div>
         <p class="footer-desc small mb-4 leading-relaxed">
