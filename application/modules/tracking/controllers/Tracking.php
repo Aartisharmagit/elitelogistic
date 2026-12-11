@@ -10,7 +10,7 @@ class Tracking extends MX_Controller {
         $this->load->model('tracking_mdl');
         $data['samples'] = $this->tracking_mdl->get_sample_shipments(5);
         $data['title'] = "Track Your Shipment | Get Real-Time Shipping Updates";
-        $data['description'] = "Track shipment with tracking number or LR number. Get real-time updates of your household shifting, cargo, or vehicle transportation. Get instant tracking with accurate status";
+        $data['description'] = "Track your shipment with the tracking or LR number and get status updates for household goods, cargo or vehicle transport.";
         $data['module'] = "tracking";
         $data['view_file'] = "tracking";
         echo Modules::run('template/layout2', $data);

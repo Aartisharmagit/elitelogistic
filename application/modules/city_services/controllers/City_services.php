@@ -28,8 +28,8 @@ class City_services extends MX_Controller
         $city = $this->format_city($city_slug);
         $data['city'] = $city;
         $data['ctlink'] = $city_slug;
-        $data['title'] = "Best Home Shifting Services in $city | " . $this->comp['company3'];
-        $data['description'] = "Get reliable, safe, and professional home shifting services in $city from " . $this->comp['company3'] . ". Smooth door-to-door household relocation at affordable rates.";
+        $data['title'] = "Home Shifting in $city | Elite Logistics";
+        $data['description'] = "Safe home shifting services in $city with careful packing and door-to-door delivery at affordable rates. Get a written quote today.";
         $data['module'] = "city_services";
         $data['view_file'] = "home_shifting";
         echo Modules::run('template/layout2', $data);
@@ -43,7 +43,7 @@ class City_services extends MX_Controller
         $city = $this->format_city($city_slug);
         $data['city'] = $city;
         $data['ctlink'] = $city_slug;
-        $data['title'] = "Professional Office Relocation Services in $city | " . $this->comp['company3'];
+        $data['title'] = "Office Shifting in $city | Elite Logistics";
         $data['description'] = "Smooth and secure office shifting services in $city by " . $this->comp['company3'] . ". Minimize downtime with our experienced office relocation experts.";
         $data['module'] = "city_services";
         $data['view_file'] = "office_shifting";
@@ -58,7 +58,7 @@ class City_services extends MX_Controller
         $city = $this->format_city($city_slug);
         $data['city'] = $city;
         $data['ctlink'] = $city_slug;
-        $data['title'] = "Safe Car Transportation Services in $city | " . $this->comp['company3'];
+        $data['title'] = "Car Transport in $city | Elite Logistics";
         $data['description'] = "Secure car carrier and transportation services in $city by " . $this->comp['company3'] . ". On-time and damage-free vehicle delivery across India.";
         $data['module'] = "city_services";
         $data['view_file'] = "car_transport";
@@ -73,7 +73,7 @@ class City_services extends MX_Controller
         $city = $this->format_city($city_slug);
         $data['city'] = $city;
         $data['ctlink'] = $city_slug;
-        $data['title'] = "Reliable Bike Transportation Services in $city | " . $this->comp['company3'];
+        $data['title'] = "Bike Transport in $city | Elite Logistics";
         $data['description'] = "Hire trusted two-wheeler and bike shifting services in $city from " . $this->comp['company3'] . ". We ensure scratch-free and timely delivery.";
         $data['module'] = "city_services";
         $data['view_file'] = "bike_transport";
@@ -88,7 +88,7 @@ class City_services extends MX_Controller
         $city = $this->format_city($city_slug);
         $data['city'] = $city;
         $data['ctlink'] = $city_slug;
-        $data['title'] = "Packing and Moving Services in $city | " . $this->comp['company3'];
+        $data['title'] = "Packing and Moving in $city | Elite Logistics";
         $data['description'] = "Secure packing and moving services in $city by " . $this->comp['company3'] . ". High quality multi-layer packaging and safe handling.";
         $data['module'] = "city_services";
         $data['view_file'] = "packing_moving";
@@ -103,7 +103,7 @@ class City_services extends MX_Controller
         $city = $this->format_city($city_slug);
         $data['city'] = $city;
         $data['ctlink'] = $city_slug;
-        $data['title'] = "Loading & Unloading Services in $city | " . $this->comp['company3'];
+        $data['title'] = "Loading & Unloading in $city | Elite Logistics";
         $data['description'] = "Safe and professional loading and unloading services in $city by " . $this->comp['company3'] . ". Skilled workforce with heavy lifting equipment.";
         $data['module'] = "city_services";
         $data['view_file'] = "loading_unloading";

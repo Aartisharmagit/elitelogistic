@@ -3,8 +3,8 @@ class About extends MX_Controller
 {
     function index()
     {
-        $data['title'] = "About Us - Trusted Packers and Movers | " . $this->comp['company3'];
-        $data['description'] = "Learn about " . $this->comp['company3'] . ", IBA-approved packers and movers with 18+ years of experience. Safe packing, transparent pricing and stress-free relocation across India.";
+        $data['title'] = "About Us | " . $this->comp['company3'];
+        $data['description'] = "IBA-approved packers and movers with 18+ years of experience. Safe packing, clear pricing and stress-free relocation across India.";
         $data['module'] = "about";
         $data['view_file'] = "about";
         echo Modules::run('template/layout2', $data);
@@ -12,8 +12,8 @@ class About extends MX_Controller
 
     function choose()
     {
-        $data['title'] = "Why Choose Us - Best Packers and Movers | " . $this->comp['company3'];
-        $data['description'] = "See why customers choose " . $this->comp['company3'] . ": careful packing, transparent pricing, trained crew, GPS tracking and damage-free home and vehicle shifting across India.";
+        $data['title'] = "Why Choose Us | " . $this->comp['company3'];
+        $data['description'] = "Why customers choose us: careful packing, clear pricing, trained crew, GPS tracking and safe home and vehicle shifting across India.";
         $data['module'] = "about";
         $data['view_file'] = "choose";
         echo Modules::run('template/layout2', $data);
@@ -22,7 +22,7 @@ class About extends MX_Controller
     function faqs()
     {
         $data['title'] = "Frequently Asked Questions | " . $this->comp['company3'];
-        $data['description'] = "Find clear answers to frequently asked questions about " . $this->comp['company3'] . ", pricing, packing materials, IBA approval, tracking, and relocation services across India.";
+        $data['description'] = "Answers to common questions about pricing, packing materials, IBA approval, shipment tracking and relocation services across India.";
         $data['module'] = "about";
         $data['view_file'] = "faqs";
         echo Modules::run('template/layout2', $data);

@@ -16,7 +16,7 @@ class Services extends MX_Controller
     function home_shifting()
     {
         $data['title'] = "Best Home Shifting Services | " . $this->comp['company3'];
-        $data['description'] = "Get reliable, safe, and professional home shifting services from " . $this->comp['company3'] . ". Smooth door-to-door household relocation at affordable rates across India.";
+        $data['description'] = "Reliable and safe home shifting services with door-to-door household relocation at affordable rates across India. Get a written quote.";
         $data['module'] = "services";
         $data['view_file'] = "home_shifting";
         echo Modules::run('template/layout2', $data);
@@ -24,7 +24,7 @@ class Services extends MX_Controller
 
     function office_shifting()
     {
-        $data['title'] = "Professional Office Relocation Services | " . $this->comp['company3'];
+        $data['title'] = "Office Relocation Services | " . $this->comp['company3'];
         $data['description'] = "Smooth and secure corporate and office shifting services by " . $this->comp['company3'] . ". Minimize business downtime with experienced relocation experts.";
         $data['module'] = "services";
         $data['view_file'] = "office_shifting";
@@ -33,7 +33,7 @@ class Services extends MX_Controller
 
     function car_transport()
     {
-        $data['title'] = "Safe Car Transportation Services | " . $this->comp['company3'];
+        $data['title'] = "Car Transportation Services | Elite Logistics";
         $data['description'] = "Secure car carrier and vehicle transportation services by " . $this->comp['company3'] . ". On-time and damage-free enclosed car delivery across India.";
         $data['module'] = "services";
         $data['view_file'] = "car_transport";
@@ -42,7 +42,7 @@ class Services extends MX_Controller
 
     function bike_transport()
     {
-        $data['title'] = "Reliable Bike Transportation Services | " . $this->comp['company3'];
+        $data['title'] = "Bike Transportation Services | Elite Logistics";
         $data['description'] = "Hire trusted two-wheeler and bike shifting services across India from " . $this->comp['company3'] . ". We ensure scratch-free and timely door-to-door delivery.";
         $data['module'] = "services";
         $data['view_file'] = "bike_transport";

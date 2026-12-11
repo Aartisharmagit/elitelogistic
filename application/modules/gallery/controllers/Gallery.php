@@ -9,7 +9,7 @@ class Gallery extends MX_Controller {
     function photo_gallery()
     {
         $data['title'] = "Photo Gallery | " . $this->comp['company3'];
-        $data['description'] = "Explore visual highlights of our cargo handling, warehouse storage, specialized container fleets, and global logistics operations at " . $this->comp['company3'] . ".";
+        $data['description'] = "See photos of our packing, loading, vehicle transport and relocation work at " . $this->comp['company3'] . ".";
         
         $this->db->where('status', 1);
         $this->db->order_by('auto_id', 'DESC');
