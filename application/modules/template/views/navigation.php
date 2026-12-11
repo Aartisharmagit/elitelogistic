@@ -36,7 +36,7 @@
     <div class="container d-flex justify-content-between align-items-center flex-nowrap h-100">
       <!-- Left: Logo -->
       <a class="nav-brand-link d-inline-flex align-items-center" href="<?= site_url() ?>" title="<?= $company3 ?> Home" aria-label="<?= $company3 ?> Home">
-        <img src="<?= base_url('assets/img/logo/logo.png') ?>" alt="<?= $company3 ?> Logo" width="356" height="60" class="nav-logo-img" loading="eager" fetchpriority="high">
+        <img src="<?= base_url('assets/img/logo/logo.webp') ?>" alt="<?= $company3 ?> Logo" width="356" height="60" class="nav-logo-img" loading="eager" fetchpriority="high">
       </a>
 
       <!-- Right Action Group: Phone Pill -> Get Quote Button -> Hamburger Button -->
@@ -86,7 +86,7 @@
         <div class="container h-100 d-flex justify-content-between align-items-center flex-nowrap">
           <!-- Left: Logo -->
           <a class="nav-brand-link d-inline-flex align-items-center" href="<?= site_url() ?>" title="<?= $company3 ?> Home" aria-label="<?= $company3 ?> Home">
-            <img src="<?= base_url('assets/img/logo/logo.png') ?>" alt="<?= $company3 ?> Logo" width="356" height="60" class="nav-logo-img" loading="lazy">
+            <img src="<?= base_url('assets/img/logo/logo.webp') ?>" alt="<?= $company3 ?> Logo" width="356" height="60" class="nav-logo-img" loading="lazy">
           </a>
 
           <!-- Right Action Group -->
@@ -313,19 +313,19 @@
                   <div class="mega-featured-cities-wrap">
                     <span class="mega-cities-label">Major Hubs:</span>
                     <div class="mega-city-chips">
-                      <a href="<?= site_url('gachibowli-packers-movers-hyderabad') ?>" class="mega-city-chip" title="Packers and Movers in Patna">
+                      <a href="<?= site_url('gachibowli-packers-movers-hyderabad') ?>" class="mega-city-chip" title="Packers and Movers in Gachibowli">
                         <i class="bi bi-geo-alt" aria-hidden="true"></i>
                         <span>Gachibowli</span>
                       </a>
-                      <a href="<?= site_url('kondapur-packers-movers-hyderabad') ?>" class="mega-city-chip" title="Packers and Movers in Gaya">
+                      <a href="<?= site_url('kondapur-packers-movers-hyderabad') ?>" class="mega-city-chip" title="Packers and Movers in Kondapur">
                         <i class="bi bi-geo-alt" aria-hidden="true"></i>
                         <span>Kondapur</span>
                       </a>
-                      <a href="<?= site_url('manikonda-packers-movers-hyderabad') ?>" class="mega-city-chip" title="Packers and Movers in Bhagalpur">
+                      <a href="<?= site_url('manikonda-packers-movers-hyderabad') ?>" class="mega-city-chip" title="Packers and Movers in Manikonda">
                         <i class="bi bi-geo-alt" aria-hidden="true"></i>
                         <span>Manikonda</span>
                       </a>
-                      <a href="<?= site_url('miyapur-packers-movers-hyderabad') ?>" class="mega-city-chip" title="Packers and Movers in Muzaffarpur">
+                      <a href="<?= site_url('miyapur-packers-movers-hyderabad') ?>" class="mega-city-chip" title="Packers and Movers in Miyapur">
                         <i class="bi bi-geo-alt" aria-hidden="true"></i>
                         <span>Miyapur</span>
                       </a>
@@ -334,7 +334,7 @@
                 </div>
 
                 <div class="mega-featured-bottom">
-                  <a href="<?= site_url('hyderabad') ?>" class="btn-featured-state" title="Explore Bihar Network">
+                  <a href="<?= site_url('hyderabad') ?>" class="btn-featured-state" title="Explore Hyderabad">
                     <span>Explore Hyderabad</span>
                     <i class="bi bi-arrow-right" aria-hidden="true"></i>
                   </a>
@@ -546,36 +546,65 @@
               </summary>
               <div class="mega-acc-body">
                 <div class="mega-featured-card mega-mobile-featured-card mt-2">
-                  <div class="d-flex align-items-center justify-content-between mb-2">
-                    <div class="d-flex align-items-center gap-2">
-                      <i class="bi bi-geo-alt-fill text-danger fs-4" aria-hidden="true"></i>
-                      <span class="fw-bold fs-5 text-dark">Bihar</span>
+                  <div class="mega-featured-top">
+                    <div class="d-flex align-items-center justify-content-between mb-3">
+                      <div class="mega-featured-icon-wrap" aria-hidden="true">
+                        <span class="mega-featured-pulse-ring"></span>
+                        <div class="mega-featured-icon-circle">
+                          <i class="bi bi-geo-alt-fill"></i>
+                        </div>
+                      </div>
+                      <span class="mega-featured-hq-badge"><i class="bi bi-patch-check-fill me-1"></i>Head Office</span>
                     </div>
-                    <span class="mega-featured-hq-badge badge bg-danger text-white rounded-pill px-2 py-1">Head Office</span>
+
+                    <div class="mega-featured-heading-wrap">
+                      <p class="mega-featured-state-name">Hyderabad</p>
+                      <p class="mega-featured-state-sub">Our branch network in Hyderabad</p>
+                    </div>
+
+                    <div class="mega-featured-facts">
+                      <span class="mega-fact-item">
+                        <i class="bi bi-buildings-fill" aria-hidden="true"></i>
+                        <strong>38+</strong> Cities Served
+                      </span>
+                    </div>
+
+                    <div class="mega-featured-cities-wrap">
+                      <span class="mega-cities-label">Major Hubs:</span>
+                      <div class="mega-city-chips">
+                        <a href="<?= site_url('gachibowli-packers-movers-hyderabad') ?>" class="mega-city-chip" title="Packers and Movers in Gachibowli">
+                          <i class="bi bi-geo-alt" aria-hidden="true"></i>
+                          <span>Gachibowli</span>
+                        </a>
+                        <a href="<?= site_url('kondapur-packers-movers-hyderabad') ?>" class="mega-city-chip" title="Packers and Movers in Kondapur">
+                          <i class="bi bi-geo-alt" aria-hidden="true"></i>
+                          <span>Kondapur</span>
+                        </a>
+                        <a href="<?= site_url('manikonda-packers-movers-hyderabad') ?>" class="mega-city-chip" title="Packers and Movers in Manikonda">
+                          <i class="bi bi-geo-alt" aria-hidden="true"></i>
+                          <span>Manikonda</span>
+                        </a>
+                        <a href="<?= site_url('miyapur-packers-movers-hyderabad') ?>" class="mega-city-chip" title="Packers and Movers in Miyapur">
+                          <i class="bi bi-geo-alt" aria-hidden="true"></i>
+                          <span>Miyapur</span>
+                        </a>
+                      </div>
+                    </div>
                   </div>
-                  <p class="small text-muted mb-2">38+ Cities Served across Bihar</p>
-                  <div class="d-flex flex-wrap gap-1 mb-3">
-                    <a href="<?= site_url('patna-packers-movers-bihar') ?>" class="mega-city-chip" title="Patna">
-                      <span>Patna</span>
+
+                  <div class="mega-featured-bottom">
+                    <a href="<?= site_url('hyderabad') ?>" class="btn-featured-state" title="Explore Hyderabad">
+                      <span>Explore Hyderabad</span>
+                      <i class="bi bi-arrow-right" aria-hidden="true"></i>
                     </a>
-                    <a href="<?= site_url('gaya-packers-movers-bihar') ?>" class="mega-city-chip" title="Gaya">
-                      <span>Gaya</span>
-                    </a>
-                    <a href="<?= site_url('bhagalpur-packers-movers-bihar') ?>" class="mega-city-chip" title="Bhagalpur">
-                      <span>Bhagalpur</span>
-                    </a>
-                    <a href="<?= site_url('muzaffarpur-packers-movers-bihar') ?>" class="mega-city-chip" title="Muzaffarpur">
-                      <span>Muzaffarpur</span>
-                    </a>
+
+                    <div class="mega-featured-footer-link-wrap">
+                      <a href="<?= site_url('our-branches') ?>" class="mega-view-all-link" title="View all branches">
+                        <span>View all branches</span>
+                        <i class="bi bi-arrow-right" aria-hidden="true"></i>
+                      </a>
+                    </div>
                   </div>
-                  <a href="<?= site_url('bihar') ?>" class="btn-featured-state mb-2" title="Explore Bihar">
-                    <span>Explore Bihar</span>
-                    <i class="bi bi-arrow-right" aria-hidden="true"></i>
-                  </a>
-                  <a class="mega-view-all-link" href="<?= site_url('our-branches') ?>" title="View all branches">
-                    <span>View all branches</span>
-                    <i class="bi bi-arrow-right" aria-hidden="true"></i>
-                  </a>
                 </div>
               </div>
             </details>
