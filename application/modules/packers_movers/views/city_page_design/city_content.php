@@ -85,7 +85,7 @@ $htmlcontent5 = '';
   $htmlcontent5 = "
 <h2 class='fw-bold text-danger'>Book Packers and Movers in Ramanthapur</h2>
 
-<p>Call <a href='$phonehtml'>$phone</a>, available 24x7, available 24x7, to discuss your move and request a written quotation.</p>
+<p>Call <a href='$phonehtml'>$phone</a>, available 24x7, to discuss your move and request a written quotation.</p>
   ";
 
 } else if (strtolower($city) == "gachibowli") {
@@ -740,5 +740,49 @@ $htmlcontent5 = '';
   ";
 }
 
+// Area-specific notes so that these pages do not carry identical text
+$local_notes = array(
+  'koramangala' => "
+<h2>Moving in Koramangala: What to Plan For</h2>
+<p>Koramangala is divided into numbered blocks, with a mix of independent houses, builder floors and apartments. Many inside lanes have parked vehicles on both sides, so tell us your block and cross road in advance. This helps us choose a truck that can reach your gate.</p>
+<p>Traffic builds up around Sony World junction, Hosur Road and the routes towards HSR Layout and BTM Layout. A morning start before office hours usually makes loading easier. In builder floors without a lift, share the floor number so enough staff can be arranged.</p>
+",
+  'indiranagar' => "
+<h2>Moving in Indiranagar: What to Plan For</h2>
+<p>Indiranagar has busy commercial stretches such as 100 Feet Road and CMH Road next to quiet residential streets. Truck parking near the main roads is limited, especially in the evenings and on weekends, so a weekday morning slot works best.</p>
+<p>Many homes here are older independent houses with narrow staircases. Large sofas, wardrobes and dining tables may need to be dismantled before they can be carried out, so mention them when you ask for a quotation.</p>
+",
+  'bangalore' => "
+<h2>Moving in Bangalore: What to Plan For</h2>
+<p>Distance in Bangalore is measured in traffic. A move between Whitefield, Electronic City, Hebbal and the central areas can take most of a day, mainly because of the Outer Ring Road and tech park hours. Plan loading early and keep unloading permission valid till evening.</p>
+<p>Gated communities often ask for a move-in form, lift booking or a refundable deposit. Rain is common for several months of the year, so ask for waterproof covering for mattresses, electronics and books.</p>
+",
+  'secunderabad' => "
+<h2>Moving in Secunderabad: What to Plan For</h2>
+<p>Secunderabad combines busy market areas around the railway station and Paradise with calmer neighbourhoods such as Marredpally, Trimulgherry and Sainikpuri. Some parts fall in the Cantonment area, where entry or timing restrictions can apply, so check with your building or security office before fixing the date.</p>
+<p>Older buildings may not have a service lift. Tell us the floor and staircase width so that heavy items can be handled safely.</p>
+",
+  'kondapur' => "
+<h2>Moving in Kondapur: What to Plan For</h2>
+<p>Kondapur is full of high-rise apartments and gated communities, so most moves need lift booking and a fixed truck time from the association. Roads around Kothaguda junction and Botanical Garden Road get crowded during office hours, and a late morning start is usually smoother.</p>
+",
+  'madhapur' => "
+<h2>Moving in Madhapur: What to Plan For</h2>
+<p>Madhapur sits next to HITEC City, with many shared flats, paying guest accommodations and offices. Small part-load moves are common here. Lanes in areas such as Ayyappa Society can be tight, and traffic towards HITEC City is heavy in the morning and evening, so share your exact location before moving day.</p>
+",
+  'mumbai' => "
+<h2>Moving in Mumbai: What to Plan For</h2>
+<p>Most housing societies in Mumbai ask for a No Objection Certificate and allow moving only in fixed hours, often not on Sundays or holidays. Collect the paperwork from both the old and the new society before the moving date.</p>
+<p>The monsoon from June to September makes waterproof packing essential. Compact flats, small lifts and limited parking also mean that large furniture may need to be dismantled before it is moved.</p>
+",
+  'gaya' => "
+<h2>Moving in Gaya: What to Plan For</h2>
+<p>The older parts of Gaya have narrow lanes where a large truck cannot reach the door, so goods may need to be carried to the main road or moved in a smaller vehicle first. Tell us the nearest wide road when you book.</p>
+<p>Summers are very hot, so early morning loading is better for both the crew and sensitive items. Around Bodh Gaya, the winter tourist season brings extra traffic.</p>
+",
+);
 
- 
+$city_key = strtolower($city);
+if (isset($local_notes[$city_key])) {
+  $htmlcontent = $local_notes[$city_key] . $htmlcontent;
+}

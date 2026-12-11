@@ -1,4 +1,5 @@
 <?php if (!defined('BASEPATH')) exit('No direct script access allowed'); ?>
+<?php $is_hyderabad_area = in_array(strtolower($state), array('hyderabad', 'telangana')); ?>
 
 <!-- ======================================================================= -->
 <!-- VERIFIED CUSTOMER REVIEWS (BOOTSTRAP 5 & MICRODATA SCHEMA)              -->
@@ -51,10 +52,10 @@
         <span>Customer Feedback</span>
       </div>
       <h3 class="fw-bolder text-dark mb-1 fs-4 fs-md-3">
-        Verified Customer Reviews in <?= htmlspecialchars($city) ?>
+        Customer Reviews
       </h3>
       <p class="text-secondary mb-0 small">
-        Real experiences from households and businesses who relocated with us in <?= htmlspecialchars($city) ?>.
+        Experiences shared by households and businesses who relocated with us.
       </p>
       <p class="text-danger small fw-semibold mt-2 mb-0">
         <i class="bi bi-arrow-left-right me-1" aria-hidden="true"></i>Swipe or scroll horizontally to see more reviews
@@ -66,7 +67,7 @@
       <span class="fw-bold fs-3 text-dark lh-1"><?= $ratingValue ?></span>
       <div class="lh-sm">
         <a href="https://maps.app.goo.gl/YCQCwRT6iKknM339A" class="city-review-rating-link d-inline-flex flex-column text-decoration-none" target="_blank" rel="noopener noreferrer" title="Read Elite Logistics and Packers customer reviews on Google" aria-label="Read Elite Logistics and Packers customer reviews on Google">
-          <img src="<?= base_url('assets/img/review/google_rating.webp') ?>" alt="Google Reviews with five stars">
+          <img src="<?= base_url('assets/img/review/google_rating.webp') ?>" alt="Google Reviews with five stars" loading="lazy">
           <span class="text-secondary small d-block text-center"><?= $ratingCount ?> Verified Reviews</span>
           <span class="text-danger small d-block text-center fw-semibold">View our Google reviews</span>
         </a>
@@ -76,6 +77,7 @@
 
   <!-- Horizontal review carousel -->
   <div class="reviews-scroll-wrap city-reviews-scroll row g-3 g-lg-4 flex-nowrap overflow-x-auto pb-3" tabindex="0" role="region" aria-label="Customer reviews">
+    <?php if ($is_hyderabad_area): // these two moves happened in Hyderabad ?>
     <div class="col-10 col-sm-8 col-md-6 col-lg-5 flex-shrink-0">
       <div class="card city-review-card h-100 p-4 rounded-4 bg-light-subtle border border-light-subtle d-flex flex-column justify-content-between position-relative overflow-hidden" itemscope itemtype="https://schema.org/Review">
         <div itemprop="itemReviewed" itemscope itemtype="https://schema.org/MovingCompany">
@@ -131,6 +133,7 @@
         </div>
       </div>
     </div>
+    <?php endif; ?>
 
     <!-- Review 2 -->
     <div class="col-10 col-sm-8 col-md-6 col-lg-5 flex-shrink-0">
@@ -141,7 +144,7 @@
           <meta itemprop="name" content="<?= htmlspecialchars($company3 ?? 'Elite Logistics Packers and Movers') ?>">
           <meta itemprop="image" content="<?= base_url('assets/img/logo/logo.png') ?>">
           <meta itemprop="telephone" content="<?= !empty($phone) ? htmlspecialchars($phone) : '+91-9666897070' ?>">
-          <meta itemprop="address" content="<?= htmlspecialchars($city) ?>, India">
+          <meta itemprop="address" content="India">
         </div>
 
         <!-- Decorative Quote Watermark -->
@@ -178,7 +181,7 @@
           </div>
           <div itemprop="author" itemscope itemtype="https://schema.org/Person">
             <strong class="text-dark small d-block" itemprop="name">Rajesh Kulkarni</strong>
-            <span class="text-muted small">2 BHK Local Move &bull; <?= htmlspecialchars($city) ?></span>
+            <span class="text-muted small">2 BHK Local Move</span>
           </div>
         </div>
 
@@ -194,7 +197,7 @@
           <meta itemprop="name" content="<?= htmlspecialchars($company3 ?? 'Elite Logistics Packers and Movers') ?>">
           <meta itemprop="image" content="<?= base_url('assets/img/logo/logo.png') ?>">
           <meta itemprop="telephone" content="<?= !empty($phone) ? htmlspecialchars($phone) : '+91-9666897070' ?>">
-          <meta itemprop="address" content="<?= htmlspecialchars($city) ?>, India">
+          <meta itemprop="address" content="India">
         </div>
 
         <!-- Decorative Quote Watermark -->
@@ -231,7 +234,7 @@
           </div>
           <div itemprop="author" itemscope itemtype="https://schema.org/Person">
             <strong class="text-dark small d-block" itemprop="name">Ananya Sengupta</strong>
-            <span class="text-muted small">Car &amp; Household &bull; Relocated to <?= htmlspecialchars($city) ?></span>
+            <span class="text-muted small">Car &amp; Household Move</span>
           </div>
         </div>
 
@@ -247,7 +250,7 @@
           <meta itemprop="name" content="<?= htmlspecialchars($company3 ?? 'Elite Logistics Packers and Movers') ?>">
           <meta itemprop="image" content="<?= base_url('assets/img/logo/logo.png') ?>">
           <meta itemprop="telephone" content="<?= !empty($phone) ? htmlspecialchars($phone) : '+91-9666897070' ?>">
-          <meta itemprop="address" content="<?= htmlspecialchars($city) ?>, India">
+          <meta itemprop="address" content="India">
         </div>
 
         <!-- Decorative Quote Watermark -->
@@ -284,7 +287,7 @@
           </div>
           <div itemprop="author" itemscope itemtype="https://schema.org/Person">
             <strong class="text-dark small d-block" itemprop="name">Vikramaditya Rao</strong>
-            <span class="text-muted small">3 BHK Shifting &bull; <?= htmlspecialchars($city) ?></span>
+            <span class="text-muted small">3 BHK Shifting</span>
           </div>
         </div>
 
