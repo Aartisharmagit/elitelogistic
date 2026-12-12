@@ -546,7 +546,81 @@ $htmlcontent5 = '';
 </p>
 
   ";
+} else if (strtolower($city) == "kukatpally") {
+    $htmlcontent = "
+<h2>Relocation Services for Homes, <span class='text-danger'>Offices and Vehicles in Kukatpally</span></h2>
 
+<p><a href='https://en.wikipedia.org/wiki/Kukatpally'>Kukatpally</a> is a major residential and commercial locality in <b>Hyderabad, Telangana</b>. It is known for the <em>Kukatpally Housing Board Colony (KPHB)</em>, while its location along the Hyderabad metro network and important city roads connects residents with several employment and business areas. If you are shifting within <em>KPHB, moving towards Miyapur, Moosapet or Bachupally</em>, or planning a nearby relocation to Gachibowli, we can help arrange your move. For interstate shifting, we also handle relocation requirements towards Bengaluru, Chennai, Pune, Mumbai and other cities across India.</p>
+<p>Moving in Kukatpally can involve different challenges depending on the building and road access. A household move from an apartment may require lift permission and parking coordination, while an office relocation needs careful handling of computers, workstations and documents. At <strong>Elite Logistics and Packers</strong>, we plan each move according to the goods, distance and delivery location.</p>";
+
+  $htmlcontent1 = "
+<div class='why-choose-content'>
+<h2>Why Choose Elite Logistics and Packers?</h2>
+<p>We focus on organised relocation, clear quotations and careful handling of household and commercial goods.</p>
+<div class='why-choose-list'>
+<p><span class='fw-bold'>IBA approval</span>: Listed approval reference EL-8709 for relevant relocation billing requirements.</p>
+<p><span class='fw-bold'>ISO certification</span>: ISO 9001:2015 certified company.</p>
+<p><span class='fw-bold'>Moving experience</span>: 18+ years of experience listed on the Kukatpally service page.</p>
+<p><span class='fw-bold'>Written price lock</span>: Written quotation based on the agreed inventory and moving requirements.</p>
+<p><span class='fw-bold'>Five-layer bubble packing</span>: Protective packing for suitable household goods and fragile items.</p>
+<p><span class='fw-bold'>GPS-monitored transit</span>: Tracking support for applicable shipments.</p>
+<p><span class='fw-bold'>Customer rating</span>: 4.8/5 from 398 reviews, as listed on the Kukatpally page.</p>
+<p><span class='fw-bold'>Transit assurance</span>: Zero transit damage assurance is advertised, subject to applicable terms and conditions.</p>
+</div>
+
+<h3>Plan Your Shift Today</h3>
+
+<p>Looking for the best packers and movers in $city for your relocation? Tell us your requirements and ask for a written quotation. Contact Us: <a href='$phonehtml'>$phone</a>.</p>
+<h3>Household Shifting with Careful Packing and Handling</h3>
+<p>A complete home relocation includes <span class='fw-bold'>furniture, kitchen belongings, appliances, electronics, clothes and personal items</span>. Packing all these goods requires different materials and handling methods. For example, glassware and television screens need cushioning, while sofas, mattresses and wardrobes require suitable protective wrapping.</p>
+<p>We use five-layer bubble packing for suitable household goods and fragile belongings. Before the moving date, our team discusses the inventory, floor access, lift availability and special handling requirements. This helps us estimate the packing material, manpower and vehicle needed for your relocation.</p>
+<p>Whether you are shifting to a 1BHK apartment or a larger family home, we organise the goods for loading and unloading. Room-wise carton labels also help identify essential items after reaching the destination.</p>
+<h3>Office Relocation, Car and Bike Transportation</h3>
+<p>Business shifting needs a different level of coordination. Computers, printers, workstations, files and office furniture should be packed in an organised manner so that employees can resume work without unnecessary delays. We provide office relocation services and can discuss suitable moving schedules according to business requirements.</p>
+<p>We also handle car and bike transportation. If you are relocating to another state and do not want to drive your vehicle over a long distance, you can discuss vehicle transportation alongside your household move. Collection dates, vehicle details and delivery arrangements should be confirmed before booking.</p>
+
+
+</div>
+  ";
+
+  $htmlcontent2 = "
+<h3>Our Relocation Process</h3>
+
+<p><strong>Step 1</strong> We start the process by gathering information like date of moving, pickup and delivery location, inventory, floor access and special handling requirements. Based on this information, we prepare a written quotation.</p>
+
+<p><strong>Step 2</strong> Our team visits on the scheduled date along with the required packing material. The furniture is protected, extra cushioning is provided to the fragile items and packing boxes are arranged in an orderly manner to ease the process of unloading.</p>
+
+<p><strong>Step 3</strong> Loading of the items is done carefully into the right vehicle. The transport team travels via the planned route.</p>
+
+<p><strong>Step 4</strong> Our staff delivers the consignment at the designated place, where the items are unloaded by our staff.</p>
+
+
+  ";
+
+  $htmlcontent3 = "
+<h3 class='fw-bold text-navy fs-3 mb-3 border-start border-danger border-3 ps-3'>Local Experience: Planning Around Kukatpally Traffic</h3>
+
+<p>Traffic conditions around Kukatpally can influence the time required for loading and transportation. A recent development is the proposed contra-flow Bus Rapid Transit System on the JNTU to Raidurg stretch. According to a report published on 5 December 2026, the Cyberabad Municipal Corporation is targeting its opening in January 2027 to address peak-hour congestion. The plan includes changes such as temporary bus bays, pedestrian links and removal of traffic bottlenecks.<a href='https://telanganatoday.com/cmc-targets-january-jntu-raidurg-brts-opening'>Read the traffic update</a>.</p> 
+<p>For customers moving around JNTU Junction, KPHB and the wider IT corridor, this is worth considering while selecting a moving date. We recommend sharing the exact pickup and delivery addresses in advance. Apartment entry permissions, service lift timings and truck parking arrangements should also be checked before moving day.</p>  
+  ";
+
+  $htmlcontent4 = "
+
+<h3>Customer Moving Experiences in Kukatpally</h3>
+<p>Our Kukatpally packing and moving service includes customer feedback from local and interstate relocations. </p>
+<p><span class='fw-bold'>Aarti Sharma</span> shared her experience of moving a scooty from Gachibowli to Kukatpally and reported that it arrived without damage. <span class='fw-bold’>Siddhant Tamang</span> also reviewed a bike move from Kukatpally to Bengaluru.</p>
+<p>For household relocation, <span class='fw-bold'>Rajesh Kulkarni</span> mentioned a 2BHK local move where the team used five-layer bubble packing for his LED TV and double bed. He also appreciated that the final amount matched the written quotation. These reviews offer practical examples of the household and vehicle transportation services listed on our page.</p>
+
+  ";
+
+  $htmlcontent5 = "
+<h2 class='fw-bold text-danger'>Book Packers and Movers in Kukatpally</h2>
+
+<p>Planning a household, office or vehicle move? Share your pickup and delivery locations to receive a quotation based on your actual requirements.<br> <span class='fw-bold'>Call</span>: <a href='$phonehtml'>$phone</a><br>
+<span class='fw-bold'>Email</span>:<a href='$mailhtml'> $mail</a> <br>
+<span class='fw-bold'>Address</span>: 3-4-16, Housing Board Colony, Malaysian Township, KPHB 5th Phase, Kukatpally, Hyderabad</p>
+
+  ";
 } else if (strtolower($city) == "chennai") {
     $htmlcontent = "
 <h2>Household and Office Relocation<span class='text-danger'> Across Chennai</span></h2>
