@@ -643,16 +643,16 @@ $htmlcontent5 = '';
 <h2>Why Choose Our Packers and Movers in Chennai?</h2>
 <p>Elite Logistics and Packers focuses on written commitments, careful packing and regular shipment updates for every Chennai packers and movers booking.</p>
 <div class='why-choose-list'>
-<p><span class='fw-bold'>IBA approval</span>: Our approval reference is EL-8709. Customers should confirm the required documents for their particular relocation or reimbursement.</p>
-<p><span class='fw-bold'>ISO 9001:2015 certification</span>: We state this certification as part of our company credentials.</p>
-<p><span class='fw-bold'>{$happyClients} families moved</span>: Our company reports this relocation figure.</p>
-<p><span class='fw-bold'>Pan-India coverage</span>: We provide relocation support across multiple Indian destinations.</p>
-<p><span class='fw-bold'>Written price lock</span>: We provide a written quotation showing the agreed services and charges.</p>
+<p><span class='fw-bold'>IBA approval</span>: We are IBA approved (reference EL-8709). Please confirm the documents you need for your own relocation or reimbursement before booking.</p>
+<p><span class='fw-bold'>ISO 9001:2015 certification</span>: We are an ISO 9001:2015 certified company.</p>
+<p><span class='fw-bold'>{$happyClients} families moved</span>: Families have trusted us with their homes, offices and vehicles.</p>
+<p><span class='fw-bold'>Moves beyond Chennai</span>: Shifting from Chennai to Bengaluru, Hyderabad, Coimbatore, Pune, Mumbai, Delhi and other cities.</p>
+<p><span class='fw-bold'>Written price lock</span>: You get a written quotation that lists the agreed services and charges.</p>
 <p><span class='fw-bold'>Live GPS tracking</span>: Tracking is available for eligible shipments.</p>
 <p><span class='fw-bold'>Five-layer bubble packing</span>: Extra protection is used for suitable fragile goods, glassware, furniture and electronics.</p>
 <p><span class='fw-bold'>24x7 assistance</span>: Customers can contact our support team at +91 96668 97070.</p>
 </div>
-<p>Our Chennai page displays a 4.8/5 customer rating in its main section and the same 4.8 rating from 398 reviews in the review section. We recommend checking the latest rating and review details before booking.</p>
+<p>Our customers rate us {$ratingValue}/5 based on {$ratingCount} reviews. Please check the latest reviews on our Google page before you book.</p>
 
 <h3>Plan Your Shift Today</h3>
 
@@ -679,10 +679,10 @@ $htmlcontent5 = '';
   ";
 
   $htmlcontent3 = "
-<h3 class='fw-bold text-navy fs-3 mb-3 border-start border-danger border-3 ps-3'>Chennai Road and Infrastructure Updates</h3>
+<h3 class='fw-bold text-navy fs-3 mb-3 border-start border-danger border-3 ps-3'>Chennai Roads, Metro Work and Weather: What It Means for Your Move</h3>
 
-<p>Chennai's road network is changing in several areas, and this can affect moving schedules. One recent example is the <span class='fw-bold'>Chennai-Bengaluru Highway</span>. A report dated 16 November 2026 stated that the six-laning work on the Sriperumbudur-Karaipettai stretch was still progressing slowly. Only eight of the planned 17 flyovers, bridges and underpasses had been completed, with August 2027 set as the revised deadline. Vehicles were reportedly taking around 90 minutes to cover a 10 km stretch near Sriperumbudur and Sunguvarchatram. For customers moving between Chennai and Bengaluru, we recommend checking the highway situation and allowing additional travel time.</p>
-<p>Metro construction is another factor around <span class='fw-bold'>Koyambedu, Alandur and Mount Poonamallee Road</span>. On 22 November, Chennai Metro Rail Limited completed the installation of all 911 U-girders on the 14.5 km Koyambedu Market-Alandur section of Phase 2. The milestone shows progress, but construction activity and associated traffic management have affected work in congested areas. It does not mean passenger services have started. For moves near these corridors, we check the approach road and vehicle access before dispatch.</p>
+<p><span class='fw-bold'>Chennai-Bengaluru Highway.</span> A report dated 16 November 2026 said six-laning work on the Sriperumbudur-Karaipettai stretch was still progressing slowly. Only eight of the 17 planned flyovers, bridges and underpasses were complete, with August 2027 as the revised deadline, and vehicles were reportedly taking around 90 minutes to cover a 10 km stretch near Sriperumbudur. If you are moving between Chennai and Bengaluru, we plan extra travel time into the delivery schedule.</p>
+<p><span class='fw-bold'>Metro work.</span> Chennai Metro Phase 2 construction continues around Koyambedu, Alandur and Mount Poonamallee Road. On 22 November, Chennai Metro Rail Limited completed the installation of all 911 U-girders on the 14.5 km Koyambedu Market-Alandur section. Passenger services have not started there, and work-zone traffic can slow trucks, so we check the approach road and vehicle access before dispatch.</p>
 <p>Weather is the other factor. According to <a href='https://skymetweather.com/content/monsoon-update/chennai-gets-poor-rainfall-during-northeast-monsoon-banks-heavily-on-december-rains'>a Skymet report dated 3 December 2026</a>, Chennai received about 424 mm of rain between 1 October and 30 November, around 34% below the normal 645 mm. The same report expected mostly dry weather between 6 and 13 December. Forecasts change, so we suggest checking the latest weather before your moving day and keeping waterproof covers ready.</p>
 <p>Event-based traffic restrictions can also affect commercial vehicles in Chennai, so it is worth checking the route a day before a scheduled move.</p>
 
@@ -696,9 +696,7 @@ $htmlcontent5 = '';
   $htmlcontent4 = "
 
 <h3>What Our Customers Say</h3>
-<p>Customers have shared feedback about different types of moves with us. Rajesh Kulkarni reviewed a local 2 BHK relocation and mentioned the five-layer packing used for his LED TV and double bed. He also appreciated that the final amount matched the written quotation.</p>
-<p>Ananya Sengupta shared feedback about moving household goods along with her car. She mentioned receiving GPS updates and said the delivery was completed on the fourth day. Vikramaditya Rao, who shifted a 3 BHK home, appreciated the careful handling of crockery, a glass dining table and heavy appliances. He also found the room-wise carton labels useful during unpacking.</p>
-<p>You can read more customer feedback in the reviews section of this page or on our <a href='https://maps.app.goo.gl/YCQCwRT6iKknM339A'>Google reviews</a> page.</p>
+<p>Customers have shared feedback about local household moves, car shifting with household goods and larger family moves. You can read their experiences in the reviews below, or see more on our <a href='https://maps.app.goo.gl/YCQCwRT6iKknM339A'>Google reviews</a> page.</p>
   ";
 
   $htmlcontent5 = "

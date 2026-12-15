@@ -68,5 +68,35 @@
       </div>
     </div>
 
+    <?php if (strtolower($city) == 'chennai'): ?>
+    <!-- FAQ 5 (Chennai) -->
+    <div class="accordion-item border border-light-subtle rounded-3 mt-2 mb-2 overflow-hidden" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+      <p class="accordion-header m-0" id="cityFaqHead5">
+        <button class="accordion-button collapsed fw-semibold text-navy py-3" type="button" data-bs-toggle="collapse" data-bs-target="#cityFaqCol5" aria-expanded="false" aria-controls="cityFaqCol5">
+          <span itemprop="name">5. What is the best time to shift house in Chennai?</span>
+        </button>
+      </p>
+      <div id="cityFaqCol5" class="accordion-collapse collapse" aria-labelledby="cityFaqHead5" data-bs-parent="#cityFaqAccordion" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+        <div class="accordion-body text-secondary small pt-0 pb-3" itemprop="text">
+          January to March is usually the most comfortable time, with cooler weather and less rain. The northeast monsoon (October to December) and summer heat (April to June) are still workable, but they need waterproof packing and a flexible moving date.
+        </div>
+      </div>
+    </div>
+
+    <!-- FAQ 6 (Chennai) -->
+    <div class="accordion-item border border-light-subtle rounded-3 overflow-hidden" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+      <p class="accordion-header m-0" id="cityFaqHead6">
+        <button class="accordion-button collapsed fw-semibold text-navy py-3" type="button" data-bs-toggle="collapse" data-bs-target="#cityFaqCol6" aria-expanded="false" aria-controls="cityFaqCol6">
+          <span itemprop="name">6. How can I protect my belongings during the Chennai monsoon?</span>
+        </button>
+      </p>
+      <div id="cityFaqCol6" class="accordion-collapse collapse" aria-labelledby="cityFaqHead6" data-bs-parent="#cityFaqAccordion" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+        <div class="accordion-body text-secondary small pt-0 pb-3" itemprop="text">
+          Ask for waterproof covering on mattresses, electronics and cartons, keep documents in sealed bags, and keep a backup date. Check the weather forecast a day before the move and share it with the packing team.
+        </div>
+      </div>
+    </div>
+    <?php endif; ?>
+
   </div>
 </div>
