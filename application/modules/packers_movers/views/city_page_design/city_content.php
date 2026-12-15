@@ -625,12 +625,11 @@ $htmlcontent5 = '';
     $htmlcontent = "
 <h2>Packers and Movers in Chennai for<span class='text-danger'> Household and Office Relocation</span></h2>
 
-<p><strong>Quick answer:</strong> Elite Logistics and Packers is a packers and movers company in Chennai offering house shifting, office relocation, car transport and bike transport. If you are searching for movers and packers in Chennai, we give a written quotation after you share your addresses, inventory and moving date. We use five-layer bubble packing for fragile goods, and provide GPS tracking on eligible shipments. Call <a href='$phonehtml'>$phone</a> for a quotation.</p>
+<p><strong>Quick answer:</strong> Elite Logistics and Packers is a packers and movers company in Chennai offering house shifting, office relocation, car transport and bike transport. We give a written quotation after you share your addresses, inventory and moving date, use five-layer bubble packing for fragile goods, and provide GPS tracking on eligible shipments.</p>
 
-<p><a href='https://en.wikipedia.org/wiki/Chennai'>Chennai</a> is the capital of Tamil Nadu and one of India's major coastal cities. It is an important centre for automobile manufacturing, information technology, healthcare and education. The city also has a large residential spread, from older neighbourhoods to new apartment developments along its expanding corridors.</p>
-<p>Moving within Chennai requires attention to the pickup location, traffic and building access. <b>A shift near T. Nagar may need a different vehicle arrangement</b> from a move around <em>Velachery or Anna Nagar</em>. If you are relocating near Adyar, moving towards Porur, shifting around OMR, or planning a nearby move to <em>Tambaram, Avadi, Sriperumbudur or Chengalpattu</em>, we can plan the transport according to your goods and access conditions. For longer relocations, we also handle moves from Chennai to <a href='bangalore-packers-movers-karnataka'>Bengaluru</a>, <a href='hyderabad-packers-movers-telangana'>Hyderabad</a>, <a href='coimbatore-packers-movers-tamil-nadu'>Coimbatore</a>, <a href='madurai-packers-movers-tamil-nadu'>Madurai</a>, <a href='pune-packers-movers-maharashtra'>Pune</a>, <a href='mumbai-packers-movers-maharashtra'>Mumbai</a>, <a href='delhi-packers-movers-delhi'>Delhi</a> and other destinations across India.</p>
-<p>At <strong>Elite Logistics and Packers</strong>, we provide household shifting, office relocation, car and bike transportation, packing, loading, unloading and storage services. We also arrange long-distance transportation using suitable covered vehicles. Call <a href='$phonehtml'> $phone</a> to discuss your move and request a written quotation.</p>
-<p><em>Up to Rs. 500 Off as per terms.</em></p>";
+<p>Whether you are searching for movers and packers in Chennai for a flat in <em>Velachery, Adyar or Anna Nagar</em>, an apartment along <em>OMR or Porur</em>, or a shift to <em>Tambaram, Avadi or Sriperumbudur</em>, we plan the vehicle, crew and packing material around your building and street access. For longer moves we handle shifting from Chennai to Bengaluru, Hyderabad, Coimbatore, Madurai, Pune, Mumbai, Delhi and other cities.</p>
+
+<p>Call <a href='$phonehtml'>$phone</a> to discuss your move and ask for a written quotation. <em>Up to Rs. 500 off as per terms.</em></p>";
 
   $htmlcontent1 = "
 <div class='why-choose-content'>
@@ -640,28 +639,32 @@ $htmlcontent5 = '';
 <p><span class='fw-bold'>IBA approval</span>: We are IBA approved (reference EL-8709). Please confirm the documents you need for your own relocation or reimbursement before booking.</p>
 <p><span class='fw-bold'>ISO 9001:2015 certification</span>: We are an ISO 9001:2015 certified company.</p>
 <p><span class='fw-bold'>{$happyClients} families moved</span>: Families have trusted us with their homes, offices and vehicles.</p>
-<p><span class='fw-bold'>Moves beyond Chennai</span>: Shifting from Chennai to Bengaluru, Hyderabad, Coimbatore, Pune, Mumbai, Delhi and other cities.</p>
 <p><span class='fw-bold'>Written price lock</span>: You get a written quotation that lists the agreed services and charges.</p>
-<p><span class='fw-bold'>Live GPS tracking</span>: Tracking is available for eligible shipments.</p>
-<p><span class='fw-bold'>Five-layer bubble packing</span>: Extra protection is used for suitable fragile goods, glassware, furniture and electronics.</p>
-<p><span class='fw-bold'>24x7 assistance</span>: Customers can contact our support team at +91 96668 97070.</p>
+<p><span class='fw-bold'>Five-layer bubble packing</span>: Extra protection for fragile goods, glassware, furniture and electronics.</p>
+<p><span class='fw-bold'>Live GPS tracking</span>: Track your consignment on eligible shipments.</p>
+<p><span class='fw-bold'>24x7 assistance</span>: Call our support team any time on +91 96668 97070.</p>
+<p><span class='fw-bold'>Customer rating</span>: {$ratingValue}/5 based on {$ratingCount} reviews. Please check the latest reviews on our Google page before you book.</p>
 </div>
-<p>Our customers rate us {$ratingValue}/5 based on {$ratingCount} reviews. Please check the latest reviews on our Google page before you book.</p>
 
-<h3>Plan Your Shift Today</h3>
+<h3>House Shifting Services in Chennai</h3>
+<p>A complete home move covers furniture, kitchen items, appliances, electronics, clothes and personal belongings, and each needs different handling. Glassware and television screens need cushioning, while sofas, mattresses and wardrobes need protective wrapping. Before moving day we discuss your inventory, floor level, lift availability and parking, so we can estimate the packing material, crew and vehicle you need.</p>
+<p>The same care applies to a 1 BHK flat in Perungudi or a larger family home in Mylapore. We label cartons room by room, which makes unpacking easier at the new address. You can see approximate charges for 1 BHK to villa moves in the rate card further down this page, and the final amount is confirmed in writing after we know your goods and distance. More details are on our <a href='home-shifting-in-chennai'>home shifting in Chennai</a> page.</p>
 
-<p>Looking for the best packers and movers in $city for your relocation? Tell us your requirements and ask for a written quotation. Contact Us: <a href='$phonehtml'>$phone</a>.</p>
-<h3>House Shifting and Home Shifting Services in Chennai for Every Property Type</h3>
-<p>Every move has its own requirements. <em>A 1 BHK apartment in Perungudi may have fewer goods than a family home in Mylapore</em>, but parking and lift access can still affect the work. We first discuss the inventory, floor level, building rules and distance between the entrance and the vehicle parking point. A home survey can also help us prepare a more suitable estimate.</p>
-<p>We use cartons for general household goods, bubble wrapping for glassware and fragile items, and extra cushioning for electronics and furniture. Our five-layer bubble packing is used where additional protection is needed. For restricted streets, we can discuss smaller vehicles, while covered container trucks are suitable for many longer-distance moves.</p>
-<p>Office relocation needs a separate packing plan. Workstations, computers, files and conference equipment should be labelled and packed in an organised way. We can discuss weekend or night schedules to reduce disruption to business operations. Car and bike transportation is also available, with vehicle handling and delivery arrangements confirmed before collection.</p>
+<h3>Office Relocation in Chennai</h3>
+<p>Office moves need a separate plan. Computers, printers, workstations, files and conference equipment are labelled and packed in an organised way so your team can resume work quickly. We can discuss weekend or night schedules to reduce disruption. See <a href='office-shifting-in-chennai'>office shifting in Chennai</a> for more.</p>
+
+<h3>Car and Bike Transport from Chennai</h3>
+<p>If you are relocating to another state, you do not have to drive your vehicle over a long distance. We arrange <a href='car-transport-in-chennai'>car transport</a> and <a href='bike-transport-in-chennai'>bike transport</a> along with your household move, and confirm the collection date, vehicle details and delivery arrangement before booking.</p>
+
+<h3>Chennai to Bengaluru, Hyderabad and Other Cities</h3>
+<p>Long-distance moves use covered vehicles and a planned route. We shift households from Chennai to <a href='bangalore-packers-movers-karnataka'>Bengaluru</a>, <a href='hyderabad-packers-movers-telangana'>Hyderabad</a>, <a href='coimbatore-packers-movers-tamil-nadu'>Coimbatore</a>, <a href='madurai-packers-movers-tamil-nadu'>Madurai</a>, <a href='pune-packers-movers-maharashtra'>Pune</a>, <a href='mumbai-packers-movers-maharashtra'>Mumbai</a>, <a href='delhi-packers-movers-delhi'>Delhi</a> and other destinations across India. Share the delivery address and a convenient date so we can confirm the schedule.</p>
+
 <h3>Moving in Chennai: What to Plan For</h3>
 <p><strong>Monsoon months:</strong> Chennai gets most of its rain during the northeast monsoon, roughly from October to December. Waterproof covering for mattresses, electronics, books and cartons matters in these months, and loading may need to be planned around heavy rain or waterlogged streets.</p>
 <p><strong>Older neighbourhoods:</strong> Areas such as T. Nagar, Mylapore and Triplicane have narrow streets and older buildings with limited parking. A smaller vehicle may be needed to reach your door, with the goods shifted to a larger truck later.</p>
 <p><strong>Apartments and IT corridors:</strong> Along OMR, Velachery, Porur and Perungudi, many gated apartments ask for lift booking, security entry and fixed moving hours. Check these with your association before fixing the date.</p>
 <p><strong>Heavy vehicle timings:</strong> Large trucks can face time restrictions inside the city limits. Share your pickup and delivery addresses early so that the loading time and route can be planned.</p>
 <p>We also have separate pages for <a href='velachery-packers-movers-chennai'>packers and movers in Velachery</a> and <a href='anna-nagar-packers-movers-chennai'>packers and movers in Anna Nagar</a>.</p>
-
 </div>
   ";
 
@@ -675,8 +678,6 @@ $htmlcontent5 = '';
 <p><strong>Step 3</strong> Loading of the items is done carefully into the right vehicle. The transport team travels via the planned route.</p>
 
 <p><strong>Step 4</strong> Our staff delivers the consignment at the designated place, where the items are unloaded by our staff.</p>
-
-
   ";
 
   $htmlcontent3 = "
@@ -684,20 +685,16 @@ $htmlcontent5 = '';
 
 <p><span class='fw-bold'>Chennai-Bengaluru Highway.</span> A report dated 16 November 2026 said six-laning work on the Sriperumbudur-Karaipettai stretch was still progressing slowly. Only eight of the 17 planned flyovers, bridges and underpasses were complete, with August 2027 as the revised deadline, and vehicles were reportedly taking around 90 minutes to cover a 10 km stretch near Sriperumbudur. If you are moving between Chennai and Bengaluru, we plan extra travel time into the delivery schedule.</p>
 <p><span class='fw-bold'>Metro work.</span> Chennai Metro Phase 2 construction continues around Koyambedu, Alandur and Mount Poonamallee Road. On 22 November, Chennai Metro Rail Limited completed the installation of all 911 U-girders on the 14.5 km Koyambedu Market-Alandur section. Passenger services have not started there, and work-zone traffic can slow trucks, so we check the approach road and vehicle access before dispatch.</p>
-<p>Weather is the other factor. According to <a href='https://skymetweather.com/content/monsoon-update/chennai-gets-poor-rainfall-during-northeast-monsoon-banks-heavily-on-december-rains'>a Skymet report dated 3 December 2026</a>, Chennai received about 424 mm of rain between 1 October and 30 November, around 34% below the normal 645 mm. The same report expected mostly dry weather between 6 and 13 December. Forecasts change, so we suggest checking the latest weather before your moving day and keeping waterproof covers ready.</p>
-<p>Event-based traffic restrictions can also affect commercial vehicles in Chennai, so it is worth checking the route a day before a scheduled move.</p>
-
-<h3>Chennai Moving: Quick Answers</h3>
-<p><strong>When is the best time to move in Chennai?</strong> Most people prefer January to March, when the weather is cooler and rain is less likely. The northeast monsoon (October to December) and the peak summer heat (April to June) need extra planning for packing and loading. Read our <a href='blog/best-time-to-shift-house-in-chennai-month-by-month-guide'>month-by-month guide to the best time to shift house in Chennai</a>.</p>
-<p><strong>How do I choose the best packers and movers in Chennai?</strong> Compare written quotations, ask what packing material is included, check customer reviews and confirm how your goods will be tracked and delivered. Our team is happy to explain each of these points before you book.</p>
-<p><strong>How early should I book packers and movers in Chennai?</strong> Booking one to two weeks ahead is usually comfortable. Month-end dates and school holiday periods are busier, so book earlier for those.</p>
-<p><strong>Can I move my car or bike from Chennai to another city?</strong> Yes. Share the vehicle details, pickup address and destination, and we will confirm the collection date and delivery arrangement before booking. You can also see our <a href='car-transport-in-chennai'>car transport</a> and <a href='bike-transport-in-chennai'>bike transport</a> pages.</p>
+<p><span class='fw-bold'>Weather.</span> According to <a href='https://skymetweather.com/content/monsoon-update/chennai-gets-poor-rainfall-during-northeast-monsoon-banks-heavily-on-december-rains'>a Skymet report dated 3 December 2026</a>, Chennai received about 424 mm of rain between 1 October and 30 November, around 34% below the normal 645 mm. The same report expected mostly dry weather between 6 and 13 December. Forecasts change, so check the latest weather before your moving day and keep waterproof covers ready.</p>
   ";
 
   $htmlcontent4 = "
-
-<h3>What Our Customers Say</h3>
-<p>Customers have shared feedback about local household moves, car shifting with household goods and larger family moves. You can read their experiences in the reviews below, or see more on our <a href='https://maps.app.goo.gl/YCQCwRT6iKknM339A'>Google reviews</a> page.</p>
+<h3>Chennai Moving: Quick Answers</h3>
+<p><strong>How much do packers and movers charge in Chennai?</strong> The charge depends on the volume of goods, distance, floor and lift access, and the packing material needed. You can see an estimated rate card on this page, and we confirm the exact amount in a written quotation before you book.</p>
+<p><strong>When is the best time to move in Chennai?</strong> Most people prefer January to March, when the weather is cooler and rain is less likely. The northeast monsoon (October to December) and the peak summer heat (April to June) need extra planning for packing and loading. Read our <a href='blog/best-time-to-shift-house-in-chennai-month-by-month-guide'>month-by-month guide to the best time to shift house in Chennai</a>.</p>
+<p><strong>How do I choose the best packers and movers in Chennai?</strong> Compare written quotations, ask what packing material is included, check customer reviews and confirm how your goods will be tracked and delivered. Our team is happy to explain each of these points before you book.</p>
+<p><strong>How early should I book packers and movers in Chennai?</strong> Booking one to two weeks ahead is usually comfortable. Month-end dates and school holiday periods are busier, so book earlier for those.</p>
+<p><strong>Can I move my car or bike from Chennai to another city?</strong> Yes. Share the vehicle details, pickup address and destination, and we will confirm the collection date and delivery arrangement before booking.</p>
   ";
 
   $htmlcontent5 = "
@@ -707,7 +704,6 @@ $htmlcontent5 = '';
  Call <a href='$phonehtml'>$phone</a> or email <a href='$mailhtml'>$mail</a> to arrange your move with <strong>Elite Logistics and Packers</strong>.</p>
 
   ";
-
 } else if (strtolower($state) == "hyderabad") {
      $htmlcontent = "
 <h2>Packers and Movers Assistance in <span class='text-danger'> $city & Hyderabad</span></h2>
