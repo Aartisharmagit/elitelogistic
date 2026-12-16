@@ -127,13 +127,6 @@
         "lowPrice" => 500,
         "highPrice" => 40000,
         "url" => $url
-      ],
-      "aggregateRating" => [
-        "@type" => "AggregateRating",
-        "ratingValue" => $ratingValue,
-        "bestRating" => 5,
-        "worstRating" => 1,
-        "ratingCount" => $ratingCount
       ]
     ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT); ?>
   </script>
