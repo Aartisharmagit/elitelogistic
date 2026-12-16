@@ -14,7 +14,7 @@
   if (!@$state)
     $state = "$companystate";
   if (!@$img)
-    $img = base_url('assets/img/logo/favicon.png');
+    $img = base_url('assets/img/logo/logo.webp');
   $url = "https://$_SERVER[HTTP_HOST]$_SERVER[REQUEST_URI]";
   $url = ($url == site_url('home')) ? site_url() : strtolower($url);
   ?>
@@ -31,8 +31,8 @@
   <meta property="og:description" content="<?= @$description ?>"/>
   <meta name="robots" content="index, follow"/>
   <meta name="theme-color" content="<?= $themeColor ?>">
-  <link rel="apple-touch-icon" href="<?= base_url('assets/img/logo/favicon.png') ?>">
-  <link rel="shortcut icon" href="<?= base_url('assets/img/logo/favicon.png') ?>">
+  <link rel="apple-touch-icon" href="<?= base_url('assets/img/logo/favicon.webp') ?>">
+  <link rel="shortcut icon" href="<?= base_url('assets/img/logo/favicon.webp') ?>">
   <meta name="apple-mobile-web-app-status-bar-style" content="<?= $themeColor ?>">
   <meta name="allow-search" content="yes"/>
   <?php $stateCodes = ['Andhra Pradesh' => 'AP', 'Arunachal Pradesh' => 'AR', 'Assam' => 'AS', 'Bihar' => 'BR', 'Chhattisgarh' => 'CG', 'Goa' => 'GA', 'Gujarat' => 'GJ', 'Haryana' => 'HR', 'Himachal Pradesh' => 'HP', 'Jharkhand' => 'JH', 'Karnataka' => 'KA', 'Kerala' => 'KL', 'Madhya Pradesh' => 'MP', 'Maharashtra' => 'MH', 'Manipur' => 'MN', 'Meghalaya' => 'ML', 'Mizoram' => 'MZ', 'Nagaland' => 'NL', 'Odisha' => 'OR', 'Punjab' => 'PB', 'Rajasthan' => 'RJ', 'Sikkim' => 'SK', 'Tamil Nadu' => 'TN', 'Telangana' => 'TG', 'Tripura' => 'TR', 'Uttar Pradesh' => 'UP', 'Uttarakhand' => 'UK', 'West Bengal' => 'WB', 'Delhi' => 'DL', 'Jammu and Kashmir' => 'JK', 'Ladakh' => 'LA', 'Puducherry' => 'PY', 'Chandigarh' => 'CH', 'Andaman and Nicobar Islands' => 'AN', 'Lakshadweep' => 'LD', 'Dadra and Nagar Haveli and Daman and Diu' => 'DN',];
@@ -50,7 +50,7 @@
       "@type": "Organization",
       "name": "<?= $company3 ?>",
       "url": "<?= site_url() ?>",
-      "logo": "<?= base_url() ?>assets/img/logo/logo.png",
+      "logo": "<?= base_url('assets/img/logo/logo.webp') ?>",
       "sameAs": [
       "<?= $facebookhtml ?>",
       "<?= $instagramhtml ?>"
@@ -61,9 +61,10 @@
     {
       "@context": "https://schema.org",
       "@type": "MovingCompany",
+      "@id": "<?= site_url() ?>#moving-company",
       "name": "<?= $company3 ?>",
       "url": "<?= site_url() ?>",
-      "image": ["<?= base_url() ?>assets/img/logo/logo.png"],
+      "image": ["<?= base_url('assets/img/logo/logo.webp') ?>"],
       "sameAs": [
       "<?= $facebookhtml ?>",
       "<?= $instagramhtml ?>"
@@ -105,34 +106,36 @@
     }
   </script>
   <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Service",
-      "serviceType": "Packers and Movers",
-      "name": "Packers and Movers Services in <?= $city ?>",
-      "image": "<?= $img ?>",
-      "description": "<?= htmlspecialchars(strip_tags(@$description), ENT_QUOTES) ?>",
-      "url": "<?= $url ?>",
-      "areaServed": {
-        "@type": "City",
-        "name": "<?= $city ?>"
-      },
-      "provider": {
-        "@type": "MovingCompany",
-        "name": "<?= $company3 ?>",
-        "url": "<?= site_url() ?>",
-        "image": "<?= base_url() ?>assets/img/logo/logo.png",
-        "telephone": "<?= $phone ?>"
-      },
-      "offers": {
-        "@type": "Offer",
-        "price": "4999.00",
-        "priceCurrency": "INR",
-        "priceValidUntil": "<?= date("Y-m-t") ?>",
-        "availability": "https://schema.org/InStock",
-        "url": "<?= $url ?>"
-      }
-    }
+    <?= json_encode([
+      "@context" => "https://schema.org",
+      "@type" => "Service",
+      "serviceType" => "Packers and Movers",
+      "name" => $title,
+      "image" => $img,
+      "description" => $title,
+      "url" => $url,
+      "areaServed" => [
+        "@type" => "City",
+        "name" => $city
+      ],
+      "provider" => [
+        "@id" => site_url() . "#moving-company"
+      ],
+      "offers" => [
+        "@type" => "AggregateOffer",
+        "priceCurrency" => "INR",
+        "lowPrice" => 500,
+        "highPrice" => 40000,
+        "url" => $url
+      ],
+      "aggregateRating" => [
+        "@type" => "AggregateRating",
+        "ratingValue" => $ratingValue,
+        "bestRating" => 5,
+        "worstRating" => 1,
+        "ratingCount" => $ratingCount
+      ]
+    ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT); ?>
   </script>
   <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-THQWZMDZ"></script>
 <script>
