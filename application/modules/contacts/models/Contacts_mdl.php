@@ -52,8 +52,8 @@ class Contacts_mdl extends CI_Model
         $adminMessage = "<div style='padding:30px;background:#e6e6e6;font-size: 18px !important;'>Client's Query: <b><q>$msgd</q></b><br><br>Client's Name:  <b>$name</b><br><br>From: <b>$mfrom</b><br><br>To: <b>$mto</b><br><br>Phone Number: <b><a href='tel:$phone'>$phone</a></b><br><br>Email: <b> $email</b><br><br>Client Msg: <b>$msg</b></div>";
 
         $this->email->to("info@elitelogisticsandpackers.com");
+        $this->email->cc("aarti.in.iin@gmail.com");
         $this->email->from("info@elitelogisticsandpackers.com", "Elite Logistics and Packers");
-
         $this->email->subject('New Booking Enquiry Received');
         $this->email->message($adminMessage);
         $this->email->send();
@@ -76,6 +76,8 @@ class Contacts_mdl extends CI_Model
         $this->db->insert('contacts', array("name" => $name, "phone" => $phone, "message" => $qry, "email" => $email));
         $message = "<div style='padding:30px;background:#e6e6e6;font-size: 18px !important;'>Client's Query: <b><q>$qry</q></b><br><br>Client's Name:  <b>$name</b><br><br>Phone Number: <b><a href='tel:$phone'>$phone</a></b><br><br>Email: <b> $email</b></div>";
         $this->email->to("info@elitelogisticsandpackers.com");
+        // TODO: Replace this placeholder with your email address to receive a copy.
+        $this->email->cc("aarti.in.iin@gmail.com");
         $this->email->from("info@elitelogisticsandpackers.com", "Elite Logistics and Packers");
 
         $this->email->subject('New Contacts Enquiry Received');
