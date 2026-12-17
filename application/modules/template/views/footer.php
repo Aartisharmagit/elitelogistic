@@ -205,7 +205,7 @@
         ['name' => 'Indiranagar', 'slug' => 'indiranagar-packers-movers-bangalore'],
         ['name' => 'Velachery', 'slug' => 'velachery-packers-movers-chennai'],
         ['name' => 'Nashik', 'slug' => 'nashik-packers-movers-maharashtra'],
-        ['name' => 'Secunderabad', 'slug' => 'secunderabad-packers-movers-telangana'],
+        ['name' => 'Secunderabad', 'slug' => 'secunderabad-packers-movers-hyderabad'],
     ];
     ?>
 
