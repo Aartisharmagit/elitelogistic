@@ -79,6 +79,8 @@ class Home extends MX_Controller
             redirect(site_url(), 'location', 301);
         } else if($url === "local-and-long-distance-moving-in-hyderabad") {
             redirect(site_url(), 'location', 301);
+        } else if($url === "secunderabad-packers-movers-telangana") {
+            redirect(site_url("secunderabad-packers-movers-hyderabad"), 'location', 301);
         }
 
         $this->legacy_redirects($url);
