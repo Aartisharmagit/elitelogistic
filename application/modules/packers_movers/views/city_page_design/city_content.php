@@ -546,6 +546,88 @@ $htmlcontent5 = '';
 </p>
 
   ";
+  } else if (strtolower($city) == "madhapur") {
+    $htmlcontent = "
+<h2>Household, Corporate and Vehicle Relocation <span class='text-danger'> in Madhapur</span></h2>
+
+<p><a href='https://en.wikipedia.org/wiki/Madhapur'>Madhapur</a> is a prominent neighbourhood in Hyderabad, located in Telangana's Rangareddy district. It has developed into a major information technology hub, with HITEC City and several IT parks forming an important part of its commercial activity. The locality is also close to Durgam Cheruvu, Jubilee Hills and other established residential areas.</p>
+<p>If you are shifting within Madhapur, moving towards <em>Kondapur or Gachibowli</em>, or relocating near Raidurg and HITEC City, we can plan the transportation according to your location. We also arrange nearby moves towards Shankarpally and Medchal. For longer relocations, we handle household and office shifting towards Bengaluru, Chennai, Pune and Mumbai, as well as other destinations across India.</p>
+<p>At <strong>Elite Logistics and Packers</strong>, we understand that moving from a high-rise apartment is different from shifting an office in an IT park. Building access, lift availability, parking and delivery timings all need attention. We plan the move around these requirements instead of treating every relocation in the same way.</p>";
+
+  $htmlcontent1 = "
+<div class='why-choose-content'>
+<h2>Why Choose Elite Logistics and Packers?</h2>
+<p>We focus on planned packing, clear pricing and organised transportation for household and commercial relocation.</p>
+<div class='why-choose-list'>
+<p><span class='fw-bold'>18+ years of experience</span>: We bring more than 18 years of moving experience to relocation assignments.</p>
+<p><span class='fw-bold'>IBA approval</span>: Our approval reference is EL-8709, useful for customers who require relevant relocation documentation.</p>
+<p><span class='fw-bold'>ISO 9001:2015 certification</span>: Our quality management certification supports our service processes.</p>
+<p><span class='fw-bold'>Written price-lock quotation</span>: We provide written estimates based on the agreed inventory and moving requirements.</p>
+<p><span class='fw-bold'>Five-layer bubble packing</span>: We use protective packing for suitable household goods and fragile belongings.</p>
+<p><span class='fw-bold'>GPS-monitored transit</span>: Tracking support is available for applicable shipments.</p>
+<p><span class='fw-bold'>Customer rating</span>: Our Madhapur service credentials can be supported by the 4.8/5 rating from 398 reviews shared for our Kukatpally service.</p>
+<p><span class='fw-bold'>Transit assurance</span>: We advertise zero transit damage assurance, subject to the applicable terms and conditions.</p>
+
+</div>
+
+<h3>Plan Your Shift Today</h3>
+
+<p>Looking for the best packers and movers in $city for your relocation? Tell us your requirements and ask for a written quotation. Contact Us: <a href='$phonehtml'>$phone</a>.</p>
+<h3>Home Shifting with Protection for Everyday Belongings</h3>
+<p>A household move in Madhapur may include large furniture, appliances, electronics, kitchen goods and personal belongings. Some items need extra cushioning, while others require protective wrapping to prevent scratches during handling and transportation.</p>
+<p>We use five-layer bubble packing for suitable household goods and fragile belongings. Televisions, glassware and electronic items receive careful attention during packing. Sofas, mattresses, wardrobes and other furniture are protected before loading. Our team also discusses the inventory, floor level, lift access and parking arrangements before the moving date.</p>
+<p>CFor apartment relocations, room-wise carton labelling helps keep household goods organised. It also makes unloading easier when the family wants to arrange the kitchen, bedroom and living room without searching through multiple cartons.</p>
+<p>Whether you are shifting to a 1BHK apartment or a larger family home, we plan the manpower and vehicle according to the volume of goods and destination.</p>
+<h3>Office Relocation, Car and Bike Transportation</h3>
+<p>Madhapur has a strong concentration of IT and commercial establishments. Office relocation here can involve computers, monitors, workstations, printers, files and furniture. These items need organised packing and proper identification so that they can be placed correctly at the new workplace.</p>
+<p>We provide office shifting support with packing, loading, transportation and unloading. Businesses can discuss a suitable moving schedule to reduce disruption to regular operations. If the move involves several workstations, sharing the approximate inventory beforehand helps us plan the required packing materials and manpower.</p>
+<p>We also provide car and bike transportation for customers relocating to another city. Vehicle collection, condition and delivery requirements should be discussed before booking. Household goods and vehicle shifting can also be planned together.</p>
+
+</div>
+  ";
+
+  $htmlcontent2 = "
+<h3>Our Relocation Process</h3>
+
+<p><strong>Step 1</strong> We start the process by gathering information like date of moving, pickup and delivery location, inventory, floor access and special handling requirements. Based on this information, we prepare a written quotation.</p>
+
+<p><strong>Step 2</strong> Our team visits on the scheduled date along with the required packing material. The furniture is protected, extra cushioning is provided to the fragile items and packing boxes are arranged in an orderly manner to ease the process of unloading.</p>
+
+<p><strong>Step 3</strong> Loading of the items is done carefully into the right vehicle. The transport team travels via the planned route.</p>
+
+<p><strong>Step 4</strong> Our staff delivers the consignment at the designated place, where the items are unloaded by our staff.</p>
+
+
+  ";
+
+  $htmlcontent3 = "
+<h3 class='fw-bold text-navy fs-3 mb-3 border-start border-danger border-3 ps-3'>Local Experience: Traffic Conditions Around Madhapur</h3>
+
+<p>Traffic movement around Madhapur can change considerably during office hours. On 10 December 2026, Cyberabad Traffic Police reported slow movement from HITEX towards Cyber Towers at around 4:40 pm. This is a useful reminder for customers moving between HITEX, Madhapur and the main IT corridor. A large goods vehicle may need additional travel time during busy periods. <a href='https://www.teapawt.org/CYBTRAFFIC/status/2130983585083797701'>Read the traffic update</a>.</p> 
+<p>AAnother development concerns the H-CITI steel flyover construction between Jubilee Hills Check Post and NFCL. In November 2026, traffic diversions were announced around Banjara Hills Road No. 2, with possible congestion between Srinagar T Junction and NTR Bhavan. The advisory also identified alternative routes for vehicles travelling towards Madhapur and Durgam Cheruvu Cable Bridge. <a href='https://telanganatoday.com/traffic-curbs-in-place-near-banjara-hills-as-h-citi-steel-flyover-construction-progresses'>Read the traffic advisory</a>.</p>  
+  <p>These changes matter when moving between Madhapur, Jubilee Hills and Banjara Hills. We check the pickup and delivery locations, vehicle access and current route conditions before transportation. Customers should also confirm apartment loading hours and service lift permissions in advance.</p>
+  ";
+
+  $htmlcontent4 = "
+
+<h3>Customer Feedback and What It Means for Madhapur Moves</h3>
+<p>Our customer feedback includes experiences from different relocation routes. </p>
+<p><span class='fw-bold'>Aarti Sharma</span> shared her experience of moving a scooty from Gachibowli to Kukatpally and reported that it arrived without damage. Siddhant Tamang also reviewed a bike relocation from Kukatpally to Bengaluru.</p>
+<p>For household shifting, <span class='fw-bold'>Rajesh Kulkarni</span> described a 2BHK local move involving five-layer bubble packing for his LED TV and double bed. He also appreciated that the final amount matched the written quotation.</p>
+<p>These reviews relate to other routes, not specific Madhapur moves. However, they highlight important points for customers here: confirm the packing method, ask for a written estimate and discuss transportation arrangements before handing over belongings.</p>
+
+
+
+  ";
+
+  $htmlcontent5 = "
+<h2 class='fw-bold text-danger'>Arrange Your Madhapur Relocation</h2>
+
+<p>Share your pickup and delivery addresses, moving date, floor details and approximate inventory. We can then discuss the packing materials, manpower, vehicle size and delivery arrangements required for your move.
+<br> <span class='fw-bold'>Call</span>: <a href='$phonehtml'>$phone</a><br>
+<span class='fw-bold'>Email</span>:<a href='$mailhtml'> $mail</a></p>
+
+  ";
 } else if (strtolower($city) == "kukatpally") {
     $htmlcontent = "
 <h2>Relocation Services for Homes, <span class='text-danger'>Offices and Vehicles in Kukatpally</span></h2>
@@ -608,7 +690,7 @@ $htmlcontent5 = '';
 
 <h3>Customer Moving Experiences in Kukatpally</h3>
 <p>Our Kukatpally packing and moving service includes customer feedback from local and interstate relocations. </p>
-<p><span class='fw-bold'>Aarti Sharma</span> shared her experience of moving a scooty from Gachibowli to Kukatpally and reported that it arrived without damage. <span class='fw-bold’>Siddhant Tamang</span> also reviewed a bike move from Kukatpally to Bengaluru.</p>
+<p><span class='fw-bold'>Aarti Sharma</span> shared her experience of moving a scooty from Gachibowli to Kukatpally and reported that it arrived without damage. <span class='fw-bold'>Siddhant Tamang</span> also reviewed a bike move from Kukatpally to Bengaluru.</p>
 <p>For household relocation, <span class='fw-bold'>Rajesh Kulkarni</span> mentioned a 2BHK local move where the team used five-layer bubble packing for his LED TV and double bed. He also appreciated that the final amount matched the written quotation. These reviews offer practical examples of the household and vehicle transportation services listed on our page.</p>
 
   ";

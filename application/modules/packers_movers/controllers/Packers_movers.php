@@ -57,9 +57,6 @@ class Packers_movers extends MX_Controller
     }
     function city($state = 'Bihar', $city = 'Patna')
     {
-        // Run legacy URL redirects for city routes too. In particular,
-        // secunderabad-packers-movers-telangana is routed here directly, so
-        // Home::error() never gets a chance to process its redirect rule.
         $this->load->module('home');
         $this->home->oldurl_to_newurl();
 
