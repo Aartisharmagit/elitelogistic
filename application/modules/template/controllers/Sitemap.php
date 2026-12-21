@@ -86,7 +86,6 @@ class Sitemap extends MX_Controller {
             ['slug' => 'koramangala', 'state' => 'bangalore'],
             ['slug' => 'indiranagar', 'state' => 'bangalore'],
             ['slug' => 'chennai', 'state' => 'tamil-nadu'],
-            ['slug' => 'manikonda', 'state' => 'chennai'],
             ['slug' => 'anna-nagar', 'state' => 'chennai'],
             ['slug' => 'velachery', 'state' => 'chennai']
 

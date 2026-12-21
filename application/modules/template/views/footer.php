@@ -195,7 +195,7 @@
         ['name' => 'Pune', 'slug' => 'pune-packers-movers-maharashtra'],
         ['name' => 'Gachibowli', 'slug' => 'gachibowli-packers-movers-hyderabad'],
         ['name' => 'Whitefield', 'slug' => 'whitefield-packers-movers-bangalore'],
-        ['name' => 'Manikonda', 'slug' => 'manikonda-packers-movers-chennai'],
+        ['name' => 'Manikonda', 'slug' => 'manikonda-packers-movers-hyderabad'],
         ['name' => 'Nagpur', 'slug' => 'nagpur-packers-movers-maharashtra'],
         ['name' => 'Hitec City', 'slug' => 'hitec-city-packers-movers-hyderabad'],
         ['name' => 'Koramangala', 'slug' => 'koramangala-packers-movers-bangalore'],

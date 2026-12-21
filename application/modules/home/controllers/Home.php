@@ -59,6 +59,8 @@ class Home extends MX_Controller
             redirect("bowenpally-packers-movers-hyderabad", 'location', 301);
         } else if($url === "packers-and-movers-in-manikonda") {
             redirect("manikonda-packers-movers-hyderabad", 'location', 301);
+        } else if($url === "manikonda-packers-movers-chennai") {
+            redirect("manikonda-packers-movers-hyderabad", 'location', 301);
         } else if($url === "secunderabad-packers-movers-telangana") {
             redirect("secunderabad-packers-movers-hyderabad", 'location', 301);
         } else if($url === "packers-and-movers-in-rajasthan") {
