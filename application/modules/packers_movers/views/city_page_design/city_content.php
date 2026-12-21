@@ -738,8 +738,40 @@ $htmlcontent5 = '';
 <h3>Car and Bike Transport from Chennai</h3>
 <p>If you are relocating to another state, you do not have to drive your vehicle over a long distance. We arrange <a href='car-transport-in-chennai'>car transport</a> and <a href='bike-transport-in-chennai'>bike transport</a> along with your household move, and confirm the collection date, vehicle details and delivery arrangement before booking.</p>
 
+<h3>Areas We Serve in Chennai</h3>
+<p>We plan moves across Chennai and its suburbs. Here are some of the areas our customers move in, with their PIN codes, and a note on what usually matters for a move there.</p>
+<div class='table-responsive'>
+<table class='table table-bordered table-sm align-middle'>
+<thead><tr><th>Area</th><th>PIN code</th><th>What to plan for</th></tr></thead>
+<tbody>
+<tr><td>T. Nagar</td><td>600017</td><td>Busy commercial streets and limited parking, so share a loading time and a nearby parking spot early.</td></tr>
+<tr><td>Adyar</td><td>600020</td><td>Mix of independent houses and apartments. Confirm lift and gate timings with your building.</td></tr>
+<tr><td><a href='velachery-packers-movers-chennai'>Velachery</a></td><td>600042</td><td>Many gated apartments with fixed moving hours and lift booking. Dedicated page available.</td></tr>
+<tr><td><a href='anna-nagar-packers-movers-chennai'>Anna Nagar</a></td><td>600040</td><td>Residential blocks with tree-lined streets. Tell us your street and floor so we can pick the right vehicle.</td></tr>
+<tr><td>Porur</td><td>600116</td><td>Growing apartment area. Check society rules and allowed vehicle sizes before moving day.</td></tr>
+<tr><td>Tambaram</td><td>600045</td><td>South Chennai suburb on the GST Road side. Allow extra time for traffic when moving towards the city.</td></tr>
+</tbody>
+</table>
+</div>
+<p>Moving somewhere else in Chennai, such as Mylapore, Perungudi, Avadi, Sriperumbudur or Chengalpattu? Call us with your pickup and delivery addresses and we will confirm availability.</p>
+
 <h3>Chennai to Bengaluru, Hyderabad and Other Cities</h3>
-<p>Long-distance moves use covered vehicles and a planned route. We shift households from Chennai to <a href='bangalore-packers-movers-karnataka'>Bengaluru</a>, <a href='hyderabad-packers-movers-telangana'>Hyderabad</a>, <a href='coimbatore-packers-movers-tamil-nadu'>Coimbatore</a>, <a href='madurai-packers-movers-tamil-nadu'>Madurai</a>, <a href='pune-packers-movers-maharashtra'>Pune</a>, <a href='mumbai-packers-movers-maharashtra'>Mumbai</a>, <a href='delhi-packers-movers-delhi'>Delhi</a> and other destinations across India. Share the delivery address and a convenient date so we can confirm the schedule.</p>
+<p>Long-distance moves use covered vehicles and a planned route. The table shows the approximate road distance from Chennai to popular destinations. Actual distance varies by route, and we confirm the delivery schedule when you book.</p>
+<div class='table-responsive'>
+<table class='table table-bordered table-sm align-middle'>
+<thead><tr><th>Route</th><th>Approx. road distance</th><th>Page</th></tr></thead>
+<tbody>
+<tr><td>Chennai to Bengaluru</td><td>about 350 km</td><td><a href='bangalore-packers-movers-karnataka'>Packers and movers in Bengaluru</a></td></tr>
+<tr><td>Chennai to Coimbatore</td><td>about 510 km</td><td><a href='coimbatore-packers-movers-tamil-nadu'>Packers and movers in Coimbatore</a></td></tr>
+<tr><td>Chennai to Madurai</td><td>about 460 km</td><td><a href='madurai-packers-movers-tamil-nadu'>Packers and movers in Madurai</a></td></tr>
+<tr><td>Chennai to Hyderabad</td><td>about 630 km</td><td><a href='hyderabad-packers-movers-telangana'>Packers and movers in Hyderabad</a></td></tr>
+<tr><td>Chennai to Pune</td><td>about 1,190 km</td><td><a href='pune-packers-movers-maharashtra'>Packers and movers in Pune</a></td></tr>
+<tr><td>Chennai to Mumbai</td><td>about 1,340 km</td><td><a href='mumbai-packers-movers-maharashtra'>Packers and movers in Mumbai</a></td></tr>
+<tr><td>Chennai to Delhi</td><td>over 2,100 km</td><td><a href='delhi-packers-movers-delhi'>Packers and movers in Delhi</a></td></tr>
+</tbody>
+</table>
+</div>
+<p>We also shift households to other destinations across India. Share the delivery address and a convenient date so we can confirm the schedule. You can see all our locations on the <a href='our-branches'>branches page</a>, or read about our services in <a href='packers-movers-tamil-nadu-india'>Tamil Nadu</a>.</p>
 
 <h3>Moving in Chennai: What to Plan For</h3>
 <p><strong>Monsoon months:</strong> Chennai gets most of its rain during the northeast monsoon, roughly from October to December. Waterproof covering for mattresses, electronics, books and cartons matters in these months, and loading may need to be planned around heavy rain or waterlogged streets.</p>
@@ -777,6 +809,21 @@ $htmlcontent5 = '';
 <p><strong>How do I choose the best packers and movers in Chennai?</strong> Compare written quotations, ask what packing material is included, check customer reviews and confirm how your goods will be tracked and delivered. Our team is happy to explain each of these points before you book.</p>
 <p><strong>How early should I book packers and movers in Chennai?</strong> Booking one to two weeks ahead is usually comfortable. Month-end dates and school holiday periods are busier, so book earlier for those.</p>
 <p><strong>Can I move my car or bike from Chennai to another city?</strong> Yes. Share the vehicle details, pickup address and destination, and we will confirm the collection date and delivery arrangement before booking.</p>
+<p><strong>Which areas of Chennai do you cover?</strong> We cover moves across Chennai, including T. Nagar, Adyar, Velachery, Anna Nagar, Porur and Tambaram. See the area table above, or call us to confirm your locality.</p>
+<p><strong>Can I track my goods during the move?</strong> GPS tracking is available on eligible shipments. You can also use our <a href='track-shipment'>track shipment</a> page.</p>
+
+<h3>More Chennai Services and Guides</h3>
+<ul>
+<li><a href='home-shifting-in-chennai'>Home shifting in Chennai</a></li>
+<li><a href='office-shifting-in-chennai'>Office shifting in Chennai</a></li>
+<li><a href='packing-moving-in-chennai'>Packing and moving in Chennai</a></li>
+<li><a href='loading-unloading-in-chennai'>Loading and unloading in Chennai</a></li>
+<li><a href='car-transport-in-chennai'>Car transport in Chennai</a></li>
+<li><a href='bike-transport-in-chennai'>Bike transport in Chennai</a></li>
+<li><a href='blog/packers-and-movers-in-chennai-house-shifting-guide'>Packers and movers in Chennai: complete house shifting guide</a></li>
+<li><a href='blog/best-time-to-shift-house-in-chennai-month-by-month-guide'>Best time to shift house in Chennai: month-by-month guide</a></li>
+<li><a href='why-choose-us'>Why choose Elite Logistics and Packers</a> and our <a href='photo-gallery'>photo gallery</a></li>
+</ul>
   ";
 
   $htmlcontent5 = "
