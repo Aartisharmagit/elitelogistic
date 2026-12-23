@@ -83,6 +83,44 @@
     </div>
   </div>
 
+  <!-- Moving Cost Calculator: prices are read from the rate card tables below -->
+  <div class="border border-danger-subtle rounded-4 p-3 p-md-4 mb-4 bg-light-subtle" id="costCalc">
+    <h4 class="fw-bold text-dark fs-5 mb-3">
+      <i class="bi bi-calculator text-danger" aria-hidden="true"></i>
+      Moving Cost Calculator for <?= htmlspecialchars($city) ?>
+    </h4>
+    <div class="row g-3 align-items-end">
+      <div class="col-12 col-md-6 col-lg-3">
+        <label for="calcMove" class="form-label small fw-semibold">What are you moving?</label>
+        <select id="calcMove" class="form-select">
+          <option value="">Vehicle or storage only</option>
+        </select>
+      </div>
+      <div class="col-4 col-md-2 col-lg-3">
+        <label for="calcBike" class="form-label small fw-semibold">Bikes</label>
+        <select id="calcBike" class="form-select"></select>
+      </div>
+      <div class="col-4 col-md-2 col-lg-3">
+        <label for="calcCar" class="form-label small fw-semibold">Cars</label>
+        <select id="calcCar" class="form-select"></select>
+      </div>
+      <div class="col-4 col-md-2 col-lg-3">
+        <label for="calcStore" class="form-label small fw-semibold">Godown (months)</label>
+        <select id="calcStore" class="form-select"></select>
+      </div>
+    </div>
+
+    <div class="d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-3 mt-3 p-3 bg-white border border-light-subtle rounded-3">
+      <div aria-live="polite">
+        <div class="small text-secondary">Estimated cost</div>
+        <div class="fs-3 fw-bolder text-success" id="calcTotal">&ndash;</div>
+        <div class="small text-secondary" id="calcBreakup"></div>
+      </div>
+      <button type="button" class="btn btn-danger rounded-pill px-4 py-2 fw-semibold flex-shrink-0" data-bs-toggle="modal" data-bs-target="#qteModal">Get Exact Quote</button>
+    </div>
+    <p class="small text-secondary mb-0 mt-2">This is an estimate based on the rate card below. Long distance, floor access and volume of goods can change the final price.</p>
+  </div>
+
   <!-- Navigation Tabs -->
   <ul class="nav nav-pills charge-tabs gap-2 mb-3" id="chargeTab" role="tablist">
     <li class="nav-item" role="presentation">
@@ -434,3 +472,58 @@
   </div>
 
 </div>
+
+<script>
+(function () {
+  function readRows(selector) {
+    return Array.prototype.map.call(document.querySelectorAll(selector + ' tbody tr'), function (row) {
+      function num(prop) {
+        return parseInt(row.querySelector('[itemprop="' + prop + '"]').textContent.replace(/\D/g, ''), 10);
+      }
+      return { name: row.querySelector('[itemprop="name"]').textContent.trim(), min: num('minPrice'), max: num('maxPrice') };
+    });
+  }
+
+  var home = readRows('#local-shift');
+  var other = readRows('#vehicle-office'); // order: bike, car, office, storage
+  var bike = other[0], car = other[1], office = other[2], storage = other[3];
+  storage.name = 'Godown'; // shorter name for the breakup line
+  var moves = home.concat([office]);
+
+  var move = document.getElementById('calcMove');
+  moves.forEach(function (item, i) { move.add(new Option(item.name, i)); });
+  move.value = '1'; // 2 BHK selected by default
+
+  function fillCount(id, max) {
+    var el = document.getElementById(id);
+    for (var i = 0; i <= max; i++) { el.add(new Option(i, i)); }
+    return el;
+  }
+  var bikes = fillCount('calcBike', 5);
+  var cars = fillCount('calcCar', 3);
+  var months = fillCount('calcStore', 12);
+
+  function rupees(n) { return '\u20B9' + n.toLocaleString('en-IN'); }
+
+  function update() {
+    var lines = [];
+    if (move.value !== '') { lines.push([moves[move.value], 1, '']); }
+    if (+bikes.value) { lines.push([bike, +bikes.value, ' x ' + bikes.value]); }
+    if (+cars.value) { lines.push([car, +cars.value, ' x ' + cars.value]); }
+    if (+months.value) { lines.push([storage, +months.value, ' x ' + months.value + ' month(s)']); }
+
+    var min = 0, max = 0;
+    var text = lines.map(function (l) {
+      min += l[0].min * l[1];
+      max += l[0].max * l[1];
+      return l[0].name + l[2] + ': ' + rupees(l[0].min * l[1]) + ' \u2013 ' + rupees(l[0].max * l[1]);
+    });
+
+    document.getElementById('calcTotal').textContent = lines.length ? rupees(min) + ' \u2013 ' + rupees(max) : '\u2013';
+    document.getElementById('calcBreakup').textContent = lines.length ? text.join('  |  ') : 'Select something to move.';
+  }
+
+  [move, bikes, cars, months].forEach(function (el) { el.addEventListener('change', update); });
+  update();
+})();
+</script>
