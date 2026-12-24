@@ -703,6 +703,76 @@ $htmlcontent5 = '';
 <span class='fw-bold'>Address</span>: 3-4-16, Housing Board Colony, Malaysian Township, KPHB 5th Phase, Kukatpally, Hyderabad</p>
 
   ";
+} else if (strtolower($city) == "hafeezpet") {
+    $htmlcontent = "
+<h2>Local Shifting and <span class='text-danger'>Long-Distance Relocation</span></h2>
+
+<p><em><a href='https://en.wikipedia.org/wiki/Hafeezpet'>Hafeezpet</a> is a neighbourhood in Hyderabad</em>, Telangana, administered by the Greater Hyderabad Municipal Corporation. It is served by Hafeezpet MMTS railway station and lies close to major residential and business destinations in western Hyderabad.</p>
+<p>If you are moving from Hafeezpet towards <em>Miyapur or Kukatpally, shifting to Kondapur or Gachibowli</em>, or relocating to nearby destinations such as Lingampally and Madhapur, we can plan the move around your pickup and delivery needs. For longer journeys, we also arrange relocation towards Vijayawada and Bengaluru, as well as Chennai, Pune and Mumbai. Whether the move is within the city or across states, we check access and delivery conditions before dispatch.</p>
+<p>At <strog>Elite Logistics and Packers</strong>, we organize household, office and vehicle relocation with attention to packing, handling and coordination.</p>";
+
+  $htmlcontent1 = "
+<div class='why-choose-content'>
+<h2>Why Choose Elite Logistics and Packers?</h2>
+<p>We focus on clear planning, protective packing and written terms. Our service credentials and safeguards include:</p>
+<div class='why-choose-list'>
+<p><span class='fw-bold'>IBA approval</span>: Approval reference EL-8709 for relevant relocation billing requirements.</p>
+<p><span class='fw-bold'>ISO certification</span>: ISO 9001:2015 certified company.</p>
+<p><span class='fw-bold'>Experience</span>: More than 18 years in moving and relocation.</p>
+<p><span class='fw-bold'>Written price lock</span>: A written quotation based on the agreed inventory and moving requirements.</p>
+<p><span class='fw-bold'>Five-layer bubble packing</span>: Protective packing for suitable household goods and fragile items.</p>
+<p><span class='fw-bold'>GPS-monitored transit</span>: Tracking support for applicable shipments.</p>
+<p><span class='fw-bold'>Customer rating</span>: 4.8/5 from 398 reviews, as stated in the service reference.</p>
+<p><span class='fw-bold'>Transit assurance</span>: Zero transit damage assurance is advertised, subject to applicable terms and conditions.</p>
+</div>
+<p>The final estimate depends on inventory, distance, packing needs, building access and vehicle requirements. We explain the agreed scope in writing before the move.</p>
+<h3>Plan Your Shift Today</h3>
+
+<p>Looking for the best packers and movers in $city for your relocation? Tell us your requirements and ask for a written quotation. Contact Us: <a href='$phonehtml'>$phone</a>.</p>
+
+<h3>A Moving Plan That Fits Your Goods</h3>
+<p>A home move can include beds, wardrobes, sofas, kitchen appliances, electronics, clothes and delicate items. These belongings cannot all be packed in the same way. We use five-layer bubble packing for suitable household goods and fragile belongings. Furniture and mattresses receive protective wrapping, while glassware and television screens need proper cushioning.</p>
+<p>Before moving day, we discuss the <b>inventory, floor access, lift availability and parking arrangements</b>. This helps us estimate the packing material, manpower and vehicle required. Room-wise carton labels also make it easier to identify essentials after delivery. For apartments, please check service-lift timings and building permissions in advance.</p>
+<p>Office relocation needs a separate plan. <i>Computers, printers, workstations, files and office furniture</i> should be packed and identified so that the receiving team can organise them at the new premises. We can discuss a suitable schedule based on business requirements.</p>
+<p>We also arrange car and bike transportation. Vehicle details, collection dates and delivery arrangements are confirmed before booking. This can be useful when a family is moving interstate and does not want to drive a vehicle over the full distance.</p>
+</div>
+  ";
+
+  $htmlcontent2 = "
+<h3>Our Relocation Process</h3>
+
+<p><strong>Step 1</strong> We start the process by gathering information like date of moving, pickup and delivery location, inventory, floor access and special handling requirements. Based on this information, we prepare a written quotation.</p>
+
+<p><strong>Step 2</strong> Our team visits on the scheduled date along with the required packing material. The furniture is protected, extra cushioning is provided to the fragile items and packing boxes are arranged in an orderly manner to ease the process of unloading.</p>
+
+<p><strong>Step 3</strong> Loading of the items is done carefully into the right vehicle. The transport team travels via the planned route.</p>
+
+<p><strong>Step 4</strong> Our staff delivers the consignment at the designated place, where the items are unloaded by our staff.</p>
+
+
+  ";
+
+  $htmlcontent3 = "
+<h3 class='fw-bold text-navy fs-3 mb-3 border-start border-danger border-3 ps-3'>Local Experience: Road Work Around Hafeezpet</h3>
+
+<p>Road conditions in western Hyderabad can affect loading schedules and travel time. On December 18, 2026, reports confirmed that excavation had begun for the Allwyn-Miyapur flyover project on the Old Mumbai Highway (NH-65). The wider 3.37-km project includes a six-lane flyover and two underpasses, including a planned underpass connection between Miyapur and Hafeezpet. Construction activity may affect vehicle movement around Miyapur, Allwyn Colony and Hafeezpet. The project is expected to take time, so we check current traffic conditions rather than assuming the new route is available. <a href='https://www.magicbricks.com/news/allwyn-miyapur-flyover-work-begins-on-337-km-hyderabad-project-kamb/153629.html'>Read the project update</a>.</p> 
+<p>A separate Cyberabad Traffic Police advisory on December 8 also warned of slow movement during emergency Manjeera pipeline repairs on the stretch from Indhu Apartment to Hafeezpet Road. That overnight repair window has passed, but it shows why we confirm local access before sending a moving vehicle. Share exact pickup details and any apartment entry restrictions when booking.</p>  
+  ";
+
+  $htmlcontent4 = "
+
+<h3>Customer Moving Experiences</h3>
+<p>The customer examples shared for our Hyderabad service include local and interstate routes. <b>Aarti Sharma</b> described moving her scooty from Gachibowli to Kukatpally and reported that it arrived without damage. Siddhant Tamang reviewed a bike relocation from Kukatpally to Bengaluru.</p>
+<p>For household shifting, <b>Rajesh Kulkarni</b> described a 2BHK local move. He mentioned five-layer bubble packing for his LED TV and double bed, and said the final amount matched the written quotation. These are customer experiences from nearby Hyderabad routes, not claims of moves originating specifically in Hafeezpet. They show the kind of packing and vehicle services customers can discuss with us.</p>
+
+  ";
+
+  $htmlcontent5 = "
+<h2 class='fw-bold text-danger'>Book Your Hafeezpet Move</h2>
+
+<p>Call <a href='$phonehtml'>$phone</a> or email <a href='$mailhtml'> $mail</a> with your moving details. Our address is <span class='fw-bold'>3-4-16, Housing Board Colony, Malaysian Township, KPHB 5th Phase, Kukatpally, Hyderabad</span>. We will discuss the requirements and provide a written quotation before confirmation./p>
+
+  ";
 } else if (strtolower($city) == "chennai") {
     $htmlcontent = "
 <h2>Packers and Movers in Chennai for<span class='text-danger'> Household and Office Relocation</span></h2>
