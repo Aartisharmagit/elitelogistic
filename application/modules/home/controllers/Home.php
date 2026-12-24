@@ -106,10 +106,12 @@ class Home extends MX_Controller
             'packing-unpacking-services-in-hyderabad'       => 'packing-moving-in-hyderabad',
             'transportation-services-in-hyderabad'          => 'packing-moving-in-hyderabad',
             'tracking/track'                                => 'track-shipment',
+            'about'                                         => 'about-us',  
             'contact'                                       => 'contact-us',
             'areas'                                         => 'our-branches',
             'bangalore'                                     => 'bangalore-packers-movers-karnataka',
-            'chennai'                                       => 'chennai-packers-movers-tamil-nadu',
+            'bengaluru-packers-movers-karnataka'            => 'bangalore-packers-movers-karnataka',
+            'chennai'                                       => 'chennai-packers-movers-tamil-nadu',         
         );
         if (isset($services[$url])) {
             redirect($services[$url], 'location', 301);

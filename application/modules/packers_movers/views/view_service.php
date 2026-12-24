@@ -25,6 +25,7 @@ if (file_exists($data_file)) {
         <?php include 'city_page_design/city_reviews.php'; ?>
         <?php include 'city_page_design/charge_table.php'; ?>
         <?php include 'city_page_design/city_faq.php'; ?>
+        <?php include 'city_page_design/city_blogs.php'; ?>
         <?php include 'city_page_design/city_map.php'; ?>
         <?php include 'city_page_design/city_service.php'; ?>
         <?php if (!empty($htmlcontent5)): ?>
