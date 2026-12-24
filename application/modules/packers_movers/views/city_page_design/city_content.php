@@ -682,7 +682,7 @@ $htmlcontent5 = '';
   $htmlcontent3 = "
 <h3 class='fw-bold text-navy fs-3 mb-3 border-start border-danger border-3 ps-3'>Local Experience: Planning Around Kukatpally Traffic</h3>
 
-<p>Traffic conditions around Kukatpally can influence the time required for loading and transportation. A recent development is the proposed contra-flow Bus Rapid Transit System on the JNTU to Raidurg stretch. According to a report published on 5 December 2026, the Cyberabad Municipal Corporation is targeting its opening in January 2027 to address peak-hour congestion. The plan includes changes such as temporary bus bays, pedestrian links and removal of traffic bottlenecks.<a href='https://telanganatoday.com/cmc-targets-january-jntu-raidurg-brts-opening'>Read the traffic update</a>.</p> 
+<p>Traffic conditions around Kukatpally can influence the time required for loading and transportation. A recent development is the proposed contra-flow Bus Rapid Transit System on the JNTU to Raidurg stretch. According to a report published on 5 December 2026, the Cyberabad Municipal Corporation is targeting its opening in January 2027 to address peak-hour congestion. The plan includes changes such as temporary bus bays, pedestrian links and removal of traffic bottlenecks. <a href='https://telanganatoday.com/cmc-targets-january-jntu-raidurg-brts-opening'>Read the traffic update</a>.</p> 
 <p>For customers moving around JNTU Junction, KPHB and the wider IT corridor, this is worth considering while selecting a moving date. We recommend sharing the exact pickup and delivery addresses in advance. Apartment entry permissions, service lift timings and truck parking arrangements should also be checked before moving day.</p>  
   ";
 
