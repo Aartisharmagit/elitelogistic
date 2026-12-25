@@ -10,8 +10,10 @@
 
 // Sirf wahi states rakhein jo dikhane hain
 $display_states = [
+    ['name' => 'Telangana', 'slug' => 'telangana', 'img' => 'telangana.webp', 'alt' => 'Packers and Movers in Telangana'],
     ['name' => 'Hyderabad', 'slug' => 'hyderabad', 'img' => 'hyderabad.webp', 'alt' => 'Packers and Movers in Hyderabad'],
     ['name' => 'Tamil Nadu', 'slug' => 'tamil-nadu', 'img' => 'tamil-nadu.webp', 'alt' => 'Packers and Movers in Tamil Nadu'],
+    ['name' => 'Karnataka', 'slug' => 'karnataka', 'img' => 'karnataka.webp', 'alt' => 'Packers and Movers in Karnataka'],
 ];
 ?>
 
