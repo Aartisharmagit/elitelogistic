@@ -903,6 +903,200 @@ $htmlcontent5 = '';
  Call <a href='$phonehtml'>$phone</a> or email <a href='$mailhtml'>$mail</a> to arrange your move with <strong>Elite Logistics and Packers</strong>.</p>
 
   ";
+} else if (strtolower($city) == "bangalore") {
+  $htmlcontent = "
+<h2>Packers and Movers in Bangalore for Flats, Offices and Vehicles</h2>
+<p><strong>Quick answer:</strong> Elite Logistics and Packers moves homes, offices, cars and bikes in <a href='https://en.wikipedia.org/wiki/Bangalore' target='_blank' rel='noopener'>Bangalore (Bengaluru)</a>, Karnataka. A local 1 BHK move is estimated from about &#8377;3,500, and the final price is confirmed in writing.</p>
+<p>Moving here is mostly about timing. Tech park traffic, apartment move-in slots and narrow layout roads all affect the day, so we ask about your lift, parking and route before quoting. Call <a href='$phonehtml'>$phone</a>, available 24x7.</p>
+  ";
+
+  $htmlcontent1 = "
+<h2>Why Choose Our Packers and Movers in Bangalore?</h2>
+<ul>
+<li>IBA approved (EL-8709) and ISO 9001:2015 certified</li>
+<li>{$happyClients} families moved, rated {$ratingValue}/5 from {$ratingCount} reviews</li>
+<li>Five-layer bubble packing for TVs, monitors and glassware</li>
+<li>Written quotation before the move and live GPS tracking on eligible shipments</li>
+</ul>
+
+<h3>Shifting Services in Bangalore</h3>
+<p>Book <a href='home-shifting-in-bangalore'>home shifting</a>, <a href='office-shifting-in-bangalore'>office shifting</a>, <a href='packing-moving-in-bangalore'>packing and moving</a>, <a href='loading-unloading-in-bangalore'>loading and unloading</a>, <a href='car-transport-in-bangalore'>car transport</a> or <a href='bike-transport-in-bangalore'>bike transport</a>, alone or together.</p>
+
+<h3>Areas We Serve in Bangalore</h3>
+<div class='table-responsive'>
+<table class='table table-bordered table-sm align-middle'>
+<thead><tr><th>Area</th><th>PIN code</th><th>What to plan for</th></tr></thead>
+<tbody>
+<tr><td><a href='whitefield-packers-movers-bangalore'>Whitefield</a></td><td>560066</td><td>Book the lift and gate pass early in large apartment communities.</td></tr>
+<tr><td><a href='koramangala-packers-movers-bangalore'>Koramangala</a></td><td>560034</td><td>Narrow inner roads; tell us where a truck can stand.</td></tr>
+<tr><td><a href='indiranagar-packers-movers-bangalore'>Indiranagar</a></td><td>560038</td><td>Busy commercial streets make early loading useful.</td></tr>
+<tr><td>HSR Layout</td><td>560102</td><td>Check the owner or association move-in timings.</td></tr>
+<tr><td>Marathahalli</td><td>560037</td><td>Avoid Outer Ring Road peak hours.</td></tr>
+<tr><td>Electronic City</td><td>560100</td><td>Allow extra travel time from central areas.</td></tr>
+<tr><td>Hebbal</td><td>560024</td><td>Plan the route around junction traffic.</td></tr>
+<tr><td>Jayanagar</td><td>560011</td><td>Independent houses may need stair carrying for heavy items.</td></tr>
+</tbody>
+</table>
+</div>
+
+<h3>Local Shifting Charges in Bangalore</h3>
+<div class='table-responsive'>
+<table class='table table-bordered table-sm align-middle'>
+<thead><tr><th>Move</th><th>Estimated price</th></tr></thead>
+<tbody>
+<tr><td>Few items or luggage</td><td>&#8377;2,000 to &#8377;4,500</td></tr>
+<tr><td>1 BHK</td><td>&#8377;3,500 to &#8377;6,500</td></tr>
+<tr><td>2 BHK</td><td>&#8377;6,000 to &#8377;10,000</td></tr>
+<tr><td>3 BHK</td><td>&#8377;9,000 to &#8377;15,000</td></tr>
+<tr><td>4 BHK or villa</td><td>&#8377;14,000 to &#8377;24,000</td></tr>
+</tbody>
+</table>
+</div>
+<p>These are estimates for moves within the city. Use the calculator on this page to add a bike, car or storage.</p>
+
+<h3>Popular Routes from Bangalore</h3>
+<div class='table-responsive'>
+<table class='table table-bordered table-sm align-middle'>
+<thead><tr><th>Route</th><th>Approx. road distance</th></tr></thead>
+<tbody>
+<tr><td><a href='mysore-packers-movers-karnataka'>Bangalore to Mysuru</a></td><td>about 145 km</td></tr>
+<tr><td><a href='chennai-packers-movers-tamil-nadu'>Bangalore to Chennai</a></td><td>about 350 km</td></tr>
+<tr><td>Bangalore to Mangaluru</td><td>about 350 km</td></tr>
+<tr><td>Bangalore to Coimbatore</td><td>about 365 km</td></tr>
+<tr><td><a href='hyderabad-packers-movers-telangana'>Bangalore to Hyderabad</a></td><td>about 570 km</td></tr>
+<tr><td><a href='pune-packers-movers-maharashtra'>Bangalore to Pune</a></td><td>about 840 km</td></tr>
+<tr><td><a href='mumbai-packers-movers-maharashtra'>Bangalore to Mumbai</a></td><td>about 980 km</td></tr>
+</tbody>
+</table>
+</div>
+<p>Long-distance price depends on goods volume, vehicle space and delivery address, so ask us for a written quotation for your route.</p>
+  ";
+
+  $htmlcontent3 = "
+<h3>Bangalore Traffic and Metro News: What It Means for Your Move</h3>
+<p><strong>Airport road.</strong> <a href='https://metrorailnews.in/bengaluru-airport-road-diversions-metro/' target='_blank' rel='noopener'>Metro Rail News reported on 24 December 2026</a> that city-bound traffic near the airport trumpet flyover is diverted from 10 pm to 5 am until 21 March 2027 for metro work. Allow extra time for late-night pickups from the airport side.</p>
+<p><strong>Blue Line on Outer Ring Road.</strong> <a href='https://thefederal.com/category/states/south/karnataka/bengaluru-blue-line-metro-trials-begun-kr-puram-mahadevpura-stretch-264010' target='_blank' rel='noopener'>A PTI report of 24 November 2026</a> said trial runs began from KR Puram, with public service targeted for mid-2027. Until then, plan Marathahalli and Bellandur moves around office hours.</p>
+  ";
+
+  $htmlcontent4 = "
+<h3>Bangalore Moving: Quick Answers</h3>
+<p><strong>How much do packers and movers charge in Bangalore?</strong> A local 1 BHK move is usually about &#8377;3,500 to &#8377;6,500 and a 2 BHK about &#8377;6,000 to &#8377;10,000. The final amount depends on goods, floor, lift and distance.</p>
+<p><strong>When is the best time to move?</strong> A weekday morning in the middle of the month is usually easier. Keep a spare date in the rainy months.</p>
+<p><strong>How early should I book?</strong> One to two weeks ahead is comfortable, and earlier for month-end or long-distance moves.</p>
+<p><strong>Can you move my vehicle from Bangalore to another city?</strong> Yes, cars and bikes can go with your household goods or on their own.</p>
+
+<h3>Helpful Guides and Pages</h3>
+<ul>
+<li><a href='blog/elite-logistics-and-packers-shifting-charges-services-guide'>Shifting charges and services guide</a></li>
+<li><a href='blog/packers-and-movers-charges-in-bangalore-price-guide'>Bangalore price guide</a></li>
+<li><a href='blog/house-shifting-in-bangalore-apartments-move-in-checklist'>Apartment move-in checklist</a></li>
+<li><a href='blog/car-and-bike-transport-from-bangalore-guide'>Car and bike transport from Bangalore</a></li>
+<li><a href='blog/shifting-from-hyderabad-to-bengaluru-guide'>Shifting between Hyderabad and Bengaluru</a></li>
+<li><a href='our-branches'>Our branches</a>, <a href='why-choose-us'>why choose us</a> and <a href='track-shipment'>track your shipment</a></li>
+</ul>
+  ";
+
+  $htmlcontent5 = "
+<h2>Book Packers and Movers in Bangalore</h2>
+<p>Share your pickup and delivery addresses, moving date and goods list. Call <a href='$phonehtml'>$phone</a> or email <a href='$mailhtml'>$mail</a> for a written quotation.</p>
+  ";
+} else if (strtolower($city) == "hyderabad") {
+  $htmlcontent = "
+<h2>Packers and Movers in Hyderabad for Home, Office and Vehicle Shifting</h2>
+<p><strong>Quick answer:</strong> Elite Logistics and Packers is a packers and movers company in <a href='https://en.wikipedia.org/wiki/Hyderabad' target='_blank' rel='noopener'>Hyderabad</a>, Telangana, handling house shifting, office relocation, car and bike transport and storage. Local shifting estimates start from about &#8377;3,500 for a 1 BHK, and the final price is confirmed in writing.</p>
+<p>From high-rise towers in the western IT corridor to independent houses in Secunderabad, every move is different. We check your goods list, floor, lift access and route before we quote. Call <a href='$phonehtml'>$phone</a>, available 24x7.</p>
+  ";
+
+  $htmlcontent1 = "
+<h2>Why Choose Our Packers and Movers in Hyderabad?</h2>
+<ul>
+<li>IBA approved (EL-8709) and ISO 9001:2015 certified</li>
+<li>{$happyClients} families moved, rated {$ratingValue}/5 from {$ratingCount} reviews</li>
+<li>Five-layer bubble packing for electronics and glassware</li>
+<li>Written quotation before the move and live GPS tracking on eligible shipments</li>
+</ul>
+
+<h3>Shifting Services in Hyderabad</h3>
+<p>Choose <a href='home-shifting-in-hyderabad'>home shifting</a>, <a href='office-shifting-in-hyderabad'>office shifting</a>, <a href='packing-moving-in-hyderabad'>packing and moving</a>, <a href='loading-unloading-in-hyderabad'>loading and unloading</a>, <a href='car-transport-in-hyderabad'>car transport</a> or <a href='bike-transport-in-hyderabad'>bike transport</a>, alone or together.</p>
+
+<h3>Areas We Serve in Hyderabad</h3>
+<div class='table-responsive'>
+<table class='table table-bordered table-sm align-middle'>
+<thead><tr><th>Area</th><th>PIN code</th><th>What to plan for</th></tr></thead>
+<tbody>
+<tr><td><a href='gachibowli-packers-movers-hyderabad'>Gachibowli</a></td><td>500032</td><td>Gated towers often need lift booking and a fixed truck time.</td></tr>
+<tr><td><a href='kondapur-packers-movers-hyderabad'>Kondapur</a></td><td>500084</td><td>Check association rules and parking for the truck.</td></tr>
+<tr><td><a href='madhapur-packers-movers-hyderabad'>Madhapur</a></td><td>500081</td><td>Office-hour traffic near HITEC City makes early loading useful.</td></tr>
+<tr><td><a href='miyapur-packers-movers-hyderabad'>Miyapur</a></td><td>500049</td><td>Flyover work on NH-65 has started, so allow extra travel time.</td></tr>
+<tr><td><a href='kukatpally-packers-movers-hyderabad'>Kukatpally</a></td><td>500072</td><td>Busy main roads; share a nearby loading spot.</td></tr>
+<tr><td><a href='manikonda-packers-movers-hyderabad'>Manikonda</a></td><td>500089</td><td>Confirm society move-in rules and approach road width.</td></tr>
+<tr><td><a href='secunderabad-packers-movers-hyderabad'>Secunderabad</a></td><td>500003</td><td>Older buildings may not have a service lift.</td></tr>
+<tr><td><a href='bowenpally-packers-movers-hyderabad'>Bowenpally</a></td><td>500011</td><td>Tell us about Cantonment-side access or gate rules, if any.</td></tr>
+<tr><td><a href='uppal-packers-movers-hyderabad'>Uppal</a></td><td>500039</td><td>Plan the loading time around junction traffic.</td></tr>
+</tbody>
+</table>
+</div>
+
+<h3>Local Shifting Charges in Hyderabad</h3>
+<div class='table-responsive'>
+<table class='table table-bordered table-sm align-middle'>
+<thead><tr><th>Move</th><th>Estimated price</th></tr></thead>
+<tbody>
+<tr><td>Few items or luggage</td><td>&#8377;2,000 to &#8377;4,500</td></tr>
+<tr><td>1 BHK</td><td>&#8377;3,500 to &#8377;6,500</td></tr>
+<tr><td>2 BHK</td><td>&#8377;6,000 to &#8377;10,000</td></tr>
+<tr><td>3 BHK</td><td>&#8377;9,000 to &#8377;15,000</td></tr>
+<tr><td>4 BHK or villa</td><td>&#8377;14,000 to &#8377;24,000</td></tr>
+</tbody>
+</table>
+</div>
+<p>These are estimates for moves within the city. Use the calculator on this page to add a bike, car or storage.</p>
+
+<h3>Popular Routes from Hyderabad</h3>
+<div class='table-responsive'>
+<table class='table table-bordered table-sm align-middle'>
+<thead><tr><th>Route</th><th>Approx. road distance</th></tr></thead>
+<tbody>
+<tr><td>Hyderabad to Warangal</td><td>about 150 km</td></tr>
+<tr><td>Hyderabad to Vijayawada</td><td>about 275 km</td></tr>
+<tr><td><a href='pune-packers-movers-maharashtra'>Hyderabad to Pune</a></td><td>about 560 km</td></tr>
+<tr><td><a href='bangalore-packers-movers-karnataka'>Hyderabad to Bengaluru</a></td><td>about 570 km</td></tr>
+<tr><td>Hyderabad to Visakhapatnam</td><td>about 620 km</td></tr>
+<tr><td><a href='chennai-packers-movers-tamil-nadu'>Hyderabad to Chennai</a></td><td>about 630 km</td></tr>
+<tr><td><a href='mumbai-packers-movers-maharashtra'>Hyderabad to Mumbai</a></td><td>over 700 km</td></tr>
+</tbody>
+</table>
+</div>
+<p>Long-distance price depends on goods volume, vehicle space and delivery address, so ask us for a written quotation for your route.</p>
+  ";
+
+  $htmlcontent3 = "
+<h3>Hyderabad Road and Metro News: What It Means for Your Move</h3>
+<p><strong>Miyapur flyover.</strong> <a href='https://www.ap7am.com/tn/890729/another-massive-flyover-in-hyderabad-city-works-begin' target='_blank' rel='noopener'>A report of 18 December 2026</a> said work has started on a 3.37 km six-lane flyover between Miyapur and Alwyn Colony on NH-65, at about &#8377;530 crore. Moves through this stretch may need extra time while work is on.</p>
+<p><strong>Jubilee Hills.</strong> <a href='https://telanganatoday.com/kbr-park-flyover-works-trigger-severe-congestion-on-jubilee-hills-roads' target='_blank' rel='noopener'>Telangana Today reported on 11 November 2026</a> that steel flyover works around KBR Park were causing heavy congestion between Jubilee Hills Check Post and Mugdha Junction. We plan loading times to avoid peak hours there.</p>
+<p><strong>Metro Phase-II.</strong> <a href='https://telanganatoday.com/revanth-reddy-urges-centre-to-approve-hyderabad-metro-phase-ii' target='_blank' rel='noopener'>A report of 24 December 2026</a> said the Chief Minister asked the Centre to approve the second phase of the Metro. It was still awaiting approval at that time.</p>
+  ";
+
+  $htmlcontent4 = "
+<h3>Hyderabad Moving: Quick Answers</h3>
+<p><strong>How much do packers and movers charge in Hyderabad?</strong> A local 1 BHK move is usually about &#8377;3,500 to &#8377;6,500 and a 2 BHK about &#8377;6,000 to &#8377;10,000. The final amount depends on goods, floor, lift and distance.</p>
+<p><strong>When is the best time to move?</strong> Weekdays in the middle of the month are usually easier to book. Avoid heavy monsoon days, roughly June to September.</p>
+<p><strong>How early should I book?</strong> One to two weeks ahead is comfortable, and earlier for month-end dates or long-distance moves.</p>
+<p><strong>Can you move my car or bike from Hyderabad?</strong> Yes, along with your household goods or on its own.</p>
+
+<h3>Helpful Guides and Pages</h3>
+<ul>
+<li><a href='blog/elite-logistics-and-packers-kondapur-price-list-2026-2027'>Kondapur price list 2026-2027</a></li>
+<li><a href='blog/elite-logistics-and-packers-bowenpally-price-list-2026-2027'>Bowenpally price list 2026-2027</a></li>
+<li><a href='blog/moving-your-home-office-in-madhapur-here-s-how-to-avoid-work-disruptions'>Moving your home office in Madhapur</a></li>
+<li><a href='our-branches'>Our branches</a>, <a href='why-choose-us'>why choose us</a> and <a href='track-shipment'>track your shipment</a></li>
+</ul>
+  ";
+
+  $htmlcontent5 = "
+<h2>Book Packers and Movers in Hyderabad</h2>
+<p>Share your pickup and delivery addresses, moving date and goods list. Call <a href='$phonehtml'>$phone</a> or email <a href='$mailhtml'>$mail</a> for a written quotation.</p>
+  ";
 } else if (strtolower($state) == "hyderabad") {
      $htmlcontent = "
 <h2>Packers and Movers Assistance in <span class='text-danger'> $city & Hyderabad</span></h2>

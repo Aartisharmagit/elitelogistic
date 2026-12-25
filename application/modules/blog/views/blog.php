@@ -51,8 +51,6 @@ if (!empty($blogs)) {
     }
 }
 
-$featured = !empty($postList) ? $postList[0] : null;
-$gridPosts = !empty($postList) ? array_slice($postList, 1) : [];
 ?>
 
 <!-- Breadcrumbs Banner -->
@@ -68,7 +66,7 @@ $gridPosts = !empty($postList) ? array_slice($postList, 1) : [];
 <section class="inner-section-white" id="blog-content-section" aria-label="Moving Guides and Blog Articles">
     <div class="container">
         
-        <?php if (empty($featured)): ?>
+        <?php if (empty($postList)): ?>
             <!-- Empty state when no blogs are in DB -->
             <div class="text-center py-5 my-5">
                 <i class="bi bi-journal-text fs-1 text-muted"></i>
@@ -77,55 +75,7 @@ $gridPosts = !empty($postList) ? array_slice($postList, 1) : [];
             </div>
         <?php else: ?>
 
-            <!-- Featured Guide Section Header (H2 #1) -->
-            <div class="inner-section-header mb-4">
-                <div class="inner-section-tag">
-                    <span class="inner-section-bar"></span>
-                    <span>Featured Guide</span>
-                </div>
-                <h2 class="inner-section-title fs-2 m-0">Featured Relocation Advice &amp; Moving Insights</h2>
-            </div>
-
-            <!-- 1. Featured Top Article Card -->
-            <div class="blog-featured-card position-relative overflow-hidden mb-5">
-                <div class="row g-0 align-items-center">
-                    <div class="col-12 col-lg-6 position-relative">
-                        <span class="blog-cat-badge"><?= htmlspecialchars($featured['cat']) ?></span>
-                        <?php if (!empty($featured['img']) && file_exists(FCPATH . $featured['img'])): ?>
-                            <img src="<?= base_url($featured['img']) ?>" alt="<?= htmlspecialchars($featured['title']) ?>" class="blog-featured-img" loading="lazy">
-                        <?php else: ?>
-                            <div class="gal-placeholder blog-featured-placeholder">
-                                <i class="bi bi-journal-text blog-placeholder-icon"></i>
-                                <span class="badge bg-warning text-dark px-3 py-1 rounded-pill fw-bold">Featured Guide</span>
-                            </div>
-                        <?php endif; ?>
-                    </div>
-                    <div class="col-12 col-lg-6 p-4 p-lg-5">
-                        <div class="d-flex align-items-center gap-3 text-muted small mb-2">
-                            <span><i class="bi bi-calendar3 me-1"></i><?= $featured['date'] ?></span>
-                            <span>&bull;</span>
-                            <span><i class="bi bi-clock me-1"></i><?= htmlspecialchars($featured['read_time']) ?></span>
-                            <span>&bull;</span>
-                            <span class="text-success fw-bold"><i class="bi bi-patch-check-fill me-1"></i>Verified Guide</span>
-                        </div>
-                        <p class="fw-bold fs-3 text-dark mb-3">
-                            <a href="<?= site_url('blog/' . $featured['slug']) ?>" class="text-dark text-decoration-none hover-primary">
-                                <?= htmlspecialchars($featured['title']) ?>
-                            </a>
-                        </p>
-                        <p class="blog-featured-desc text-secondary mb-4">
-                            <?= htmlspecialchars($featured['desc']) ?>
-                        </p>
-                        <a href="<?= site_url('blog/' . $featured['slug']) ?>" class="btn-inner-primary">
-                            <span>Read Full Guide</span>
-                            <i class="bi bi-arrow-right"></i>
-                        </a>
-                    </div>
-                </div>
-            </div>
-
-            <?php if (!empty($gridPosts)): ?>
-                <!-- Section Header for Recent Guides (H2 #2) -->
+                <!-- Section Header -->
                 <div class="d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-3 mb-4">
                     <div>
                         <div class="inner-section-tag">
@@ -138,7 +88,7 @@ $gridPosts = !empty($postList) ? array_slice($postList, 1) : [];
 
                 <!-- Posts Grid -->
                 <div class="row g-4 mb-5">
-                    <?php foreach ($gridPosts as $post): ?>
+                    <?php foreach ($postList as $post): ?>
                         <div class="col-12 col-md-6 col-lg-4">
                             <div class="blog-post-card">
                                 <div class="blog-post-thumb">
@@ -184,7 +134,6 @@ $gridPosts = !empty($postList) ? array_slice($postList, 1) : [];
                         </div>
                     <?php endforeach; ?>
                 </div>
-            <?php endif; ?>
 
         <?php endif; ?>
 
@@ -246,9 +195,10 @@ $gridPosts = !empty($postList) ? array_slice($postList, 1) : [];
         </div>
 
         <!-- Pagination -->
-        <?php if (!empty($this->pagination->create_links())): ?>
+        <?php $pager = $this->pagination->create_links(); // call once: a second call loses the current page ?>
+        <?php if (!empty($pager)): ?>
             <div class="d-flex justify-content-center mt-5 inner-pagination">
-                <?= $this->pagination->create_links(); ?>
+                <?= $pager ?>
             </div>
         <?php endif; ?>
 

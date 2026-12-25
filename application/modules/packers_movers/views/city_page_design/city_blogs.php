@@ -1,41 +1,58 @@
 <?php if (!defined('BASEPATH')) exit('No direct script access allowed'); ?>
 <?php
-// 4 blog cards: posts that mention this city come first, then the newest ones
+// City-wise blog cards (max 4):
+//  - a post shows on a city page only if its title has that city's name
+//  - a post with the tag "General" targets no city and shows on every city page
 $this->load->database();
-$like = $this->db->escape('%' . $this->db->escape_like_str($city) . '%');
-$cityBlogs = $this->db
-    ->select('b_id, title, slug, image, description')
+$allBlogs = $this->db
+    ->select('b_id, title, slug, image, description, tags')
     ->from('blog')
     ->where("slug != ''", null, false)
-    ->order_by("(title LIKE $like)", 'DESC', false)
     ->order_by('b_id', 'DESC')
-    ->limit(4)
     ->get()
     ->result();
 
-// No posts in this database (e.g. local copy): show the articles from the live blog page
-if (empty($cityBlogs)) {
+// No posts in this database (e.g. local copy): use the list from the live blog page
+if (empty($allBlogs)) {
     $live = 'https://elitelogisticsandpackers.com/assets/uploads/blog/';
     $liveBlogs = [
-        ['moving-your-home-office-in-madhapur-here-s-how-to-avoid-work-disruptions', "Moving Your Home Office in Madhapur? Here's How to Avoid Work Disruptions", '991797838067.jpg', 'Plan your home office move in Madhapur so your work is not interrupted.'],
-        ['best-time-to-shift-house-in-chennai-month-by-month-guide', 'Best Time to Shift House in Chennai: Month-by-Month Guide', '621797337219.jpg', 'See what each month means for weather, traffic and packing in Chennai.'],
-        ['planning-a-year-end-house-move-in-manikonda-sort-out-your-apartment-move-in-rules-first', 'Planning a Year-End House Move in Manikonda? Sort Out Your Apartment Move-In Rules First', '201796889605.jpeg', 'Check your apartment move-in rules before a year-end shift in Manikonda.'],
-        ['packers-and-movers-in-chennai-house-shifting-guide', 'Packers and Movers in Chennai: Complete House Shifting Guide 2026', '521796715423.jpg', 'Monsoon timing, traffic, apartment rules and choosing trusted packers.'],
-        ['elite-logistics-and-packers-bowenpally-price-list-2026-2027', 'Elite Logistics and Packers Bowenpally Price List 2026-2027', '271796364319.jpg', 'Shifting price list for moves in and around Bowenpally.'],
-        ['elite-logistics-and-packers-kondapur-price-list-2026-2027', 'Elite Logistics and Packers Kondapur Price List 2026-2027', '981795863162.jpeg', 'Understand packing and moving charges for a move in Kondapur.'],
+        // slug, title, image, summary, tags
+        ['elite-logistics-and-packers-shifting-charges-services-guide', 'Elite Logistics and Packers: Shifting Charges, Services and Moving Tips', '581798195069.jpg', 'Estimated shifting charges, our services and what to check before you book.', 'General'],
+        ['shifting-from-hyderabad-to-bengaluru-guide', 'Shifting from Hyderabad to Bengaluru: Planning Guide for Household Goods', '251798193286.jpeg', 'Plan packing, vehicle transport and documents for a long-distance move.', ''],
+        ['car-and-bike-transport-from-bangalore-guide', 'Car and Bike Transport from Bangalore: Documents, Charges and Tips', '891798196277.jpg', 'Estimated vehicle transport charges, documents and preparation before pickup.', ''],
+        ['house-shifting-in-bangalore-apartments-move-in-checklist', 'House Shifting in Bangalore Apartments: Move-In Rules and Checklist', '211798196250.jpeg', 'Move-in permission, lift booking, traffic timing and a packing checklist.', ''],
+        ['packers-and-movers-charges-in-bangalore-price-guide', 'Packers and Movers Charges in Bangalore: 1 BHK to Villa Price Guide', '791798196210.jpg', 'Estimated local shifting charges in Bangalore and what changes the price.', ''],
+        ['pack-fragile-items-electronics-shifting-hyderabad', 'How to Pack Fragile Items and Electronics Before Shifting in Hyderabad', '311798193403.jpeg', 'Pack glassware, TVs and computers safely before shifting day.', ''],
+        ['packers-and-movers-charges-in-hyderabad-price-guide', 'Packers and Movers Charges in Hyderabad: 1 BHK to Villa Price Guide', '441798193189.jpeg', 'Estimated local shifting charges and what changes the price.', ''],
+        ['moving-your-home-office-in-madhapur-here-s-how-to-avoid-work-disruptions', "Moving Your Home Office in Madhapur? Here's How to Avoid Work Disruptions", '991797838067.jpg', 'Plan your home office move in Madhapur so your work is not interrupted.', ''],
+        ['best-time-to-shift-house-in-chennai-month-by-month-guide', 'Best Time to Shift House in Chennai: Month-by-Month Guide', '621797337219.jpg', 'See what each month means for weather, traffic and packing in Chennai.', ''],
+        ['planning-a-year-end-house-move-in-manikonda-sort-out-your-apartment-move-in-rules-first', 'Planning a Year-End House Move in Manikonda? Sort Out Your Apartment Move-In Rules First', '201796889605.jpeg', 'Check your apartment move-in rules before a year-end shift in Manikonda.', ''],
+        ['packers-and-movers-in-chennai-house-shifting-guide', 'Packers and Movers in Chennai: Complete House Shifting Guide 2026', '521796715423.jpg', 'Monsoon timing, traffic, apartment rules and choosing trusted packers.', ''],
+        ['elite-logistics-and-packers-bowenpally-price-list-2026-2027', 'Elite Logistics and Packers Bowenpally Price List 2026-2027', '271796364319.jpg', 'Shifting price list for moves in and around Bowenpally.', ''],
+        ['elite-logistics-and-packers-kondapur-price-list-2026-2027', 'Elite Logistics and Packers Kondapur Price List 2026-2027', '981795863162.jpeg', 'Understand packing and moving charges for a move in Kondapur.', ''],
     ];
-    $matching = [];
-    $others = [];
     foreach ($liveBlogs as $b) {
-        $item = (object) ['slug' => $b[0], 'title' => $b[1], 'image' => $b[2], 'image_url' => $live . $b[2], 'url' => 'https://elitelogisticsandpackers.com/blog/' . $b[0], 'description' => $b[3]];
-        if (stripos($b[1], $city) !== false) {
-            $matching[] = $item;
-        } else {
-            $others[] = $item;
-        }
+        $allBlogs[] = (object) [
+            'slug' => $b[0], 'title' => $b[1], 'image' => $b[2], 'description' => $b[3], 'tags' => $b[4],
+            'image_url' => $b[2] !== '' ? $live . $b[2] : '',
+            'url' => 'https://elitelogisticsandpackers.com/blog/' . $b[0],
+        ];
     }
-    $cityBlogs = array_slice(array_merge($matching, $others), 0, 4);
 }
+
+$targeted = [];
+$general = [];
+$cityPattern = '/\b' . preg_quote($city, '/') . '\b/i';
+foreach ($allBlogs as $post) {
+    if (in_array('general', array_map('trim', explode(',', strtolower((string) $post->tags))), true)) {
+        $general[] = $post;
+    } elseif (preg_match($cityPattern, $post->title)) {
+        $targeted[] = $post;
+    }
+}
+// Keep one place for the newest general post
+$targeted = array_slice($targeted, 0, empty($general) ? 4 : 3);
+$cityBlogs = array_slice(array_merge($targeted, $general), 0, 4);
 ?>
 <?php if (!empty($cityBlogs)): ?>
 <?php
@@ -53,8 +70,9 @@ foreach ($cityBlogs as $post) {
         }
     }
 }
-$mainPost = $cityBlogs[0];
-$morePosts = array_slice($cityBlogs, 1);
+// With only 2 posts show two equal photo cards, else one big card and a side list
+$bigPosts = array_slice($cityBlogs, 0, count($cityBlogs) === 2 ? 2 : 1);
+$morePosts = array_slice($cityBlogs, count($bigPosts));
 ?>
 <style>
 .city-blogs { background: #0b224d; }
@@ -78,21 +96,23 @@ $morePosts = array_slice($cityBlogs, 1);
   </div>
 
   <div class="row g-4">
-    <div class="col-12 col-lg-6">
-      <a href="<?= $mainPost->link ?>" class="city-blogs-main rounded-4 text-decoration-none">
-        <?php if ($mainPost->photo !== ''): ?>
-          <img src="<?= $mainPost->photo ?>" alt="" loading="lazy">
-        <?php endif; ?>
-        <span class="city-blogs-shade d-block">
-          <span class="badge bg-danger mb-2">Featured guide</span>
-          <span class="d-block fs-5 fw-bold text-white lh-sm mb-2"><?= htmlspecialchars($mainPost->title) ?></span>
-          <span class="d-block small text-white-50 mb-2"><?= htmlspecialchars($mainPost->summary) ?></span>
-          <span class="small fw-semibold text-white">Read the full guide &rarr;</span>
-        </span>
-      </a>
-    </div>
+    <?php foreach ($bigPosts as $i => $mainPost): ?>
+      <div class="col-12 <?= count($cityBlogs) === 1 ? '' : 'col-lg-6' ?>">
+        <a href="<?= $mainPost->link ?>" class="city-blogs-main rounded-4 text-decoration-none">
+          <?php if ($mainPost->photo !== ''): ?>
+            <img src="<?= $mainPost->photo ?>" alt="" loading="lazy">
+          <?php endif; ?>
+          <span class="city-blogs-shade d-block">
+            <?php if ($i === 0): ?><span class="badge bg-danger mb-2">Featured guide</span><?php endif; ?>
+            <span class="d-block fs-5 fw-bold text-white lh-sm mb-2"><?= htmlspecialchars($mainPost->title) ?></span>
+            <span class="d-block small text-white-50 mb-2"><?= htmlspecialchars($mainPost->summary) ?></span>
+            <span class="small fw-semibold text-white">Read the full guide &rarr;</span>
+          </span>
+        </a>
+      </div>
+    <?php endforeach; ?>
 
-    <div class="col-12 col-lg-6 d-flex flex-column justify-content-between gap-3">
+    <div class="col-12 col-lg-6 d-flex flex-column justify-content-between gap-3<?= empty($morePosts) ? ' d-none' : '' ?>">
       <?php foreach ($morePosts as $i => $post): ?>
         <a href="<?= $post->link ?>" class="city-blogs-item bg-white rounded-4 p-2 p-md-3 text-decoration-none flex-grow-1">
           <?php if ($post->photo !== ''): ?>
