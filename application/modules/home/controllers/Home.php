@@ -111,7 +111,9 @@ class Home extends MX_Controller
             'areas'                                         => 'our-branches',
             'bangalore'                                     => 'bangalore-packers-movers-karnataka',
             'bengaluru-packers-movers-karnataka'            => 'bangalore-packers-movers-karnataka',
-            'chennai'                                       => 'chennai-packers-movers-tamil-nadu',         
+            'chennai'                                       => 'chennai-packers-movers-tamil-nadu',
+            'nayaranguda-packers-movers-hyderabad'          => 'narayanguda-packers-movers-hyderabad',
+            'chanda-nagar-packers-movers-hyderabad'         => 'chandanagar-packers-movers-hyderabad',    
         );
         if (isset($services[$url])) {
             redirect($services[$url], 'location', 301);
