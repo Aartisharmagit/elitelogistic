@@ -773,6 +773,82 @@ $htmlcontent5 = '';
 <p>Call <a href='$phonehtml'>$phone</a> or email <a href='$mailhtml'> $mail</a> with your moving details. Our address is <span class='fw-bold'>3-4-16, Housing Board Colony, Malaysian Township, KPHB 5th Phase, Kukatpally, Hyderabad</span>. We will discuss the requirements and provide a written quotation before confirmation./p>
 
   ";
+} else if (strtolower($city) == "kondapur") {
+    $htmlcontent = "
+<h2>Relocation Services for Homes,<span class='text-danger'>Offices and Vehicles</span></h2>
+
+<p><em><a href='https://en.wikipedia.org/wiki/Kondapur'>Kondapur</a> is a prominent residential and commercial suburb in western <em>Hyderabad, Telangana</em>. It falls under the Serilingampally area of Ranga Reddy district and is administered by the <b>Greater Hyderabad Municipal Corporation</b>. The locality has developed into an important residential and business hub because of its proximity to HITEC City and Gachibowli.</p>
+<p>If you are shifting within Kondapur, moving towards Kothaguda or relocating near Botanical Garden, we can organize your household move. We also handle nearby relocations towards Hafeezpet and Miyapur, including moves to Patancheru and Shankarpally. For longer journeys, we arrange shifting towards Vijayawada and Bengaluru, as well as Chennai, Pune and Mumbai. Whether you are moving within Hyderabad or outside Telangana, we check access, traffic and delivery requirements before transporting your belongings.</p>
+<p>At <strong>Elite Logistics and Packers</strong>, we plan each relocation according to the inventory, building access, distance and moving schedule.</p>";
+
+  $htmlcontent1 = "
+<div class='why-choose-content'>
+<h2>Why Choose Elite Logistics and Packers?</h2>
+<p>We focus on careful handling, clear quotations and organised transportation.</p>
+<div class='why-choose-list'>
+<p><span class='fw-bold'>IBA approval</span>: Approval reference EL-8709 for relevant relocation billing requirements.</p>
+<p><span class='fw-bold'>ISO certification</span>: ISO 9001:2015 certified company.</p>
+<p><span class='fw-bold'>Experience</span>: More than 18 years of moving experience.</p>
+<p><span class='fw-bold'>Written price lock</span>: Written quotation based on the agreed inventory and moving requirements.</p>
+<p><span class='fw-bold'>Five-layer bubble packing</span>: Protective packing for suitable household goods and fragile items.</p>
+<p><span class='fw-bold'>GPS-monitored transit</span>: Tracking support for applicable shipments.</p>
+<p><span class='fw-bold'>Customer rating</span>: 4.8/5 from 398 reviews, as stated in the service reference.</p>
+<p><span class='fw-bold'>Transit assurance</span>: Zero transit damage assurance is advertised, subject to applicable terms and conditions.</p>
+
+</div>
+<p>The final quotation depends on the inventory, distance, packing requirements, building access and vehicle needed. We explain the agreed services and charges in writing before confirmation.</p>
+<h3>Plan Your Shift Today</h3>
+
+<p>Looking for the best packers and movers in $city for your relocation? Tell us your requirements and ask for a written quotation. Contact Us: <a href='$phonehtml'>$phone</a>.</p>
+
+<h3>Household Shifting with Five-Layer Packing</h3>
+<p>A household move involves more than loading furniture into a vehicle. A television needs cushioning, glassware needs careful wrapping, and large furniture requires suitable protection against scratches and handling marks.</p>
+<p>We use five-layer bubble packing for suitable household goods and fragile belongings. Our team discusses the inventory, floor access, lift availability and parking arrangements before moving day. This helps us estimate the packing material, manpower and vehicle required.</p>
+<p>For apartment shifting, we organise cartons room-wise and label them for easier identification after delivery. Whether you are moving from a compact apartment or a larger family home, we coordinate packing, loading, transportation and unloading according to the agreed requirements.</p>
+<h3>Office Relocation and Vehicle Transportation</h3>
+<p>Kondapur has a strong residential and commercial presence, so business relocation needs proper coordination. Computers, printers, workstations, office furniture and files must be packed and identified carefully. We discuss suitable moving schedules to help businesses organise their shifting without unnecessary disruption.</p>
+<p>We also arrange car and bike transportation. If you are relocating from Kondapur to Bengaluru or another distant city, you can discuss vehicle shifting alongside your household relocation. Collection details, vehicle condition and delivery arrangements are confirmed before booking.</p>
+
+</div>
+  ";
+
+  $htmlcontent2 = "
+<h3>Our Relocation Process</h3>
+
+<p><strong>Step 1</strong> We start the process by gathering information like date of moving, pickup and delivery location, inventory, floor access and special handling requirements. Based on this information, we prepare a written quotation.</p>
+
+<p><strong>Step 2</strong> Our team visits on the scheduled date along with the required packing material. The furniture is protected, extra cushioning is provided to the fragile items and packing boxes are arranged in an orderly manner to ease the process of unloading.</p>
+
+<p><strong>Step 3</strong> Loading of the items is done carefully into the right vehicle. The transport team travels via the planned route.</p>
+
+<p><strong>Step 4</strong> Our staff delivers the consignment at the designated place, where the items are unloaded by our staff.</p>
+
+
+  ";
+
+  $htmlcontent3 = "
+<h3 class='fw-bold text-navy fs-3 mb-3 border-start border-danger border-3 ps-3'>Local Experience: Road and Traffic Conditions in Kondapur</h3>
+
+<p>Local road conditions can affect the time required for loading and transportation. <em>On December 17, 2026</em>, a municipal tender was published for maintenance of BT and CC roads and stormwater drain catchpit repairs in Kondapur Ward 234. The proposed maintenance period runs from December 2026 to May 2027. This is a tender notice, not confirmation that all repair work has started. Customers can check the <a href=’https://stage.tender247.com/tender-details/maintenance-of-bt-roads-and-storm-water-107160769’>Kondapur road maintenance update</a> while planning their moving date.</p> 
+<p>Another local incident involved a damaged drainage grill on Kothaguda flyover, on the side leading towards the Kondapur RTA office. The hazard was reported on December 13 and the grill was repaired that evening. This highlights the need to check road conditions around important junctions rather than assume every stretch is clear. We recommend sharing exact pickup and delivery addresses in advance. Apartment entry permissions, service-lift timings and truck parking should also be confirmed.</p>  
+  ";
+
+  $htmlcontent4 = "
+
+<h3>Customer Moving Experiences</h3>
+<p>Customer feedback from nearby Hyderabad and interstate relocations gives practical examples of the services we handle.</p>
+<p>Aarti Sharma shared her experience of moving a scooty from Gachibowli to Kukatpally and reported that it arrived without damage. This is a nearby Hyderabad vehicle relocation example.</p>
+<p>Siddhant Tamang reviewed a bike move from Kukatpally to Bengaluru, showing the type of interstate vehicle transportation customers can discuss with us.</p>
+<p>For household shifting, Rajesh Kulkarni described a 2BHK local move. He appreciated the five-layer bubble packing used for his LED TV and double bed. He also mentioned that the final amount matched the written quotation. These are customer experiences from the service reference, not claims of specific moves originating in Kondapur.</p>
+
+  ";
+
+  $htmlcontent5 = "
+<h2 class='fw-bold text-danger'>Book Your Kondapur Relocation</h2>
+
+<p>Call <a href='$phonehtml'>$phone</a> or email <a href='$mailhtml'> $mail</a> with your moving details. Our address is <span class='fw-bold'>3-4-16, Housing Board Colony, Malaysian Township, KPHB 5th Phase, Kukatpally, Hyderabad</span>. We will discuss the requirements and provide a written quotation before confirmation./p>
+
+  ";
 } else if (strtolower($city) == "chennai") {
     $htmlcontent = "
 <h2>Packers and Movers in Chennai for<span class='text-danger'> Household and Office Relocation</span></h2>
